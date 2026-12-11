@@ -1,0 +1,700 @@
+{
+ "month": "2026-12",
+ "days": [
+  {
+   "date": "2026-12-11",
+   "weekday_ko": "금",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "경제",
+     "headline_en": "16 States to Raise Minimum Wage on Jan. 1",
+     "headline_ko": "미국 16개 주, 1월 1일부터 최저임금 인상",
+     "voice": "af_heart",
+     "sentences": [
+      {
+       "en": "Millions of American workers are about to get a raise.",
+       "ko": "수백만 명의 미국 근로자들이 곧 임금 인상을 받게 됩니다.",
+       "hl": [
+        "are about to",
+        "get a raise"
+       ],
+       "visual": {
+        "icons": [
+         "man-construction-worker",
+         "woman-office-worker",
+         "money-bag"
+        ],
+        "label": "PAY RAISE"
+       }
+      },
+      {
+       "en": "Sixteen states will increase their minimum wages on January 1, according to an analysis by the Economic Policy Institute.",
+       "say": "Sixteen states will increase their minimum wages on January first, according to an analysis by the Economic Policy Institute.",
+       "ko": "경제정책연구소(EPI)의 분석에 따르면, 16개 주가 1월 1일 최저임금을 인상합니다.",
+       "hl": [
+        "according to"
+       ],
+       "visual": {
+        "icons": [
+         "classical-building",
+         "spiral-calendar"
+        ],
+        "big": "16 states",
+        "label": "Starting January 1"
+       }
+      },
+      {
+       "en": "Once the new rates take effect, about 6.6 million workers will see bigger paychecks.",
+       "say": "Once the new rates take effect, about six point six million workers will see bigger paychecks.",
+       "ko": "새 임금이 시행되면 약 660만 명의 근로자가 더 많은 급여를 받게 됩니다.",
+       "hl": [
+        "take effect",
+        "see bigger paychecks"
+       ],
+       "visual": {
+        "icons": [
+         "dollar-banknote"
+        ],
+        "big": "6.6 million",
+        "label": "workers get bigger paychecks"
+       }
+      },
+      {
+       "en": "Michigan will see the biggest jump, with its minimum wage rising $1.27 to $15 an hour.",
+       "say": "Michigan will see the biggest jump, with its minimum wage rising a dollar twenty-seven, to fifteen dollars an hour.",
+       "ko": "인상 폭이 가장 큰 곳은 미시간주로, 최저임금이 1.27달러 올라 시간당 15달러가 됩니다.",
+       "hl": [
+        "the biggest jump"
+       ],
+       "visual": {
+        "icons": [
+         "chart-increasing"
+        ],
+        "from": "$13.73",
+        "to": "$15.00",
+        "label": "Michigan · per hour"
+       }
+      },
+      {
+       "en": "California's rate will climb to $17.40, one of the highest in the country.",
+       "say": "California's rate will climb to seventeen dollars and forty cents, one of the highest in the country.",
+       "ko": "캘리포니아주의 최저임금은 17.40달러로 올라, 미국에서 가장 높은 수준 중 하나가 됩니다.",
+       "hl": [
+        "climb to",
+        "one of the highest"
+       ],
+       "visual": {
+        "icons": [
+         "sun-behind-small-cloud",
+         "palm-tree"
+        ],
+        "big": "$17.40",
+        "label": "California · per hour"
+       }
+      },
+      {
+       "en": "The increases come as state lawmakers, and in some cases voters, try to address the rising cost of living.",
+       "ko": "이번 인상은 주 의원들과, 일부 지역에서는 유권자들이 치솟는 생활비 문제에 대응하려는 가운데 나왔습니다.",
+       "hl": [
+        "address",
+        "cost of living"
+       ],
+       "visual": {
+        "icons": [
+         "shopping-cart",
+         "house",
+         "receipt"
+        ],
+        "label": "Rising cost of living"
+       }
+      },
+      {
+       "en": "Meanwhile, the federal minimum wage remains at $7.25 an hour.",
+       "say": "Meanwhile, the federal minimum wage remains at seven dollars and twenty-five cents an hour.",
+       "ko": "한편 연방 최저임금은 시간당 7.25달러에 머물러 있습니다.",
+       "hl": [
+        "Meanwhile",
+        "remains at"
+       ],
+       "visual": {
+        "icons": [
+         "classical-building"
+        ],
+        "big": "$7.25",
+        "label": "Federal minimum · per hour"
+       }
+      },
+      {
+       "en": "It has not gone up since 2009.",
+       "say": "It has not gone up since two thousand nine.",
+       "ko": "연방 최저임금은 2009년 이후 한 번도 오르지 않았습니다.",
+       "hl": [
+        "has not gone up since"
+       ],
+       "visual": {
+        "icons": [
+         "spiral-calendar",
+         "hourglass-done"
+        ],
+        "big": "Since 2009",
+        "label": "No federal increase"
+       }
+      },
+      {
+       "en": "Supporters say higher pay helps low-wage workers keep up with everyday costs.",
+       "ko": "지지하는 쪽은 임금이 오르면 저임금 근로자들이 일상 물가를 따라가는 데 도움이 된다고 말합니다.",
+       "hl": [
+        "keep up with"
+       ],
+       "visual": {
+        "icons": [
+         "thumbs-up",
+         "shopping-cart"
+        ],
+        "label": "Supporters"
+       }
+      },
+      {
+       "en": "But critics warn that higher labor costs could hurt businesses and lead to fewer jobs.",
+       "ko": "하지만 비판하는 쪽은 인건비 상승이 기업에 타격을 주고 일자리 감소로 이어질 수 있다고 경고합니다.",
+       "hl": [
+        "warn that",
+        "lead to"
+       ],
+       "visual": {
+        "icons": [
+         "warning",
+         "office-building",
+         "chart-decreasing"
+        ],
+        "label": "Critics"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "get a raise",
+       "meaning": "임금이 오르다, 연봉이 인상되다",
+       "note": "raise는 명사로 '임금 인상'. 영국식은 a pay rise.",
+       "examples": [
+        {
+         "en": "I finally got a raise after two years.",
+         "ko": "2년 만에 드디어 월급이 올랐어요.",
+         "hl": [
+          "got a raise"
+         ]
+        },
+        {
+         "en": "She asked her boss if she could get a raise.",
+         "ko": "그녀는 상사에게 임금을 올려줄 수 있는지 물었다."
+        },
+        {
+         "en": "Nurses will get a raise starting next month.",
+         "ko": "간호사들은 다음 달부터 임금이 오른다."
+        }
+       ]
+      },
+      {
+       "phrase": "take effect",
+       "meaning": "(법·제도가) 시행되다, (약이) 효과가 나타나다",
+       "note": "go into effect와 같은 뜻. 뉴스에서 매우 자주 등장.",
+       "examples": [
+        {
+         "en": "The new rules will take effect next month.",
+         "ko": "새 규정은 다음 달부터 시행됩니다."
+        },
+        {
+         "en": "The medicine takes effect in about 30 minutes.",
+         "say": "The medicine takes effect in about thirty minutes.",
+         "ko": "그 약은 30분쯤 지나면 효과가 나타나요.",
+         "hl": [
+          "takes effect"
+         ]
+        },
+        {
+         "en": "The price increase took effect on Monday.",
+         "ko": "가격 인상은 월요일부터 적용됐습니다.",
+         "hl": [
+          "took effect"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "the biggest jump",
+       "meaning": "가장 큰 폭의 상승",
+       "note": "jump = 급등. see a jump in ~ 형태로도 자주 씀.",
+       "examples": [
+        {
+         "en": "Egg prices saw the biggest jump in two years.",
+         "ko": "달걀 가격이 2년 만에 가장 크게 올랐다."
+        },
+        {
+         "en": "Our team made the biggest jump in the rankings.",
+         "ko": "우리 팀이 순위에서 가장 크게 뛰어올랐다."
+        },
+        {
+         "en": "Rent had the biggest jump in this neighborhood.",
+         "ko": "이 동네에서는 월세가 가장 많이 올랐다."
+        }
+       ]
+      },
+      {
+       "phrase": "cost of living",
+       "meaning": "생활비, 생계비 (물가 수준)",
+       "note": "the rising cost of living = 치솟는 생활비",
+       "examples": [
+        {
+         "en": "The cost of living in big cities keeps going up.",
+         "ko": "대도시의 생활비는 계속 오르고 있다."
+        },
+        {
+         "en": "Many people moved away because of the high cost of living.",
+         "ko": "높은 생활비 때문에 많은 사람이 떠났다."
+        },
+        {
+         "en": "Salaries should reflect the cost of living.",
+         "ko": "임금은 생활비 수준을 반영해야 한다."
+        }
+       ]
+      },
+      {
+       "phrase": "keep up with",
+       "meaning": "(속도·변화를) 따라가다, 뒤처지지 않다",
+       "note": "wages can't keep up with inflation = 임금이 물가를 못 따라간다",
+       "examples": [
+        {
+         "en": "My salary can't keep up with rising rent.",
+         "ko": "내 월급이 오르는 월세를 못 따라간다."
+        },
+        {
+         "en": "It's hard to keep up with the latest technology.",
+         "ko": "최신 기술을 따라가기가 어렵다."
+        },
+        {
+         "en": "Slow down! I can't keep up with you.",
+         "ko": "천천히 가! 너를 못 따라가겠어."
+        }
+       ]
+      },
+      {
+       "phrase": "lead to",
+       "meaning": "~로 이어지다, ~을 초래하다",
+       "note": "원인 → 결과를 말할 때. 뒤에 명사가 온다.",
+       "examples": [
+        {
+         "en": "Too much screen time can lead to poor sleep.",
+         "ko": "화면을 너무 오래 보면 잠을 잘 못 자게 될 수 있다."
+        },
+        {
+         "en": "One small mistake led to a big problem.",
+         "ko": "작은 실수 하나가 큰 문제로 이어졌다.",
+         "hl": [
+          "led to"
+         ]
+        },
+        {
+         "en": "Regular exercise can lead to better health.",
+         "ko": "꾸준한 운동은 건강 개선으로 이어질 수 있다."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "These 16 states are boosting minimum wage for millions of workers in 2027 (FOX, Dec 7, 2026)",
+       "url": "https://www.fox13news.com/news/16-states-boosting-minimum-wage"
+      },
+      {
+       "title": "Minimum Wage Update: Which States Will See Higher Rates on January 1? (HR Morning)",
+       "url": "https://www.hrmorning.com/news/minimum-wage-updates"
+      },
+      {
+       "title": "California's new minimum wage compared with each state (Newsweek)",
+       "url": "https://newsweek.com/map-california-new-minimum-wage-compared-each-state-12271054"
+      }
+     ],
+     "video": "videos/2026-12-11-a.mp4",
+     "duration": 572.07,
+     "chapters": [
+      4.0,
+      65.3,
+      384.43,
+      441.9,
+      503.2
+     ],
+     "practice": [
+      67.9,
+      99.5,
+      129.7,
+      167.9,
+      210.4,
+      233.8,
+      276.37,
+      299.27,
+      310.97,
+      347.03
+     ],
+     "exmarks": [
+      83.3,
+      151.7,
+      194.0,
+      259.1,
+      330.67,
+      367.63
+     ],
+     "video_mb": 6.0
+    },
+    {
+     "id": "b",
+     "topic_ko": "기업·우주",
+     "headline_en": "Blue Origin Raises $10 Billion from Outside Investors",
+     "headline_ko": "블루 오리진, 창사 첫 외부 투자로 100억 달러 유치",
+     "voice": "af_bella",
+     "sentences": [
+      {
+       "en": "Jeff Bezos's space company, Blue Origin, has raised more than $10 billion from outside investors for the first time.",
+       "say": "Jeff Bezos's space company, Blue Origin, has raised more than ten billion dollars from outside investors for the first time.",
+       "ko": "제프 베이조스의 우주 기업 블루 오리진이 처음으로 외부 투자자들로부터 100억 달러 넘게 투자를 받았습니다.",
+       "hl": [
+        "for the first time"
+       ],
+       "visual": {
+        "icons": [
+         "rocket",
+         "money-bag"
+        ],
+        "big": "$10B+",
+        "label": "First outside funding"
+       }
+      },
+      {
+       "en": "The deal values the rocket maker at more than $140 billion.",
+       "say": "The deal values the rocket maker at more than one hundred forty billion dollars.",
+       "ko": "이번 거래로 이 로켓 제조사의 기업가치는 1,400억 달러 이상으로 평가됐습니다.",
+       "hl": [
+        "values",
+        "rocket maker"
+       ],
+       "visual": {
+        "icons": [
+         "chart-increasing"
+        ],
+        "big": "$140B+",
+        "label": "Company valuation"
+       }
+      },
+      {
+       "en": "Bezos founded the company in 2000, and until now he has paid for it almost entirely on his own.",
+       "say": "Bezos founded the company in two thousand, and until now he has paid for it almost entirely on his own.",
+       "ko": "베이조스는 2000년에 회사를 세웠고, 지금까지는 자금을 거의 전부 혼자 대 왔습니다.",
+       "hl": [
+        "until now",
+        "on his own"
+       ],
+       "visual": {
+        "icons": [
+         "spiral-calendar",
+         "man-technologist"
+        ],
+        "big": "2000",
+        "label": "Founded by Jeff Bezos"
+       }
+      },
+      {
+       "en": "Over the years, he has poured money into the company, about $30 billion in total, much of it from selling Amazon stock.",
+       "say": "Over the years, he has poured money into the company, about thirty billion dollars in total, much of it from selling Amazon stock.",
+       "ko": "그는 수년간 회사에 돈을 쏟아부었는데, 총 약 300억 달러로 상당 부분은 아마존 주식을 팔아 마련했습니다.",
+       "hl": [
+        "poured money into",
+        "in total"
+       ],
+       "visual": {
+        "icons": [
+         "money-with-wings",
+         "money-bag"
+        ],
+        "big": "~$30B",
+        "label": "Bezos's own money"
+       }
+      },
+      {
+       "en": "This time, Bezos put in another $2 billion, and he was joined by big names like Amazon, Nvidia and OpenAI.",
+       "say": "This time, Bezos put in another two billion dollars, and he was joined by big names like Amazon, Nvidia and OpenAI.",
+       "ko": "이번에 베이조스는 20억 달러를 추가로 넣었고, 아마존·엔비디아·오픈AI 같은 대기업들이 합류했습니다.",
+       "hl": [
+        "put in",
+        "was joined by"
+       ],
+       "visual": {
+        "icons": [
+         "handshake"
+        ],
+        "big": "+$2B",
+        "label": "with Amazon · Nvidia · OpenAI"
+       }
+      },
+      {
+       "en": "The round, co-led by the investment firm Coatue, was oversubscribed, meaning investors wanted to buy more than was on offer.",
+       "ko": "투자사 코투가 공동으로 주도한 이번 투자 라운드는 초과 청약됐는데, 투자자들이 내놓은 물량보다 더 많이 사고 싶어 했다는 뜻입니다.",
+       "hl": [
+        "oversubscribed",
+        "on offer"
+       ],
+       "visual": {
+        "icons": [
+         "raising-hands",
+         "money-bag"
+        ],
+        "label": "OVERSUBSCRIBED"
+       }
+      },
+      {
+       "en": "The new cash comes after a rough year, including a test in May when its New Glenn rocket blew up.",
+       "ko": "이번 자금 유치는 힘든 한 해 끝에 나왔는데, 5월에는 시험 중 뉴글렌 로켓이 폭발하기도 했습니다.",
+       "hl": [
+        "comes after",
+        "blew up"
+       ],
+       "visual": {
+        "icons": [
+         "collision",
+         "rocket"
+        ],
+        "label": "New Glenn test · May"
+       }
+      },
+      {
+       "en": "Blue Origin says it will use the money to launch rockets more often and to build out its satellite networks.",
+       "ko": "블루 오리진은 이 돈을 로켓 발사 횟수를 늘리고 위성망을 구축하는 데 쓰겠다고 밝혔습니다.",
+       "hl": [
+        "build out"
+       ],
+       "visual": {
+        "icons": [
+         "rocket",
+         "satellite"
+        ],
+        "label": "More launches + satellites"
+       }
+      },
+      {
+       "en": "Amazon has also signed a deal for 120 New Glenn launches.",
+       "say": "Amazon has also signed a deal for one hundred twenty New Glenn launches.",
+       "ko": "아마존은 뉴글렌 로켓 120회 발사 계약도 맺었습니다.",
+       "hl": [
+        "signed a deal"
+       ],
+       "visual": {
+        "icons": [
+         "package",
+         "rocket"
+        ],
+        "big": "120",
+        "label": "launches for Amazon"
+       }
+      },
+      {
+       "en": "The company remains privately held and goes head-to-head with Elon Musk's SpaceX.",
+       "ko": "회사는 여전히 비상장 상태이며, 일론 머스크의 스페이스X와 정면으로 경쟁하고 있습니다.",
+       "hl": [
+        "privately held",
+        "head-to-head"
+       ],
+       "visual": {
+        "icons": [
+         "rocket",
+         "vs-button",
+         "rocket"
+        ],
+        "label": "Blue Origin vs. SpaceX"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "for the first time",
+       "meaning": "처음으로",
+       "note": "for the first time in + 기간 = ~만에 처음으로",
+       "examples": [
+        {
+         "en": "I tried skiing for the first time last winter.",
+         "ko": "지난겨울에 처음으로 스키를 타 봤다."
+        },
+        {
+         "en": "For the first time, the company made a profit.",
+         "ko": "그 회사는 처음으로 흑자를 냈다."
+        },
+        {
+         "en": "She visited New York for the first time in ten years.",
+         "ko": "그녀는 10년 만에 처음으로 뉴욕에 갔다."
+        }
+       ]
+      },
+      {
+       "phrase": "pour money into",
+       "match": "poured money into",
+       "meaning": "~에 돈을 쏟아붓다",
+       "note": "많은 돈을 계속 투자할 때. pour = 붓다",
+       "examples": [
+        {
+         "en": "The city poured money into new bike lanes.",
+         "ko": "시는 새 자전거 도로에 돈을 쏟아부었다.",
+         "hl": [
+          "poured money into"
+         ]
+        },
+        {
+         "en": "Investors are pouring money into AI startups.",
+         "ko": "투자자들이 AI 스타트업에 돈을 쏟아붓고 있다.",
+         "hl": [
+          "pouring money into"
+         ]
+        },
+        {
+         "en": "Don't pour money into a car that keeps breaking down.",
+         "ko": "자꾸 고장 나는 차에 돈을 쏟아붓지 마."
+        }
+       ]
+      },
+      {
+       "phrase": "oversubscribed",
+       "meaning": "(청약·모집이) 초과 신청된, 정원을 넘긴",
+       "note": "공모주·채권 발행 기사에 자주 나오는 금융 용어",
+       "examples": [
+        {
+         "en": "The IPO was ten times oversubscribed.",
+         "ko": "그 기업공개(IPO)는 청약 경쟁률이 10대 1이었다."
+        },
+        {
+         "en": "The cooking class was oversubscribed, so they added another session.",
+         "ko": "요리 수업 신청자가 정원을 넘어서 수업을 하나 더 열었다."
+        },
+        {
+         "en": "The bond sale was heavily oversubscribed.",
+         "ko": "그 채권 발행에는 수요가 크게 몰렸다."
+        }
+       ]
+      },
+      {
+       "phrase": "blow up",
+       "match": "blew up",
+       "meaning": "폭발하다, (화를) 버럭 내다, (인터넷에서) 갑자기 뜨다",
+       "note": "과거형 blew up. 문맥에 따라 뜻이 달라짐",
+       "examples": [
+        {
+         "en": "The firework blew up too early.",
+         "ko": "폭죽이 너무 일찍 터졌다.",
+         "hl": [
+          "blew up"
+         ]
+        },
+        {
+         "en": "My boss blew up at me for being late.",
+         "ko": "상사가 내가 늦었다고 버럭 화를 냈다.",
+         "hl": [
+          "blew up"
+         ]
+        },
+        {
+         "en": "The video blew up on social media overnight.",
+         "ko": "그 영상은 하룻밤 새 SNS에서 확 떴다.",
+         "hl": [
+          "blew up"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "privately held",
+       "meaning": "비상장의, 개인·소수가 소유한",
+       "note": "반대말: publicly traded (상장된)",
+       "examples": [
+        {
+         "en": "The company is privately held, so its shares aren't traded on the stock market.",
+         "ko": "그 회사는 비상장이라 주식이 증시에서 거래되지 않는다."
+        },
+        {
+         "en": "Many family businesses remain privately held.",
+         "ko": "많은 가족 기업이 비상장으로 남아 있다."
+        },
+        {
+         "en": "Because it's privately held, it doesn't have to share its earnings.",
+         "ko": "비상장 기업이라 실적을 공개할 의무가 없다."
+        }
+       ]
+      },
+      {
+       "phrase": "head-to-head",
+       "meaning": "정면으로 맞붙는, 맞대결로",
+       "note": "go head-to-head with ~ = ~와 정면으로 경쟁하다",
+       "examples": [
+        {
+         "en": "The two teams will go head-to-head in the final.",
+         "ko": "두 팀은 결승에서 맞붙는다."
+        },
+        {
+         "en": "Samsung and Apple compete head-to-head in the smartphone market.",
+         "ko": "삼성과 애플은 스마트폰 시장에서 정면으로 경쟁한다."
+        },
+        {
+         "en": "Let's compare the two laptops head-to-head.",
+         "ko": "두 노트북을 일대일로 비교해 보자."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation (Reuters, Dec 7, 2026)",
+       "url": "https://www.newstribune.com/news/2026/dec/07/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation/"
+      },
+      {
+       "title": "Blue Origin raises $10B in its first outside funding round (GeekWire)",
+       "url": "https://www.geekwire.com/2026/blue-origin-raises-10b-in-its-first-outside-funding-round-with-amazon-among-the-investors/"
+      },
+      {
+       "title": "Blue Origin says first outside fundraising tops $10B (Virginia Business)",
+       "url": "https://virginiabusiness.com/blue-origin-raises-over-10-billion-valuation/"
+      },
+      {
+       "title": "Blue Origin raising $10 billion after New Glenn setback (TechCrunch)",
+       "url": "https://techcrunch.com/?p=3140018"
+      }
+     ],
+     "video": "videos/2026-12-11-b.mp4",
+     "duration": 662.17,
+     "chapters": [
+      4.0,
+      77.63,
+      440.9,
+      507.37,
+      581.0
+     ],
+     "practice": [
+      80.23,
+      127.67,
+      147.47,
+      172.57,
+      220.57,
+      251.57,
+      300.57,
+      338.87,
+      363.77,
+      382.67
+     ],
+     "exmarks": [
+      110.33,
+      202.97,
+      282.17,
+      323.37,
+      403.27,
+      423.33
+     ],
+     "video_mb": 7.21
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily News English</title>
+<meta name="description" content="매일 아침 영어 뉴스 2개로 듣기 연습: 자막 없이 듣기, 문장별 연습, 핵심 표현, 자막과 함께 다시 듣기.">
+<meta property="og:title" content="Daily News English · 매일 영어 뉴스 리스닝">
+<meta property="og:description" content="매일 아침 새 영어 뉴스 2개. 자막 없이 듣기 → 문장별 연습 → 핵심 표현 → 다시 듣기.">
+<meta property="og:image" content="https://mobileil32-arch.github.io/daily-news-english/og.png">
+<meta property="og:url" content="https://mobileil32-arch.github.io/daily-news-english/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
+<style>
+/* VOICE: brisk morning-news drill, calm and practical
+   IDEA: a broadcast lower third laid on a newsprint page
+   PICTURE: the lesson video itself, full width under the two story choices
+   COLOUR & TYPE: newsprint paper, broadcast red, ink black; Pretendard throughout
+   LAYOUT: one column up to 880px: choices, video, chapters, script, expressions, history */
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#141312);--ink:light-dark(#111,#eeeae3);--mute:light-dark(#67635d,#a8a197);--card:light-dark(#fff,#1f1d1b);--line:light-dark(#d9d3c9,#38342f);--red:light-dark(#d62828,#ff5b4f);--h0:light-dark(#c81e1e,#ffd23f);--h1:light-dark(#1f68c0,#7cc8ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Pretendard,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:880px;margin:0 auto;padding:0 max(4vw,16px)}
+h2{font-size:22px;line-height:1.2;margin:0 0 14px}
+mark{background:none;font-weight:700}mark.h0{color:var(--h0)}mark.h1{color:var(--h1)}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--red);color:#fff;padding:16px 0 18px}
+.top .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-weight:800;font-size:14px;letter-spacing:.02em}
+.top .latest{color:#fff;font-weight:700;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin-top:14px}
+.pick{display:block;width:100%;text-align:left;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.35);border-radius:14px;padding:14px 16px;color:#fff}
+.pick small{display:flex;justify-content:space-between;gap:8px;font-size:13px;font-weight:700;opacity:.9}
+.pick b{display:block;font-size:clamp(19px,3.6vw,24px);line-height:1.2;margin:6px 0 4px;text-wrap:balance}
+.pick span{display:block;font-size:15px;opacity:.92}
+.pick[aria-pressed=true]{background:#fff;color:#111;border-color:#fff}
+.pick[aria-pressed=true] small{color:var(--red);opacity:1}
+</style>
+<header class="top"><div class="wrap">
+  <div class="row"><span>DAILY NEWS ENGLISH</span><span id="date">불러오는 중…</span></div>
+  <div class="picks" id="picks"></div>
+</div></header>
+
+<style>
+.player{background:#000;border-radius:0 0 14px 14px;overflow:hidden;aspect-ratio:16/9}
+.player{position:relative}.player video{display:block;width:100%;height:100%;background:#000}
+.gone{position:absolute;inset:0;margin:0;display:grid;place-items:center;padding:24px;text-align:center;color:#eee;background:#1b1a19;font-size:15px}.gone[hidden]{display:none}
+.chaps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:12px 0 4px}
+.chaps button{border:1px solid var(--line);background:var(--card);border-radius:10px;min-height:56px;padding:6px 4px;text-align:center;line-height:1.25}
+.chaps b{display:block;font-size:14px}.chaps span{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.chaps button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chaps button.on span{color:inherit;opacity:.75}
+.note{font-size:13px;color:var(--mute);margin:8px 0 0}
+.msg{padding:40px 0;color:var(--mute)}
+@media(max-width:520px){.chaps b{font-size:13px}}
+</style>
+<main class="wrap">
+  <div class="player"><video id="v" controls playsinline preload="metadata"></video><p class="gone" id="gone" hidden>이 날 영상은 보관 기간이 지나 내려갔습니다. 스크립트와 표현은 아래에서 볼 수 있습니다.</p></div>
+  <div class="chaps" id="chaps"></div>
+  <p class="note">문장이나 표현을 누르면 영상의 해당 연습 구간으로 이동합니다.</p>
+
+<style>
+.sec{padding:30px 0 6px}
+.sec-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.tog{border:1px solid var(--line);background:var(--card);border-radius:999px;min-height:44px;padding:0 16px;font-size:14px}
+ol.script{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ol.script button{display:grid;grid-template-columns:32px minmax(0,1fr);gap:4px 10px;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 14px 14px 10px}
+ol.script .n{grid-row:span 2;font-weight:800;color:var(--red);text-align:right;font-variant-numeric:tabular-nums}
+ol.script .en{font-size:18px;line-height:1.45}
+ol.script .ko{font-size:15px;color:var(--mute)}
+body.hide-ko .ko-t{visibility:hidden}
+</style>
+  <section class="sec">
+    <div class="sec-head"><h2>스크립트</h2><button class="tog" id="tog" type="button">해석 가리기</button></div>
+    <ol class="script" id="script"></ol>
+  </section>
+
+<style>
+.exs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.ex{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.ex h3{margin:0;font-size:23px;line-height:1.15}
+.ex .m{font-weight:700;margin:6px 0 4px}
+.ex .t{font-size:14px;color:var(--mute);margin:0 0 8px}
+.ex ul{list-style:none;margin:0;padding:8px 0 0;border-top:1px dashed var(--line);display:grid;gap:6px}
+.ex li{font-size:15px;line-height:1.4}.ex li i{display:block;font-style:normal;font-size:13px;color:var(--mute)}
+</style>
+  <section class="sec">
+    <h2>핵심 표현</h2>
+    <div class="exs" id="exs"></div>
+  </section>
+
+<style>
+.hist-tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.hist-tools input,.hist-tools select{min-height:44px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:0 12px;font-size:16px}
+.hist-tools input{flex:1 1 220px}
+.days{display:grid;gap:8px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;grid-template-columns:76px minmax(0,1fr);gap:8px 12px;align-items:start}
+.day .d{font-weight:800;font-variant-numeric:tabular-nums;line-height:1.3}.day .d small{display:block;font-weight:500;color:var(--mute)}
+.day .ss{display:grid;gap:6px}
+.day a{display:block;color:inherit;text-decoration:none;border-radius:8px;padding:6px 8px;margin:-6px -8px;min-height:44px}
+.day a:hover{background:color-mix(in srgb,var(--red) 8%,transparent)}
+.day a b{font-weight:700;color:var(--red);margin-right:6px}
+.day a.on{background:color-mix(in srgb,var(--red) 12%,transparent)}
+.day a em{display:block;font-style:normal;font-size:13px;color:var(--mute)}
+.src{font-size:13px;color:var(--mute);padding:26px 0 48px}
+.src a{color:inherit}.src ul{margin:6px 0 0;padding-left:18px}
+</style>
+  <section class="sec">
+    <h2>지난 뉴스</h2>
+    <div class="hist-tools">
+      <input id="q" type="search" placeholder="헤드라인·표현 검색 (예: take effect)" aria-label="지난 뉴스 검색">
+      <select id="month" aria-label="월 선택"></select>
+    </div>
+    <div class="days" id="days"></div>
+  </section>
+  <footer class="src" id="src"></footer>
+</main>
+
+<script>
+{
+const STEPS = ['전체 듣기', '문장별 연습', '핵심 표현', '다시 듣기', '자막과 함께'];
+const $ = id => document.getElementById(id);
+const v = $('v');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = t => { t = Math.max(0, Math.floor(Number(t) || 0)); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); };
+const isWord = ch => !!ch && /[a-z]/.test(ch);
+function mark(text, phrases) {
+  text = String(text ?? '');
+  const low = text.toLowerCase(), spans = [];
+  (phrases || []).forEach((p, i) => {
+    p = String(p ?? '').toLowerCase().trim(); if (!p) return;
+    let from = 0, k;
+    while ((k = low.indexOf(p, from)) > -1) {
+      if (!isWord(low[k - 1]) && !isWord(low[k + p.length])) spans.push([k, k + p.length, i % 2]);
+      from = k + p.length;
+    }
+  });
+  spans.sort((a, b) => a[0] - b[0]);
+  let out = '', pos = 0;
+  for (const [s, e, c] of spans) {
+    if (s < pos) continue;
+    out += esc(text.slice(pos, s)) + '<mark class="h' + c + '">' + esc(text.slice(s, e)) + '</mark>';
+    pos = e;
+  }
+  return out + esc(text.slice(pos));
+}
+const dlabel = d => String(d.date).replace(/-/g, '.') + (d.weekday_ko ? ' (' + d.weekday_ko + ')' : '');
+const sid = (d, s) => d.date + '-' + s.id;
+
+let index = null, months = {}, day = null, story = null, latest = null;
+async function getJSON(p) {
+  const r = await fetch(p, { cache: 'no-store' });
+  if (!r.ok) throw new Error(p + ' ' + r.status);
+  return r.json();
+}
+async function loadMonth(m) {
+  if (!months[m]) months[m] = (await getJSON('archive/' + m + '.json')).days || [];
+  return months[m];
+}
+async function select(hash) {
+  const m = /^#s-(\d{4}-\d{2}-\d{2})-(\w+)$/.exec(hash || '');
+  const date = m ? m[1] : latest;
+  let days = [];
+  try { days = await loadMonth(date.slice(0, 7)); } catch (e) { days = []; }
+  day = days.find(d => d.date === date) || (await loadMonth(latest.slice(0, 7))).find(d => d.date === latest);
+  if (!day) return;
+  story = (m && day.stories.find(s => s.id === m[2])) || day.stories[0];
+  render();
+}
+function render() {
+  $('date').innerHTML = esc(dlabel(day)) + (day.date !== latest ? ' · <a class="latest" href="#">최신 뉴스</a>' : '');
+  $('picks').innerHTML = day.stories.map(s =>
+    '<button class="pick" type="button" data-s="' + esc(sid(day, s)) + '" aria-pressed="' + (s === story) + '"><small><span>뉴스 ' + esc(String(s.id).toUpperCase()) + (s.topic_ko ? ' · ' + esc(s.topic_ko) : '') + '</span><span>' + fmt(s.duration) + '</span></small><b>' + esc(s.headline_en) + '</b><span>' + esc(s.headline_ko) + '</span></button>').join('');
+  $('gone').hidden = !story.video_removed;
+  if (story.video_removed) { v.removeAttribute('src'); v.load(); }
+  else if (v.getAttribute('src') !== story.video) { v.setAttribute('src', story.video); v.load(); }
+  $('chaps').innerHTML = STEPS.map((s, i) =>
+    '<button type="button" data-t="' + esc((story.chapters || [])[i] ?? 0) + '"><b>' + (i + 1) + ' ' + esc(s) + '</b><span>' + fmt((story.chapters || [])[i]) + '</span></button>').join('');
+  $('script').innerHTML = (story.sentences || []).map((s, i) =>
+    '<li><button type="button" data-t="' + esc((story.practice || [])[i] ?? 0) + '"><span class="n">' + (i + 1) + '</span><span class="en">' + mark(s.en, s.hl) + '</span><span class="ko ko-t">' + esc(s.ko) + '</span></button></li>').join('');
+  $('exs').innerHTML = (story.expressions || []).map((x, k) =>
+    '<button class="ex" type="button" data-t="' + esc((story.exmarks || [])[k] ?? 0) + '"><h3>' + esc(x.phrase) + '</h3><p class="m">' + esc(x.meaning) + '</p>' +
+    (x.note ? '<p class="t">' + esc(x.note) + '</p>' : '') +
+    ((x.examples || []).length ? '<ul>' + x.examples.map(e => '<li>' + mark(e.en, e.hl || [x.match || x.phrase, x.phrase]) + '<i class="ko-t">' + esc(e.ko) + '</i></li>').join('') + '</ul>' : '') + '</button>').join('');
+  $('src').innerHTML = '스크립트는 아래 보도 내용을 바탕으로 학습용으로 새로 쓴 문장이고, 음성은 AI 합성음입니다. 그림: Microsoft Fluent Emoji (MIT). 영상은 최근 약 두 달 치를 보관합니다.' +
+    ((story.sources || []).length ? '<ul>' + story.sources.map(s => '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a></li>').join('') + '</ul>' : '');
+  syncChap();
+  renderDays();
+}
+function dayRow(d, extra) {
+  return '<div class="day"><div class="d">' + esc(String(d.date).slice(5).replace('-', '.')) + '<small>' + esc(d.weekday_ko || '') + '</small></div><div class="ss">' +
+    d.stories.map(s => '<a href="#s-' + esc(sid(d, s)) + '"' + (s === story ? ' class="on" aria-current="true"' : '') + '><b>' + esc(String(s.id).toUpperCase()) + '</b>' + esc(s.headline_ko) +
+      (extra && extra(s) ? '<em>' + extra(s) + '</em>' : '<em>' + esc(s.headline_en) + '</em>') + '</a>').join('') + '</div></div>';
+}
+async function renderDays() {
+  const q = $('q').value.trim().toLowerCase();
+  if (q.length >= 2) {
+    const all = [];
+    for (const m of index.months) { try { all.push(...await loadMonth(m.month)); } catch (e) {} }
+    const hits = [];
+    for (const d of all) {
+      const ss = d.stories.filter(s => [s.headline_en, s.headline_ko, ...(s.expressions || []).map(x => x.phrase + ' ' + x.meaning), ...(s.sentences || []).map(x => x.en)].join(' ').toLowerCase().includes(q));
+      if (ss.length) hits.push({ ...d, stories: ss });
+    }
+    const why = s => {
+      const x = (s.expressions || []).find(x => (x.phrase + ' ' + x.meaning).toLowerCase().includes(q));
+      return x ? '표현: ' + esc(x.phrase) + ' — ' + esc(x.meaning) : '';
+    };
+    $('days').innerHTML = hits.length ? hits.map(d => dayRow(d, why)).join('') : '<p class="msg">검색 결과가 없습니다.</p>';
+    return;
+  }
+  const m = $('month').value || day.date.slice(0, 7);
+  let list = [];
+  try { list = await loadMonth(m); } catch (e) {}
+  $('days').innerHTML = list.length ? list.map(d => dayRow(d)).join('') : '<p class="msg">이 달에는 영상이 없습니다.</p>';
+}
+function syncChap() {
+  if (!story) return;
+  const t = v.currentTime || 0, ch = story.chapters || [];
+  let cur = -1; ch.forEach((c, i) => { if (t + 0.05 >= c) cur = i; });
+  document.querySelectorAll('#chaps button').forEach((b, i) => b.classList.toggle('on', i === cur));
+}
+function seek(t) {
+  v.currentTime = Number(t) || 0;
+  const p = v.play(); if (p && p.catch) p.catch(() => {});
+  v.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('button[data-t]');
+  if (b) { seek(b.dataset.t); return; }
+  const p = e.target.closest('button[data-s]');
+  if (p) location.hash = 's-' + p.dataset.s;
+});
+$('tog').addEventListener('click', () => {
+  const on = document.body.classList.toggle('hide-ko');
+  $('tog').textContent = on ? '해석 보기' : '해석 가리기';
+});
+let qt = null;
+$('q').addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(renderDays, 250); });
+$('month').addEventListener('change', renderDays);
+v.addEventListener('timeupdate', syncChap);
+window.addEventListener('hashchange', () => { select(location.hash); window.scrollTo({ top: 0 }); });
+(async () => {
+  try {
+    index = await getJSON('archive/index.json');
+    latest = index.latest;
+    $('month').innerHTML = index.months.map(m => '<option value="' + esc(m.month) + '">' + esc(m.month.replace('-', '년 ')) + '월 (' + esc(m.days) + '일)</option>').join('');
+    await select(location.hash);
+    if (day) $('month').value = day.date.slice(0, 7);
+  } catch (e) {
+    $('date').textContent = '';
+    $('picks').innerHTML = '<p>영상 목록을 불러오지 못했습니다. 잠시 후 새로고침해 주세요.</p>';
+  }
+})();
+}
+</script>
+</body>
+</html>
