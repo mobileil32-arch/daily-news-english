@@ -2,6 +2,730 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-13",
+   "weekday_ko": "일",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "경제·스포츠",
+     "voice": "af_heart",
+     "speed": 1.0,
+     "headline_en": "Netflix Wins U.S. Rights to the Men's World Cup",
+     "headline_ko": "넷플릭스, 미국 월드컵 중계권 따내",
+     "sentences": [
+      {
+       "en": "Netflix has reportedly won the rights to show the men's World Cup in the United States.",
+       "ko": "보도에 따르면 넷플릭스가 미국 내 남자 월드컵 중계권을 따냈습니다.",
+       "hl": [
+        "reportedly",
+        "the rights to"
+       ],
+       "visual": {
+        "icons": [
+         "television",
+         "soccer-ball"
+        ],
+        "label": "World Cup on Netflix"
+       }
+      },
+      {
+       "en": "The deal covers two tournaments, in 2030 and 2034.",
+       "say": "The deal covers two tournaments, in twenty thirty and twenty thirty-four.",
+       "ko": "이번 계약은 2030년과 2034년, 두 대회를 대상으로 합니다.",
+       "hl": [
+        "covers"
+       ],
+       "visual": {
+        "icons": [
+         "trophy",
+         "spiral-calendar"
+        ],
+        "big": "2030 + 2034",
+        "label": "Two tournaments"
+       }
+      },
+      {
+       "en": "People familiar with the talks say it is worth between $3.5 billion and $4 billion.",
+       "say": "People familiar with the talks say it is worth between three point five billion and four billion dollars.",
+       "ko": "협상 사정을 아는 사람들은 계약 규모가 35억~40억 달러라고 말합니다.",
+       "hl": [
+        "familiar with",
+        "is worth"
+       ],
+       "visual": {
+        "icons": [
+         "money-bag"
+        ],
+        "big": "$3.5–4B",
+        "label": "Estimated deal value"
+       }
+      },
+      {
+       "en": "Netflix outbid Amazon and a joint offer from Fox and Univision.",
+       "ko": "넷플릭스는 아마존, 그리고 폭스와 유니비전의 공동 제안보다 더 높은 금액을 써냈습니다.",
+       "hl": [
+        "outbid",
+        "a joint offer"
+       ],
+       "visual": {
+        "icons": [
+         "1st-place-medal",
+         "handshake"
+        ],
+        "label": "Beat two rival bids"
+       }
+      },
+      {
+       "en": "Fox has aired the last three men's tournaments in English.",
+       "ko": "폭스는 지난 세 번의 남자 월드컵을 영어로 중계해 왔습니다.",
+       "hl": [
+        "has aired",
+        "the last three"
+       ],
+       "visual": {
+        "icons": [
+         "television",
+         "trophy"
+        ],
+        "big": "3",
+        "label": "Fox's recent World Cups"
+       }
+      },
+      {
+       "en": "Netflix will get the broadcast rights in both English and Spanish.",
+       "ko": "넷플릭스는 영어와 스페인어 중계권을 모두 갖게 됩니다.",
+       "hl": [
+        "both English and Spanish"
+       ],
+       "visual": {
+        "icons": [
+         "speech-balloon",
+         "loudspeaker"
+        ],
+        "label": "English + Spanish"
+       }
+      },
+      {
+       "en": "Neither FIFA nor Netflix has confirmed the deal yet.",
+       "ko": "피파와 넷플릭스는 아직 계약을 확인해 주지 않았습니다.",
+       "hl": [
+        "Neither FIFA nor Netflix"
+       ],
+       "visual": {
+        "icons": [
+         "newspaper",
+         "hourglass-not-done"
+        ],
+        "label": "Not confirmed yet"
+       }
+      },
+      {
+       "en": "If it goes through, fans may need a streaming service to watch the games for the first time.",
+       "ko": "계약이 성사되면 처음으로 스트리밍 서비스가 있어야 경기를 볼 수 있게 될 수도 있습니다.",
+       "hl": [
+        "goes through",
+        "for the first time"
+       ],
+       "visual": {
+        "icons": [
+         "laptop",
+         "mobile-phone"
+        ],
+        "label": "Streaming only?"
+       }
+      },
+      {
+       "en": "Fox said putting the games behind a paywall would make them harder and more expensive to watch.",
+       "ko": "폭스는 경기를 유료 서비스 안에 두면 시청이 더 어렵고 비싸질 것이라고 말했습니다.",
+       "hl": [
+        "behind a paywall"
+       ],
+       "visual": {
+        "icons": [
+         "locked",
+         "credit-card"
+        ],
+        "label": "Behind a paywall"
+       }
+      },
+      {
+       "en": "Netflix already holds the U.S. rights to the next two Women's World Cups.",
+       "ko": "넷플릭스는 이미 다음 두 번의 여자 월드컵 미국 중계권을 가지고 있습니다.",
+       "hl": [
+        "already holds"
+       ],
+       "visual": {
+        "icons": [
+         "woman-running",
+         "soccer-ball"
+        ],
+        "big": "2027 + 2031",
+        "label": "Women's World Cups"
+       }
+      },
+      {
+       "en": "The 2030 event will be held mainly in Spain, Portugal and Morocco.",
+       "say": "The twenty thirty event will be held mainly in Spain, Portugal and Morocco.",
+       "ko": "2030년 대회는 주로 스페인, 포르투갈, 모로코에서 열립니다.",
+       "hl": [
+        "will be held"
+       ],
+       "visual": {
+        "icons": [
+         "globe-showing-europe-africa",
+         "soccer-ball"
+        ],
+        "big": "2030",
+        "label": "Spain, Portugal, Morocco"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "reportedly",
+       "meaning": "보도에 따르면, 전해진 바로는",
+       "note": "아직 공식 확인되지 않은 소식을 전할 때 뉴스에서 자주 씀",
+       "examples": [
+        {
+         "en": "The singer is reportedly planning a world tour.",
+         "ko": "그 가수는 월드 투어를 계획 중인 것으로 전해졌어요."
+        },
+        {
+         "en": "The new phone will reportedly cost more than last year's.",
+         "ko": "새 휴대폰은 작년 모델보다 비쌀 거라고 해요."
+        },
+        {
+         "en": "Two players were reportedly injured during practice.",
+         "ko": "보도에 따르면 선수 두 명이 훈련 중 다쳤습니다."
+        }
+       ]
+      },
+      {
+       "phrase": "familiar with",
+       "meaning": "~을 잘 아는, ~에 익숙한",
+       "note": "뉴스의 'people familiar with the talks'는 '협상 사정을 아는 사람들', 즉 익명의 소식통",
+       "examples": [
+        {
+         "en": "Are you familiar with this app?",
+         "ko": "이 앱 써 보신 적 있어요?"
+        },
+        {
+         "en": "I'm not familiar with this part of town.",
+         "ko": "이 동네는 잘 몰라요."
+        },
+        {
+         "en": "People familiar with the plan say it will start next year.",
+         "ko": "계획을 아는 사람들은 내년에 시작될 거라고 해요."
+        }
+       ]
+      },
+      {
+       "phrase": "outbid",
+       "meaning": "~보다 더 높은 값을 부르다",
+       "note": "과거형도 outbid; 경매·입찰·중계권 경쟁에서 씀",
+       "examples": [
+        {
+         "en": "She outbid three other buyers for the old piano.",
+         "ko": "그녀는 다른 구매자 세 명보다 높은 값을 불러 그 낡은 피아노를 샀어요."
+        },
+        {
+         "en": "We were outbid at the last minute.",
+         "ko": "마지막 순간에 누군가 더 높은 값을 불렀어요."
+        },
+        {
+         "en": "Small companies can't outbid the big ones.",
+         "ko": "작은 회사들은 큰 회사보다 높은 값을 부를 수 없어요."
+        }
+       ]
+      },
+      {
+       "phrase": "neither A nor B",
+       "match": "Neither FIFA nor Netflix",
+       "meaning": "A도 B도 아니다(둘 다 ~하지 않다)",
+       "note": "주어로 쓰이면 동사는 보통 B에 맞춤",
+       "examples": [
+        {
+         "en": "Neither my brother nor I like spicy food.",
+         "ko": "형도 나도 매운 음식을 안 좋아해요.",
+         "hl": [
+          "Neither",
+          "nor"
+         ]
+        },
+        {
+         "en": "The hotel was neither cheap nor clean.",
+         "ko": "그 호텔은 싸지도 깨끗하지도 않았어요.",
+         "hl": [
+          "neither",
+          "nor"
+         ]
+        },
+        {
+         "en": "Neither the coach nor the players said a word.",
+         "ko": "감독도 선수들도 한마디도 하지 않았어요.",
+         "hl": [
+          "Neither",
+          "nor"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "go through",
+       "match": "goes through",
+       "meaning": "(계약·거래·결제가) 성사되다, 통과되다",
+       "note": "'겪다'라는 뜻도 있지만 여기서는 '성사되다'",
+       "examples": [
+        {
+         "en": "If the loan goes through, we'll move in March.",
+         "ko": "대출이 승인되면 3월에 이사할 거예요.",
+         "hl": [
+          "goes through"
+         ]
+        },
+        {
+         "en": "The deal didn't go through in the end.",
+         "ko": "그 거래는 결국 성사되지 않았어요."
+        },
+        {
+         "en": "Did your payment go through?",
+         "ko": "결제 제대로 됐어요?"
+        }
+       ]
+      },
+      {
+       "phrase": "behind a paywall",
+       "meaning": "돈을 내야 볼 수 있는, 유료 장벽 뒤에",
+       "note": "paywall은 유료 구독자만 볼 수 있게 막아 둔 장치",
+       "examples": [
+        {
+         "en": "Many news articles are now behind a paywall.",
+         "ko": "요즘은 많은 뉴스 기사가 유료예요."
+        },
+        {
+         "en": "The full report is behind a paywall.",
+         "ko": "보고서 전문은 돈을 내야 볼 수 있어요."
+        },
+        {
+         "en": "They moved the last episode behind a paywall.",
+         "ko": "마지막 회를 유료로 돌렸어요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Netflix Wins Rights to FIFA Men's World Cup, Outbidding Fox (Bloomberg, Dec. 11, 2026)",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-outbidding-fox"
+      },
+      {
+       "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups (CNBC, Dec. 11, 2026)",
+       "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
+      },
+      {
+       "title": "Netflix reportedly acquires US rights for 2030 and 2034 FIFA World Cups in $4B deal (FOX 5 DC, Dec. 11, 2026)",
+       "url": "https://www.fox5dc.com/news/netflix-acquires-us-rights-2030-2034-fifa-world-cups-4b-deal-putting-games-behind-paywall"
+      }
+     ],
+     "video": "videos/2026-12-13-a.mp4",
+     "video_mb": 5.71,
+     "duration": 544.77,
+     "chapters": [
+      4.0,
+      60.8,
+      368.47,
+      423.4,
+      480.2
+     ],
+     "practice": [
+      63.4,
+      102.13,
+      119.43,
+      160.33,
+      194.5,
+      209.0,
+      225.9,
+      257.27,
+      292.4,
+      330.57,
+      349.27
+     ],
+     "exmarks": [
+      84.3,
+      144.53,
+      178.63,
+      241.0,
+      277.57,
+      314.0
+     ]
+    },
+    {
+     "id": "b",
+     "topic_ko": "문화·환경",
+     "voice": "af_bella",
+     "speed": 1.0,
+     "headline_en": "Maasai Warriors Hunt Medals, Not Lions",
+     "headline_ko": "마사이 전사들, 사자 대신 메달 사냥",
+     "sentences": [
+      {
+       "en": "In southern Kenya, young Maasai warriors gathered on Saturday for a very special sports day.",
+       "ko": "케냐 남부에서 젊은 마사이 전사들이 토요일 아주 특별한 운동회를 위해 모였습니다.",
+       "hl": [
+        "gathered"
+       ],
+       "visual": {
+        "icons": [
+         "man-running-dark",
+         "sports-medal"
+        ],
+        "label": "A special sports day"
+       }
+      },
+      {
+       "en": "The Maasai Olympics took place near the foot of Mount Kilimanjaro.",
+       "ko": "마사이 올림픽은 킬리만자로산 기슭 근처에서 열렸습니다.",
+       "hl": [
+        "took place",
+        "the foot of"
+       ],
+       "visual": {
+        "icons": [
+         "snow-capped-mountain",
+         "1st-place-medal"
+        ],
+        "label": "Maasai Olympics"
+       }
+      },
+      {
+       "en": "For generations, killing a lion was a way for young men to prove their courage.",
+       "ko": "여러 세대 동안 사자를 죽이는 것은 젊은 남성이 용기를 증명하는 방법이었습니다.",
+       "hl": [
+        "For generations",
+        "prove their courage"
+       ],
+       "visual": {
+        "icons": [
+         "lion",
+         "man-dark"
+        ],
+        "label": "An old rite of passage"
+       }
+      },
+      {
+       "en": "Lions were seen as enemies because they attacked the community's cattle.",
+       "ko": "사자는 마을의 소를 공격했기 때문에 적으로 여겨졌습니다.",
+       "hl": [
+        "were seen as"
+       ],
+       "visual": {
+        "icons": [
+         "lion",
+         "cow"
+        ],
+        "label": "Lions vs. cattle"
+       }
+      },
+      {
+       "en": "But as lion numbers fell sharply, local elders and a conservation group came up with a better idea.",
+       "ko": "하지만 사자 수가 크게 줄자, 마을 원로들과 한 환경보호 단체가 더 나은 방법을 생각해 냈습니다.",
+       "hl": [
+        "fell sharply",
+        "came up with"
+       ],
+       "visual": {
+        "icons": [
+         "chart-decreasing",
+         "light-bulb"
+        ],
+        "label": "A better idea"
+       }
+      },
+      {
+       "en": "Every two years, warriors now compete for medals instead of hunting lions.",
+       "ko": "이제 전사들은 2년마다 사자 사냥 대신 메달을 놓고 겨룹니다.",
+       "hl": [
+        "Every two years",
+        "instead of"
+       ],
+       "visual": {
+        "icons": [
+         "sports-medal",
+         "spiral-calendar"
+        ],
+        "big": "Every 2 years",
+        "label": "Medals, not lions"
+       }
+      },
+      {
+       "en": "They throw javelins and wooden clubs, run races, and show off their high jumps.",
+       "ko": "창과 나무 곤봉을 던지고, 달리기 경주를 하고, 높이뛰기 실력을 뽐냅니다.",
+       "hl": [
+        "show off"
+       ],
+       "visual": {
+        "icons": [
+         "man-running-dark",
+         "man-cartwheeling-dark"
+        ],
+        "label": "Throw, run, jump"
+       }
+      },
+      {
+       "en": "Young Maasai women also take part, running in their own races.",
+       "ko": "젊은 마사이 여성들도 참가해 여자부 달리기 경주에 나섭니다.",
+       "hl": [
+        "take part"
+       ],
+       "visual": {
+        "icons": [
+         "woman-running-dark",
+         "sports-medal"
+        ],
+        "label": "Women's races"
+       }
+      },
+      {
+       "en": "Over about twenty years, lion numbers in the area have grown from a few dozen to more than 270.",
+       "say": "Over about twenty years, lion numbers in the area have grown from a few dozen to more than two hundred seventy.",
+       "ko": "약 20년 동안 이 지역의 사자 수는 수십 마리에서 270마리 넘게 늘었습니다.",
+       "hl": [
+        "have grown from"
+       ],
+       "visual": {
+        "icons": [
+         "lion",
+         "chart-increasing"
+        ],
+        "big": "270+",
+        "label": "Lions in the area"
+       }
+      },
+      {
+       "en": "One 19-year-old said being a hero now depends on talent, not on killing a lion.",
+       "say": "One nineteen-year-old said being a hero now depends on talent, not on killing a lion.",
+       "ko": "열아홉 살의 한 청년은 이제 영웅이 되는 건 사자를 죽이는 게 아니라 재능에 달려 있다고 말했습니다.",
+       "hl": [
+        "depends on"
+       ],
+       "visual": {
+        "icons": [
+         "speaking-head",
+         "trophy"
+        ],
+        "label": "Talent makes a hero"
+       }
+      },
+      {
+       "en": "An elder added that wild animals now bring benefits to the community through tourism.",
+       "ko": "한 원로는 이제 야생동물이 관광을 통해 마을에 이익을 가져다준다고 덧붙였습니다.",
+       "hl": [
+        "bring benefits to"
+       ],
+       "visual": {
+        "icons": [
+         "old-man-dark",
+         "camera-with-flash"
+        ],
+        "label": "Wildlife and tourism"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "take place",
+       "match": "took place",
+       "meaning": "(행사·일이) 열리다, 일어나다",
+       "note": "수동태로 쓰지 않음(be taken place ×)",
+       "examples": [
+        {
+         "en": "The wedding will take place in May.",
+         "ko": "결혼식은 5월에 열려요."
+        },
+        {
+         "en": "The meeting took place online.",
+         "ko": "회의는 온라인으로 열렸어요.",
+         "hl": [
+          "took place"
+         ]
+        },
+        {
+         "en": "Where did the accident take place?",
+         "ko": "사고는 어디서 일어났나요?"
+        }
+       ]
+      },
+      {
+       "phrase": "for generations",
+       "match": "For generations",
+       "meaning": "여러 세대에 걸쳐, 대대로",
+       "note": "오래 이어져 온 전통이나 습관을 말할 때",
+       "examples": [
+        {
+         "en": "This farm has been in our family for generations.",
+         "ko": "이 농장은 대대로 우리 가족 것이었어요."
+        },
+        {
+         "en": "The recipe has been passed down for generations.",
+         "ko": "그 요리법은 여러 세대에 걸쳐 전해졌어요."
+        },
+        {
+         "en": "For generations, people have told this story to children.",
+         "ko": "사람들은 대대로 이 이야기를 아이들에게 들려줬어요.",
+         "hl": [
+          "For generations"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "come up with",
+       "match": "came up with",
+       "meaning": "(생각·계획을) 떠올리다, 내놓다",
+       "note": "think of보다 '새로 만들어 낸다'는 느낌",
+       "examples": [
+        {
+         "en": "She came up with a great name for the café.",
+         "ko": "그녀가 카페 이름을 기막히게 지었어요.",
+         "hl": [
+          "came up with"
+         ]
+        },
+        {
+         "en": "We need to come up with a plan by Friday.",
+         "ko": "금요일까지 계획을 내놔야 해요."
+        },
+        {
+         "en": "Who came up with this idea?",
+         "ko": "이 아이디어 누가 냈어요?",
+         "hl": [
+          "came up with"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "instead of",
+       "meaning": "~ 대신에",
+       "note": "뒤에 명사나 -ing가 옴",
+       "examples": [
+        {
+         "en": "Let's walk instead of taking a taxi.",
+         "ko": "택시 타지 말고 걸어가자."
+        },
+        {
+         "en": "I had tea instead of coffee this morning.",
+         "ko": "오늘 아침엔 커피 대신 차를 마셨어요."
+        },
+        {
+         "en": "Instead of complaining, let's try to fix it.",
+         "ko": "불평하는 대신 고쳐 보자.",
+         "hl": [
+          "Instead of"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "show off",
+       "meaning": "뽐내다, 자랑하다",
+       "note": "좋은 뜻(실력을 보여 주다)과 나쁜 뜻(잘난 척하다) 모두 있음",
+       "examples": [
+        {
+         "en": "He loves to show off his new car.",
+         "ko": "그는 새 차 자랑하는 걸 좋아해요."
+        },
+        {
+         "en": "The kids showed off their dance moves at the party.",
+         "ko": "아이들이 파티에서 춤 실력을 뽐냈어요.",
+         "hl": [
+          "showed off"
+         ]
+        },
+        {
+         "en": "Stop showing off and help me!",
+         "ko": "잘난 척 그만하고 좀 도와줘!",
+         "hl": [
+          "showing off"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "depend on",
+       "match": "depends on",
+       "meaning": "~에 달려 있다",
+       "note": "'It depends.'만으로 '상황에 따라 달라요'라는 대답이 됨",
+       "examples": [
+        {
+         "en": "Our picnic depends on the weather.",
+         "ko": "소풍은 날씨에 달려 있어요.",
+         "hl": [
+          "depends on"
+         ]
+        },
+        {
+         "en": "Your final grade depends on this exam.",
+         "ko": "최종 성적은 이 시험에 달려 있어요.",
+         "hl": [
+          "depends on"
+         ]
+        },
+        {
+         "en": "The price will depend on the size.",
+         "ko": "가격은 크기에 따라 달라질 거예요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Maasai warriors trade hunting lions for sports medals in new conservation efforts (AP via WRAL, Dec. 12, 2026)",
+       "url": "https://www.wral.com/news/ap/30165-maasai-warriors-trade-hunting-lions-for-sports-medals-in-new-conservation-efforts/"
+      },
+      {
+       "title": "Maasai warriors trade hunting lions for sports medals in new conservation efforts (AP via CTV News, Dec. 12, 2026)",
+       "url": "https://www.ctvnews.ca/world/article/maasai-warriors-trade-hunting-lions-for-sports-medals-in-new-conservation-efforts/"
+      },
+      {
+       "title": "The Maasai Olympics (Big Life Foundation)",
+       "url": "https://biglife.org/maasai-olympics/"
+      }
+     ],
+     "video": "videos/2026-12-13-b.mp4",
+     "video_mb": 6.09,
+     "duration": 582.17,
+     "chapters": [
+      4.0,
+      67.57,
+      392.0,
+      447.3,
+      510.87
+     ],
+     "practice": [
+      70.17,
+      92.67,
+      123.23,
+      161.93,
+      179.83,
+      219.33,
+      253.97,
+      290.17,
+      307.57,
+      332.77,
+      370.8
+     ],
+     "exmarks": [
+      109.27,
+      143.33,
+      204.43,
+      238.33,
+      274.97,
+      355.37
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-12",
    "weekday_ko": "토",
    "stories": [
