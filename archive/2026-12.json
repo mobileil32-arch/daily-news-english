@@ -2,6 +2,764 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-12",
+   "weekday_ko": "토",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "경제",
+     "voice": "af_heart",
+     "speed": 1.0,
+     "headline_en": "Nissan to Invest $1.4 Billion in U.S. Plants",
+     "headline_ko": "닛산, 미국 공장에 14억 달러 투자",
+     "sentences": [
+      {
+       "en": "Nissan says it will invest $1.4 billion in its American factories.",
+       "say": "Nissan says it will invest one point four billion dollars in its American factories.",
+       "ko": "닛산이 미국 공장에 14억 달러를 투자하겠다고 밝혔습니다.",
+       "hl": [
+        "invest"
+       ],
+       "visual": {
+        "icons": [
+         "automobile",
+         "factory"
+        ],
+        "big": "$1.4B",
+        "label": "Nissan's U.S. investment"
+       }
+      },
+      {
+       "en": "The money will go to three plants in Tennessee and Mississippi.",
+       "ko": "이 자금은 테네시주와 미시시피주에 있는 공장 세 곳에 투입됩니다.",
+       "hl": [
+        "go to"
+       ],
+       "visual": {
+        "icons": [
+         "factory",
+         "round-pushpin"
+        ],
+        "big": "3 plants",
+        "label": "Tennessee + Mississippi"
+       }
+      },
+      {
+       "en": "The automaker expects the plan to create about 1,500 jobs through 2030.",
+       "say": "The automaker expects the plan to create about fifteen hundred jobs through twenty thirty.",
+       "ko": "닛산은 이번 계획으로 2030년까지 약 1,500개의 일자리가 생길 것으로 예상합니다.",
+       "hl": [
+        "create about 1,500 jobs"
+       ],
+       "visual": {
+        "icons": [
+         "man-construction-worker",
+         "woman-construction-worker"
+        ],
+        "big": "1,500 jobs",
+        "label": "New jobs through 2030"
+       }
+      },
+      {
+       "en": "Nearly $700 million is set aside for two plants in Tennessee.",
+       "say": "Nearly seven hundred million dollars is set aside for two plants in Tennessee.",
+       "ko": "약 7억 달러는 테네시주의 공장 두 곳에 배정됐습니다.",
+       "hl": [
+        "is set aside for"
+       ],
+       "visual": {
+        "icons": [
+         "money-bag",
+         "factory"
+        ],
+        "big": "$700M",
+        "label": "Two Tennessee plants"
+       }
+      },
+      {
+       "en": "Starting in the summer of 2028, they will build a new hybrid version of the Rogue SUV.",
+       "say": "Starting in the summer of twenty twenty-eight, they will build a new hybrid version of the Rogue S.U.V.",
+       "ko": "2028년 여름부터 이 공장들은 SUV 로그의 새 하이브리드 모델을 생산합니다.",
+       "hl": [
+        "Starting in",
+        "a new hybrid version of"
+       ],
+       "visual": {
+        "icons": [
+         "sport-utility-vehicle",
+         "high-voltage"
+        ],
+        "big": "2028",
+        "label": "Rogue Hybrid"
+       }
+      },
+      {
+       "en": "Another $700 million will turn the Mississippi plant into a hub for bigger vehicles.",
+       "say": "Another seven hundred million dollars will turn the Mississippi plant into a hub for bigger vehicles.",
+       "ko": "나머지 7억 달러는 미시시피 공장을 대형 차량 생산의 중심지로 바꾸는 데 쓰입니다.",
+       "hl": [
+        "turn the Mississippi plant into",
+        "a hub for"
+       ],
+       "visual": {
+        "icons": [
+         "factory",
+         "pickup-truck"
+        ],
+        "big": "$700M",
+        "label": "Mississippi plant"
+       }
+      },
+      {
+       "en": "The plant will build five rugged SUVs and pickups, led by the return of the Xterra.",
+       "say": "The plant will build five rugged S.U.V.s and pickups, led by the return of the Ex-terra.",
+       "ko": "이 공장은 튼튼한 SUV와 픽업트럭 다섯 종을 생산하는데, 그 선두에는 엑스테라의 귀환이 있습니다.",
+       "hl": [
+        "led by",
+        "the return of"
+       ],
+       "visual": {
+        "icons": [
+         "sport-utility-vehicle",
+         "pickup-truck"
+        ],
+        "big": "5 models",
+        "label": "SUVs and pickups"
+       }
+      },
+      {
+       "en": "The Xterra is due to arrive in the summer of 2029.",
+       "say": "The Ex-terra is due to arrive in the summer of twenty twenty-nine.",
+       "ko": "엑스테라는 2029년 여름에 출시될 예정입니다.",
+       "hl": [
+        "is due to"
+       ],
+       "visual": {
+        "icons": [
+         "spiral-calendar",
+         "sport-utility-vehicle"
+        ],
+        "big": "2029",
+        "label": "Xterra returns"
+       }
+      },
+      {
+       "en": "The plant will not make fully electric cars, a shift from earlier plans.",
+       "ko": "이 공장에서는 순수 전기차를 만들지 않는데, 이는 이전 계획에서 바뀐 것입니다.",
+       "hl": [
+        "fully electric",
+        "a shift from"
+       ],
+       "visual": {
+        "icons": [
+         "electric-plug",
+         "prohibited"
+        ],
+        "label": "No EVs at this plant"
+       }
+      },
+      {
+       "en": "Nissan says the goal is to build more of its cars close to the customers who buy them.",
+       "ko": "닛산은 차를 사는 고객과 가까운 곳에서 더 많은 차를 만드는 것이 목표라고 말합니다.",
+       "hl": [
+        "close to"
+       ],
+       "visual": {
+        "icons": [
+         "automobile",
+         "house"
+        ],
+        "label": "Build where you sell"
+       }
+      },
+      {
+       "en": "Leaders in both states welcomed the news as a big win for local workers.",
+       "ko": "두 주의 주지사들은 이 소식을 지역 근로자들에게 큰 성과라며 반겼습니다.",
+       "hl": [
+        "welcomed the news",
+        "a big win"
+       ],
+       "visual": {
+        "icons": [
+         "classical-building",
+         "clapping-hands"
+        ],
+        "label": "A win for local workers"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "set aside",
+       "match": "set aside",
+       "meaning": "(돈·시간 등을) 따로 떼어 두다, 배정하다",
+       "note": "수동태 'be set aside for ~'는 '~용으로 배정되다'",
+       "examples": [
+        {
+         "en": "I set aside some money every month for our family trip.",
+         "ko": "가족 여행을 위해 매달 돈을 조금씩 따로 모아 둬요."
+        },
+        {
+         "en": "Let's set aside an hour on Friday to plan the party.",
+         "ko": "금요일에 한 시간 따로 내서 파티 계획을 세우자."
+        },
+        {
+         "en": "This room is set aside for quiet reading.",
+         "ko": "이 방은 조용히 책 읽는 용도로 정해져 있어요."
+        }
+       ]
+      },
+      {
+       "phrase": "a hub for",
+       "meaning": "~의 중심지, 거점",
+       "note": "hub는 바퀴의 중심축에서 나온 말로, 사람·물자·활동이 모이는 곳",
+       "examples": [
+        {
+         "en": "Seoul has become a hub for K-pop fans from around the world.",
+         "ko": "서울은 전 세계 K팝 팬들의 중심지가 됐습니다."
+        },
+        {
+         "en": "The new station will be a hub for buses and trains.",
+         "ko": "새 역은 버스와 기차의 환승 거점이 될 거예요."
+        },
+        {
+         "en": "This café is a hub for students during exam season.",
+         "ko": "이 카페는 시험 기간에 학생들이 모이는 곳이에요."
+        }
+       ]
+      },
+      {
+       "phrase": "led by",
+       "meaning": "~을 앞세워, ~가 이끄는",
+       "note": "무리나 흐름의 맨 앞에 무엇이 있는지 말할 때",
+       "examples": [
+        {
+         "en": "The team, led by its young captain, won the final.",
+         "ko": "젊은 주장이 이끄는 그 팀이 결승에서 이겼습니다."
+        },
+        {
+         "en": "Prices went up last month, led by food and gas.",
+         "ko": "지난달 물가는 식료품과 휘발유를 중심으로 올랐어요."
+        },
+        {
+         "en": "Our city tour was led by a friendly local guide.",
+         "ko": "우리 시내 투어는 친절한 현지 가이드가 안내했어요."
+        }
+       ]
+      },
+      {
+       "phrase": "be due to",
+       "match": "is due to",
+       "meaning": "~할 예정이다",
+       "note": "일정이 정해진 일에 씀; due to + 명사는 '~때문에'",
+       "examples": [
+        {
+         "en": "My flight is due to land at seven.",
+         "ko": "제 비행기는 7시에 도착할 예정이에요.",
+         "hl": [
+          "is due to"
+         ]
+        },
+        {
+         "en": "The new library is due to open in March.",
+         "ko": "새 도서관은 3월에 문을 열 예정입니다.",
+         "hl": [
+          "is due to"
+         ]
+        },
+        {
+         "en": "The report was due to come out last week, but it was delayed.",
+         "ko": "그 보고서는 지난주에 나올 예정이었지만 늦어졌어요.",
+         "hl": [
+          "was due to"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "a shift from",
+       "meaning": "~에서의 변화, 전환",
+       "note": "a shift from A to B: A에서 B로의 전환",
+       "examples": [
+        {
+         "en": "Working from home was a big shift from office life.",
+         "ko": "재택근무는 사무실 생활과는 크게 달라진 방식이었어요."
+        },
+        {
+         "en": "The new menu is a shift from their usual style.",
+         "ko": "새 메뉴는 그 가게의 평소 스타일과 달라요."
+        },
+        {
+         "en": "We saw a shift from cash to card payments.",
+         "ko": "현금에서 카드 결제로 바뀌는 흐름이 보였어요."
+        }
+       ]
+      },
+      {
+       "phrase": "welcome the news",
+       "match": "welcomed the news",
+       "meaning": "소식을 반기다",
+       "note": "welcome은 사람뿐 아니라 소식·결정·변화를 반길 때도 씀",
+       "examples": [
+        {
+         "en": "Parents welcomed the news of a longer winter break.",
+         "ko": "부모님들은 겨울방학이 길어진다는 소식을 반겼어요.",
+         "hl": [
+          "welcomed the news"
+         ]
+        },
+        {
+         "en": "Fans welcomed the news that the band is coming back.",
+         "ko": "팬들은 그 밴드가 돌아온다는 소식을 반겼습니다.",
+         "hl": [
+          "welcomed the news"
+         ]
+        },
+        {
+         "en": "Not everyone will welcome the news about higher fees.",
+         "ko": "요금 인상 소식을 모두가 반기지는 않을 거예요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Nissan invests $1.4 billion in U.S. manufacturing to power next-generation SUVs, trucks and hybrids (Nissan, Dec. 11, 2026)",
+       "url": "https://usa.nissannews.com/en-US/releases/nissan-invests-one-point-four-billion-in-us-manufacturing-to-power-next-generation-suvs-trucks-and-hybrids"
+      },
+      {
+       "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks (CNBC, Dec. 11, 2026)",
+       "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html"
+      },
+      {
+       "title": "Nissan plans to invest $1.4 billion in U.S. plants for hybrid SUVs and trucks (Quartz, Dec. 11, 2026)",
+       "url": "https://qz.com/nissan-invest-1-4-billion-us-plants-hybrids-trucks-121126"
+      }
+     ],
+     "video": "videos/2026-12-12-a.mp4",
+     "video_mb": 6.1,
+     "duration": 586.07,
+     "chapters": [
+      4.0,
+      66.17,
+      399.17,
+      453.97,
+      516.13
+     ],
+     "practice": [
+      68.77,
+      90.17,
+      106.27,
+      127.27,
+      163.97,
+      188.17,
+      229.97,
+      272.43,
+      305.87,
+      341.4,
+      361.6
+     ],
+     "exmarks": [
+      146.47,
+      211.17,
+      254.47,
+      289.03,
+      324.17,
+      381.1
+     ]
+    },
+    {
+     "id": "b",
+     "topic_ko": "과학",
+     "voice": "af_bella",
+     "speed": 1.0,
+     "headline_en": "NASA's Mars Odyssey Ends 25-Year Mission",
+     "headline_ko": "NASA 화성 탐사선 오디세이, 25년 임무 마쳐",
+     "sentences": [
+      {
+       "en": "After more than 25 years at Mars, NASA's Odyssey spacecraft has finally signed off.",
+       "say": "After more than twenty-five years at Mars, NASA's Odyssey spacecraft has finally signed off.",
+       "ko": "화성에서 25년 넘게 활동한 NASA의 탐사선 오디세이가 마침내 작별을 고했습니다.",
+       "hl": [
+        "signed off"
+       ],
+       "visual": {
+        "icons": [
+         "satellite",
+         "red-circle"
+        ],
+        "big": "25+ years",
+        "label": "Mars Odyssey"
+       }
+      },
+      {
+       "en": "Engineers sent the orbiter its last commands on December 7.",
+       "say": "Engineers sent the orbiter its last commands on December seventh.",
+       "ko": "엔지니어들은 12월 7일 이 궤도선에 마지막 명령을 보냈습니다.",
+       "hl": [
+        "its last commands"
+       ],
+       "visual": {
+        "icons": [
+         "satellite-antenna",
+         "spiral-calendar"
+        ],
+        "big": "Dec. 7",
+        "label": "Final commands sent"
+       }
+      },
+      {
+       "en": "Odyssey was launched in April 2001 and reached Mars that October.",
+       "say": "Odyssey was launched in April two thousand one and reached Mars that October.",
+       "ko": "오디세이는 2001년 4월에 발사돼 그해 10월 화성에 도착했습니다.",
+       "hl": [
+        "was launched"
+       ],
+       "visual": {
+        "icons": [
+         "rocket",
+         "red-circle"
+        ],
+        "big": "2001",
+        "label": "Launch and arrival"
+       }
+      },
+      {
+       "en": "It was built to last about two and a half years, but it kept going for more than 25.",
+       "say": "It was built to last about two and a half years, but it kept going for more than twenty-five.",
+       "ko": "원래 약 2년 반 동안 쓰도록 만들어졌지만, 25년 넘게 계속 작동했습니다.",
+       "hl": [
+        "built to last",
+        "kept going"
+       ],
+       "visual": {
+        "icons": [
+         "hourglass-done"
+        ],
+        "from": "2.5 yrs",
+        "to": "25+ yrs",
+        "label": "Planned vs. actual"
+       }
+      },
+      {
+       "en": "Along the way, it circled the Red Planet more than 100,000 times.",
+       "say": "Along the way, it circled the Red Planet more than one hundred thousand times.",
+       "ko": "그동안 오디세이는 붉은 행성 주위를 10만 번 넘게 돌았습니다.",
+       "hl": [
+        "Along the way",
+        "the Red Planet"
+       ],
+       "visual": {
+        "icons": [
+         "satellite",
+         "counterclockwise-arrows-button"
+        ],
+        "big": "100,000+",
+        "label": "Orbits around Mars"
+       }
+      },
+      {
+       "en": "Its instruments made the first global map of the minerals on the Martian surface.",
+       "ko": "오디세이의 관측 장비는 화성 표면 광물의 첫 전체 지도를 만들었습니다.",
+       "hl": [
+        "the first global map"
+       ],
+       "visual": {
+        "icons": [
+         "world-map",
+         "gem-stone"
+        ],
+        "label": "First global mineral map"
+       }
+      },
+      {
+       "en": "It also found evidence of water ice hiding just below the surface.",
+       "ko": "또 표면 바로 아래에 물 얼음이 숨어 있다는 증거도 찾아냈습니다.",
+       "hl": [
+        "evidence of",
+        "just below the surface"
+       ],
+       "visual": {
+        "icons": [
+         "ice",
+         "magnifying-glass-tilted-left"
+        ],
+        "label": "Ice under the surface"
+       }
+      },
+      {
+       "en": "For years, it served as a messenger, passing data from rovers on the ground back to Earth.",
+       "ko": "오랫동안 오디세이는 지상의 탐사 로버가 보낸 자료를 지구로 전달하는 전령 역할을 했습니다.",
+       "hl": [
+        "served as",
+        "back to Earth"
+       ],
+       "visual": {
+        "icons": [
+         "robot",
+         "satellite-antenna",
+         "globe-showing-americas"
+        ],
+        "label": "Data relay for rovers"
+       }
+      },
+      {
+       "en": "The end came after another of the wheels that keep it pointed the right way broke down.",
+       "ko": "임무가 끝난 건 탐사선의 방향을 바로잡아 주는 바퀴 장치가 하나 더 고장 났기 때문입니다.",
+       "hl": [
+        "the right way",
+        "broke down"
+       ],
+       "visual": {
+        "icons": [
+         "gear",
+         "wrench"
+        ],
+        "label": "A steering wheel failed"
+       }
+      },
+      {
+       "en": "Relying on its thrusters instead nearly burned through what was left of its fuel.",
+       "ko": "대신 추진기에 의존하다 보니 남아 있던 연료를 거의 다 써 버렸습니다.",
+       "hl": [
+        "Relying on",
+        "burned through"
+       ],
+       "visual": {
+        "icons": [
+         "fuel-pump",
+         "low-battery"
+        ],
+        "label": "Almost out of fuel"
+       }
+      },
+      {
+       "en": "Now NASA has just one working orbiter left at Mars.",
+       "ko": "이제 화성 궤도에 남아 작동 중인 NASA 궤도선은 단 한 대뿐입니다.",
+       "hl": [
+        "just one",
+        "left"
+       ],
+       "visual": {
+        "icons": [
+         "satellite",
+         "red-circle"
+        ],
+        "big": "1 left",
+        "label": "NASA orbiters at Mars"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "sign off",
+       "match": "signed off",
+       "meaning": "(방송·일을) 마무리하다, 작별 인사를 하다",
+       "note": "sign off on ~ 은 '~을 승인하다'라는 다른 뜻",
+       "examples": [
+        {
+         "en": "The radio host signed off with her favorite song.",
+         "ko": "라디오 진행자는 좋아하는 노래로 방송을 마무리했어요.",
+         "hl": [
+          "signed off"
+         ]
+        },
+        {
+         "en": "I'll sign off for today and see you tomorrow.",
+         "ko": "오늘은 여기서 마칠게요, 내일 봐요."
+        },
+        {
+         "en": "He signed off his email with a short thank-you.",
+         "ko": "그는 짧은 감사 인사로 이메일을 끝맺었어요.",
+         "hl": [
+          "signed off"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "keep going",
+       "match": "kept going",
+       "meaning": "계속하다, 멈추지 않고 이어 가다",
+       "note": "기계·사람이 예상보다 오래 버틸 때도 씀",
+       "examples": [
+        {
+         "en": "Don't stop now. Keep going!",
+         "ko": "지금 멈추지 마. 계속해!",
+         "hl": [
+          "Keep going"
+         ]
+        },
+        {
+         "en": "My old laptop kept going for ten years.",
+         "ko": "내 오래된 노트북은 10년이나 버텼어요.",
+         "hl": [
+          "kept going"
+         ]
+        },
+        {
+         "en": "Even in the rain, the runners kept going.",
+         "ko": "비가 오는데도 주자들은 계속 달렸어요.",
+         "hl": [
+          "kept going"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "along the way",
+       "match": "Along the way",
+       "meaning": "그 과정에서, 도중에",
+       "note": "문장 맨 앞이나 끝에 자주 씀",
+       "examples": [
+        {
+         "en": "We made a lot of friends along the way.",
+         "ko": "그 과정에서 우리는 많은 친구를 사귀었어요."
+        },
+        {
+         "en": "Let's stop for coffee along the way.",
+         "ko": "가는 길에 커피 한잔하고 가자."
+        },
+        {
+         "en": "You'll make mistakes along the way, and that's okay.",
+         "ko": "하다 보면 실수도 할 텐데, 괜찮아요."
+        }
+       ]
+      },
+      {
+       "phrase": "serve as",
+       "match": "served as",
+       "meaning": "~의 역할을 하다, ~로 쓰이다",
+       "note": "사람·물건 모두에 씀",
+       "examples": [
+        {
+         "en": "The old school now serves as a library.",
+         "ko": "그 옛 학교는 지금 도서관으로 쓰이고 있어요.",
+         "hl": [
+          "serves as"
+         ]
+        },
+        {
+         "en": "This app serves as my daily planner.",
+         "ko": "이 앱이 제 하루 일정표 역할을 해요.",
+         "hl": [
+          "serves as"
+         ]
+        },
+        {
+         "en": "She served as team captain for two years.",
+         "ko": "그녀는 2년 동안 팀 주장을 맡았어요.",
+         "hl": [
+          "served as"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "break down",
+       "match": "broke down",
+       "meaning": "(기계가) 고장 나다",
+       "note": "자동차·엘리베이터·기계에 자주 씀",
+       "examples": [
+        {
+         "en": "Our car broke down on the highway.",
+         "ko": "우리 차가 고속도로에서 고장 났어요.",
+         "hl": [
+          "broke down"
+         ]
+        },
+        {
+         "en": "The printer always breaks down before a deadline.",
+         "ko": "프린터는 꼭 마감 직전에 고장 나요.",
+         "hl": [
+          "breaks down"
+         ]
+        },
+        {
+         "en": "If the elevator breaks down, take the stairs.",
+         "ko": "엘리베이터가 고장 나면 계단을 이용하세요.",
+         "hl": [
+          "breaks down"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "burn through",
+       "match": "burned through",
+       "meaning": "(돈·연료·자원을) 빠르게 다 써 버리다",
+       "note": "돈이나 배터리를 순식간에 쓸 때 일상에서도 자주 씀",
+       "examples": [
+        {
+         "en": "We burned through our travel budget in three days.",
+         "ko": "우리는 사흘 만에 여행 예산을 다 써 버렸어요.",
+         "hl": [
+          "burned through"
+         ]
+        },
+        {
+         "en": "Video calls burn through my phone battery.",
+         "ko": "영상 통화를 하면 휴대폰 배터리가 금방 닳아요."
+        },
+        {
+         "en": "The startup burned through its cash in a year.",
+         "ko": "그 스타트업은 1년 만에 자금을 다 소진했어요.",
+         "hl": [
+          "burned through"
+         ]
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "NASA shuts down Mars Odyssey orbiter mission after 25 years exploring Red Planet (Science Times, Dec. 10, 2026)",
+       "url": "https://www.sciencetimes.com/articles/63031/20261210/nasa-shuts-down-mars-odyssey-orbiter-mission-after-25-years-exploring-red-planet.htm"
+      },
+      {
+       "title": "Mars Odyssey's 25-year mission ends (WPXI, Dec. 2026)",
+       "url": "https://www.wpxi.com/news/trending/mars-odysseys-25-year-mission-ends/NC5STLWP5ZEHFPGBRQLNUO3L2Q/"
+      },
+      {
+       "title": "NASA Ends Mars Odyssey Mission After More Than 25 Years at Mars (EconoTimes, Dec. 2026)",
+       "url": "https://econotimes.com/NASA-Ends-Mars-Odyssey-Mission-After-More-Than-25-Years-at-Mars-1784971"
+      }
+     ],
+     "video": "videos/2026-12-12-b.mp4",
+     "video_mb": 5.85,
+     "duration": 562.73,
+     "chapters": [
+      4.0,
+      63.73,
+      380.13,
+      435.57,
+      495.3
+     ],
+     "practice": [
+      66.33,
+      105.83,
+      123.33,
+      143.43,
+      179.93,
+      214.5,
+      234.3,
+      252.3,
+      290.4,
+      327.6,
+      364.03
+     ],
+     "exmarks": [
+      88.53,
+      164.03,
+      198.73,
+      274.7,
+      311.3,
+      347.7
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-11",
    "weekday_ko": "금",
    "stories": [
