@@ -26,7 +26,7 @@ History accumulates month by month; videos are kept on the site up to ~900 MB (n
    - illustrations (Microsoft Fluent Emoji, MIT): `cd /home/claude/dne && npm pack @iconify-json/fluent-emoji-flat@1.2.6 && tar xzf iconify-json-fluent-emoji-flat-1.2.6.tgz` → `package/icons.json`.
      Icon names are kebab-case emoji names, e.g. money-bag, dollar-banknote, chart-increasing, chart-decreasing, classical-building, office-building, house, factory, shopping-cart, receipt, spiral-calendar, hourglass-done, rocket, satellite, collision, handshake, raising-hands, thumbs-up, warning, package, man-technologist, woman-office-worker, man-construction-worker, globe-showing-americas, airplane, automobile, fuel-pump, oil-drum, high-voltage, light-bulb, robot, laptop, mobile-phone, hospital, school, trophy, tornado, snowflake, fire, sun-behind-small-cloud, cloud-with-rain, vs-button.
      Check a name: `python3 -c "import json;d=json.load(open('package/icons.json'))['icons'];print([k for k in d if 'WORD' in k])"`.
-5. Pick TWO stories from the last ~24–48 hours, from different areas (e.g. one economy/business, one tech/science/world/culture/sports). Avoid gore, crime detail and partisan fights; never repeat a story already in `/home/claude/site/archive/<month>.json`. Confirm key facts in at least two sources.
+5. Pick TWO stories (A standard, B advanced — see "Two levels" below) from the last ~24–48 hours, from different areas (e.g. one economy/business, one tech/science/world/culture/sports). Avoid gore, crime detail and partisan fights; never repeat a story already in `/home/claude/site/archive/<month>.json`. Confirm key facts in at least two sources.
 6. Write `/home/claude/dne/day.json` (schema below); the script in your own anchor-style words, never copied sentences. Date and weekday in Korea time (TZ=Asia/Seoul).
 7. Build:
    `cd /home/claude/dne && python3 pipeline/make_episode.py day.json --out out --models models --icons package/icons.json --archive-dir /home/claude/site/archive`
@@ -65,10 +65,13 @@ History accumulates month by month; videos are kept on the site up to ~900 MB (n
 ```
 `visual` options: `icons` (1–3 names), and optionally `big` (a short figure such as "16 states", "$7.25", "2009") or `from` + `to` (e.g. "$13.73" → "$15.00"), and `label` (≤ 30 chars, English).
 
+## Two levels (the user asked for this on 2026-12-13)
+- **Story A = standard.** Voice `af_heart` or `af_bella`, speed 1.0. 9–11 sentences, 140–170 words, each sentence 8–24 words.
+- **Story B = advanced (고급).** `topic_ko` ends with ` · 고급` (e.g. "경제 · 고급"). Voice `bm_george` (British male; the pipeline switches to British pronunciation for any `bm_`/`bf_` voice), speed 1.15. British spelling (signalling, programme, labour). 9–11 sentences, 170–200 words, each sentence 12–30 words. Write it the way a BBC / Reuters / FT broadcast actually sounds: dense, idiomatic, real newsroom language — e.g. throw cold water on, bear the brunt of, stave off, rein in, weigh on, on the back of, come under fire, a far cry from, double down on, err on the side of caution, in the offing, take a toll on. Choose a story that naturally carries this kind of language (markets, business strategy, science policy, culture analysis), still avoiding gore and partisan fights.
+
 ## Writing rules
-- Each story: 9–11 sentences, 140–170 words (about one minute). Each sentence 8–24 words. Broadcast style: lead, key facts and numbers, context, both sides if there is disagreement.
+- Broadcast style: lead, key facts and numbers, context, both sides if there is disagreement. Length and sentence limits per level above.
 - Every sentence with a number or symbol ($, %, decimals, years, dates) gets `say` with the numbers in words.
 - `hl`: 0–2 useful phrases per sentence, exactly as in `en`.
-- `expressions`: 5–6 per story, each found in a sentence (use `match` for inflected forms). 3 everyday examples each, with natural Korean.
+- `expressions`: 5–6 per story, each found in a sentence (use `match` for inflected forms). 3 everyday examples each, with natural Korean. **Never pick textbook basics** a Korean high-school graduate already knows (depend on, lead to, look for, be able to, a lot of, according to, because of, such as, increase/decrease). Pick living news collocations, idioms and phrasal verbs. In story B every expression must be C1-level or above, and `note` explains the nuance or register (e.g. "기사체·다소 격식", "구어적·비유적").
 - `visual`: one per sentence; icons that show the sentence's subject; the sentence's key number in `big`.
-- Voices that sound good: af_heart, af_bella (use a different one for each story).

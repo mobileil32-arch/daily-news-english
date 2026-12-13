@@ -490,7 +490,8 @@ class Voice:
     def say(self, text, voice, speed=1.0):
         key = (text, voice, speed)
         if key not in self.cache:
-            a, sr = self.k.create(text, voice=voice, speed=speed, lang="en-us")
+            lang = "en-gb" if voice.startswith("b") else "en-us"  # bf_/bm_ voices are British
+            a, sr = self.k.create(text, voice=voice, speed=speed, lang=lang)
             a = np.asarray(a, dtype=np.float32)
             if sr != SR:
                 raise RuntimeError(f"unexpected sample rate {sr}")
