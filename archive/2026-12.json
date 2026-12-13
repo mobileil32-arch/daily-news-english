@@ -2,6 +2,742 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-14",
+   "weekday_ko": "월",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "스포츠",
+     "voice": "af_heart",
+     "speed": 1.0,
+     "headline_en": "Ohio State's Jeremiah Smith Wins the Heisman Trophy",
+     "headline_ko": "오하이오주립대 제러마이아 스미스, 하이즈먼 트로피 수상",
+     "sentences": [
+      {
+       "en": "Ohio State wide receiver Jeremiah Smith has won the Heisman Trophy, college football's top individual prize.",
+       "ko": "오하이오주립대의 와이드 리시버 제러마이아 스미스가 대학 미식축구 최고의 개인상인 하이즈먼 트로피를 받았습니다.",
+       "hl": [
+        "top individual prize"
+       ],
+       "visual": {
+        "icons": [
+         "american-football",
+         "trophy"
+        ],
+        "big": "Heisman",
+        "label": "College football's top prize"
+       }
+      },
+      {
+       "en": "Smith beat out Utah quarterback Devon Dampier at Saturday's ceremony in New York, and it wasn't close.",
+       "ko": "스미스는 토요일 뉴욕에서 열린 시상식에서 유타대 쿼터백 데번 댐피어를 제쳤는데, 그것도 큰 차이였습니다.",
+       "hl": [
+        "beat out",
+        "it wasn't close"
+       ],
+       "visual": {
+        "icons": [
+         "1st-place-medal",
+         "statue-of-liberty"
+        ],
+        "label": "Saturday night in New York"
+       }
+      },
+      {
+       "en": "He piled up 2,341 points and 618 first-place votes, nearly 500 points ahead of Dampier.",
+       "say": "He piled up two thousand three hundred forty-one points and six hundred eighteen first-place votes, nearly five hundred points ahead of Dampier.",
+       "ko": "그는 2,341점과 1위 표 618장을 쓸어 담으며 댐피어를 500점 가까이 앞섰습니다.",
+       "hl": [
+        "piled up",
+        "first-place votes"
+       ],
+       "visual": {
+        "icons": [
+         "ballot-box-with-ballot",
+         "bar-chart"
+        ],
+        "big": "2,341 pts",
+        "label": "618 first-place votes"
+       }
+      },
+      {
+       "en": "Smith led the nation with 1,572 receiving yards and 20 touchdown catches this season.",
+       "say": "Smith led the nation with one thousand five hundred seventy-two receiving yards and twenty touchdown catches this season.",
+       "ko": "스미스는 이번 시즌 리시빙 1,572야드와 터치다운 캐치 20개로 전국 1위에 올랐습니다.",
+       "hl": [
+        "led the nation"
+       ],
+       "visual": {
+        "icons": [
+         "man-running",
+         "american-football"
+        ],
+        "big": "1,572 yds",
+        "label": "20 touchdown catches"
+       }
+      },
+      {
+       "en": "Quarterbacks usually walk away with the trophy, so a win by a receiver is rare.",
+       "ko": "이 트로피는 대개 쿼터백들이 가져가기 때문에, 리시버가 상을 받는 일은 드뭅니다.",
+       "hl": [
+        "walk away with"
+       ],
+       "visual": {
+        "icons": [
+         "trophy",
+         "glowing-star"
+        ],
+        "label": "A rare win for a receiver"
+       }
+      },
+      {
+       "en": "The last full-time wide receiver to take home the award was Alabama's DeVonta Smith in 2020.",
+       "say": "The last full-time wide receiver to take home the award was Alabama's DeVonta Smith in twenty twenty.",
+       "ko": "이 상을 받은 마지막 전업 와이드 리시버는 2020년 앨라배마대의 데본타 스미스였습니다.",
+       "hl": [
+        "take home"
+       ],
+       "visual": {
+        "icons": [
+         "spiral-calendar",
+         "sports-medal"
+        ],
+        "big": "2020",
+        "label": "Last receiver: DeVonta Smith"
+       }
+      },
+      {
+       "en": "Smith's win stands out even more because Ohio State struggled this year, finishing 8-4.",
+       "say": "Smith's win stands out even more because Ohio State struggled this year, finishing eight and four.",
+       "ko": "오하이오주립대가 올해 8승 4패로 고전했다는 점에서 스미스의 수상은 더욱 눈에 띕니다.",
+       "hl": [
+        "stands out",
+        "struggled"
+       ],
+       "visual": {
+        "icons": [
+         "chart-decreasing",
+         "american-football"
+        ],
+        "big": "8-4",
+        "label": "A tough season for Ohio State"
+       }
+      },
+      {
+       "en": "No player from a team with four or more losses had won the Heisman since 1969.",
+       "say": "No player from a team with four or more losses had won the Heisman since nineteen sixty-nine.",
+       "ko": "4패 이상을 기록한 팀에서 하이즈먼 수상자가 나온 것은 1969년 이후 처음입니다.",
+       "hl": [
+        "four or more"
+       ],
+       "visual": {
+        "icons": [
+         "hourglass-done",
+         "trophy"
+        ],
+        "big": "1969",
+        "label": "First since 1969"
+       }
+      },
+      {
+       "en": "It is Ohio State's eighth Heisman, and its first since quarterback Troy Smith in 2006.",
+       "say": "It is Ohio State's eighth Heisman, and its first since quarterback Troy Smith in two thousand six.",
+       "ko": "오하이오주립대로서는 여덟 번째 하이즈먼이자, 2006년 쿼터백 트로이 스미스 이후 첫 수상입니다.",
+       "hl": [
+        "its first since"
+       ],
+       "visual": {
+        "icons": [
+         "school",
+         "trophy"
+        ],
+        "big": "8th",
+        "label": "First OSU winner since 2006"
+       }
+      },
+      {
+       "en": "Smith is now in the running to be the first pick in next spring's NFL Draft.",
+       "ko": "스미스는 이제 내년 봄 NFL 드래프트에서 전체 1순위 후보로 거론되고 있습니다.",
+       "hl": [
+        "in the running",
+        "first pick"
+       ],
+       "visual": {
+        "icons": [
+         "1st-place-medal",
+         "spiral-calendar"
+        ],
+        "big": "No. 1?",
+        "label": "2027 NFL Draft"
+       }
+      },
+      {
+       "en": "For now, he gets to savor a night that puts his name alongside college football legends.",
+       "ko": "지금은 대학 미식축구 전설들과 이름을 나란히 올린 이 밤을 만끽하면 됩니다.",
+       "hl": [
+        "savor",
+        "alongside"
+       ],
+       "visual": {
+        "icons": [
+         "party-popper",
+         "star"
+        ],
+        "label": "A night to savor"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "beat out",
+       "meaning": "(경쟁에서) ~를 제치다, 이기다",
+       "note": "수상·선발·계약 경쟁에서 상대를 따돌릴 때. beat out A for B = B를 두고 A를 제치다.",
+       "examples": [
+        {
+         "en": "Our team beat out three other companies for the contract.",
+         "ko": "우리 팀이 다른 세 회사를 제치고 그 계약을 따냈어요."
+        },
+        {
+         "en": "She beat out hundreds of applicants to land the job.",
+         "ko": "그녀는 수백 명의 지원자를 제치고 그 일자리를 얻었어요."
+        },
+        {
+         "en": "The small cafe beat out the big chains in the city's coffee awards.",
+         "ko": "그 작은 카페가 시 커피 시상식에서 대형 체인점들을 제쳤어요."
+        }
+       ]
+      },
+      {
+       "phrase": "it wasn't close",
+       "meaning": "큰 차이로 끝났다, 비교가 안 됐다",
+       "note": "구어체. 경기·투표·비교에서 압도적인 차이를 강조할 때. 접전이었다면 It was close.",
+       "examples": [
+        {
+         "en": "We asked everyone which pizza was better, and it wasn't close.",
+         "ko": "어느 피자가 더 맛있는지 다들 물어봤는데, 비교가 안 됐어요."
+        },
+        {
+         "en": "He won the race, and honestly, it wasn't close.",
+         "ko": "그가 경주에서 이겼는데, 솔직히 큰 차이였어요."
+        },
+        {
+         "en": "Who's the best player on the team? It isn't even close.",
+         "ko": "팀에서 누가 제일 잘하냐고요? 비교도 안 돼요.",
+         "hl": [
+          "it isn't even close"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "pile up",
+       "match": "piled up",
+       "meaning": "(점수·기록·일 등을) 잔뜩 쌓다; 쌓이다",
+       "note": "타동사로 '많이 쌓아 올리다', 자동사로 '(일·빚 등이) 쌓이다'. 스포츠 기사에서 점수·기록을 몰아칠 때 자주 씀.",
+       "examples": [
+        {
+         "en": "Dirty dishes piled up in the sink while we were away.",
+         "ko": "우리가 집을 비운 사이 싱크대에 설거지가 잔뜩 쌓였어요."
+        },
+        {
+         "en": "The team piled up forty points in the first half.",
+         "ko": "그 팀은 전반에만 40점을 몰아쳤어요."
+        },
+        {
+         "en": "Don't let your emails pile up over the holidays.",
+         "ko": "연휴 동안 이메일이 쌓이지 않게 하세요."
+        }
+       ]
+      },
+      {
+       "phrase": "walk away with",
+       "meaning": "(상·이익을) 거머쥐다, 차지하다",
+       "note": "상·상금·승리를 '들고 가다'. 비교적 손쉽게 차지했다는 뉘앙스가 있음.",
+       "examples": [
+        {
+         "en": "She walked away with first prize in the baking contest.",
+         "ko": "그녀는 제빵 대회에서 1등상을 거머쥐었어요.",
+         "hl": [
+          "walked away with"
+         ]
+        },
+        {
+         "en": "Every child walked away with a small gift.",
+         "ko": "아이들 모두 작은 선물을 하나씩 받아 갔어요.",
+         "hl": [
+          "walked away with"
+         ]
+        },
+        {
+         "en": "The movie walked away with five awards last night.",
+         "ko": "그 영화는 어젯밤 상을 다섯 개나 휩쓸었어요.",
+         "hl": [
+          "walked away with"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "take home",
+       "meaning": "(상·우승을) 차지하다; (세후 급여로) 손에 쥐다",
+       "note": "take home the award/title = 상·타이틀을 타다. take-home pay = 세후 실수령액.",
+       "examples": [
+        {
+         "en": "Who do you think will take home the Oscar this year?",
+         "ko": "올해는 누가 오스카상을 받을 것 같아요?"
+        },
+        {
+         "en": "Our school took home the state basketball title.",
+         "ko": "우리 학교가 주 농구 대회 우승을 차지했어요.",
+         "hl": [
+          "took home"
+         ]
+        },
+        {
+         "en": "After taxes, I take home less than I expected.",
+         "ko": "세금을 떼고 나니 생각보다 손에 쥐는 돈이 적어요."
+        }
+       ]
+      },
+      {
+       "phrase": "in the running",
+       "meaning": "(경쟁·선발에서) 가능성이 있는, 후보에 올라 있는",
+       "note": "be in the running for ~ / to ~. 반대는 out of the running(가능성이 없어진).",
+       "examples": [
+        {
+         "en": "Three cities are still in the running to host the event.",
+         "ko": "세 도시가 여전히 그 행사 개최 후보로 남아 있어요."
+        },
+        {
+         "en": "Is she in the running for the manager job?",
+         "ko": "그녀가 매니저 자리 후보에 들어가 있어요?"
+        },
+        {
+         "en": "After that loss, they're out of the running for the playoffs.",
+         "ko": "그 패배로 그들은 플레이오프 진출이 물 건너갔어요.",
+         "hl": [
+          "out of the running"
+         ]
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Jeremiah Smith wins 2026 Heisman Trophy: Ohio State star claims award after historic season for Buckeyes (CBS Sports, Dec 12, 2026)",
+       "url": "https://www.cbssports.com/college-football/news/jeremiah-smith-heisman-trophy-2026-winner/"
+      },
+      {
+       "title": "Heisman Trophy voting breakdown, finalist ballots as Jeremiah Smith takes home award (USA TODAY via Yahoo Sports, Dec 12, 2026)",
+       "url": "https://sports.yahoo.com/college-football/articles/heisman-trophy-voting-breakdown-finalist-011537429.html"
+      },
+      {
+       "title": "Final Heisman voting results show Jeremiah Smith's official margin of victory (The Big Lead, Dec 12, 2026)",
+       "url": "https://www.thebiglead.com/final-heisman-trophy-voting-2026-results-jeremiah-smith-devon-dampier/"
+      }
+     ],
+     "video": "videos/2026-12-14-a.mp4",
+     "video_mb": 7.24,
+     "duration": 664.57,
+     "chapters": [
+      4.0,
+      78.37,
+      446.97,
+      508.07,
+      582.43
+     ],
+     "practice": [
+      80.97,
+      109.47,
+      170.17,
+      216.77,
+      243.17,
+      279.83,
+      321.87,
+      344.87,
+      366.47,
+      389.47,
+      425.77
+     ],
+     "exmarks": [
+      133.17,
+      151.97,
+      199.57,
+      262.67,
+      305.03,
+      408.57
+     ],
+     "audio": "videos/2026-12-14-a.m4a",
+     "audio_mb": 3.21
+    },
+    {
+     "id": "b",
+     "topic_ko": "과학·기술 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Meta AI Rebuilds Movie Clips From Brain Scans",
+     "headline_ko": "메타, 뇌 스캔만으로 본 영상을 재구성하는 AI 공개",
+     "sentences": [
+      {
+       "en": "Meta says it has built an AI system that can piece together rough versions of films people watch, using only their brain scans.",
+       "ko": "메타가 사람들이 본 영상을 오로지 뇌 스캔만으로 대략 재구성해 내는 AI 시스템을 만들었다고 밝혔습니다.",
+       "hl": [
+        "piece together"
+       ],
+       "visual": {
+        "icons": [
+         "brain",
+         "film-frames"
+        ],
+        "label": "Films rebuilt from brain scans"
+       }
+      },
+      {
+       "en": "Dubbed the Brain Perception Decoder, it was unveiled on December 10 by Meta's AI chief, Alexandr Wang.",
+       "say": "Dubbed the Brain Perception Decoder, it was unveiled on December tenth by Meta's AI chief, Alexandr Wang.",
+       "ko": "'뇌 지각 디코더'라는 이름이 붙은 이 모델은 12월 10일 메타의 AI 수장 알렉산더 왕이 공개했습니다.",
+       "hl": [
+        "Dubbed",
+        "unveiled"
+       ],
+       "visual": {
+        "icons": [
+         "robot",
+         "spiral-calendar"
+        ],
+        "big": "Dec. 10",
+        "label": "Brain Perception Decoder"
+       }
+      },
+      {
+       "en": "It was trained on about 263 hours of scans from just four volunteers who sat through episodes of Friends and Hollywood films.",
+       "say": "It was trained on about two hundred sixty-three hours of scans from just four volunteers who sat through episodes of Friends and Hollywood films.",
+       "ko": "이 모델은 시트콤 〈프렌즈〉와 할리우드 영화를 끝까지 시청한 자원자 단 네 명의 뇌 스캔 약 263시간 분량으로 학습했습니다.",
+       "hl": [
+        "sat through"
+       ],
+       "visual": {
+        "icons": [
+         "television",
+         "popcorn"
+        ],
+        "big": "263 hours",
+        "label": "Just four volunteers"
+       }
+      },
+      {
+       "en": "From up to 30 seconds of brain activity, it spits out a matching video clip, soundtrack and dialogue transcript.",
+       "say": "From up to thirty seconds of brain activity, it spits out a matching video clip, soundtrack and dialogue transcript.",
+       "ko": "최대 30초 분량의 뇌 활동을 넣으면, 그에 맞는 영상 클립과 사운드트랙, 대사 녹취록을 뽑아냅니다.",
+       "hl": [
+        "spits out"
+       ],
+       "visual": {
+        "icons": [
+         "video-camera",
+         "speaker-high-volume",
+         "memo"
+        ],
+        "big": "30 sec",
+        "label": "Video, sound and dialogue"
+       }
+      },
+      {
+       "en": "In Meta's own tests, it beat rival methods virtually across the board, often by a wide margin.",
+       "ko": "메타의 자체 테스트에서 이 모델은 경쟁 기법들을 사실상 모든 항목에서, 그것도 큰 차이로 앞서는 경우가 많았습니다.",
+       "hl": [
+        "across the board",
+        "by a wide margin"
+       ],
+       "visual": {
+        "icons": [
+         "bar-chart",
+         "1st-place-medal"
+        ],
+        "big": "0.89 vs 0.65",
+        "label": "Video score vs. best rival"
+       }
+      },
+      {
+       "en": "Still, it is a far cry from mind reading: the clips capture the gist of a scene, not faces or exact words.",
+       "ko": "그래도 독심술과는 거리가 멉니다. 영상은 장면의 요지는 잡아내지만, 얼굴이나 정확한 대사까지 되살리지는 못합니다.",
+       "hl": [
+        "a far cry from",
+        "the gist"
+       ],
+       "visual": {
+        "icons": [
+         "thinking-face",
+         "cross-mark"
+        ],
+        "label": "The gist, not mind reading"
+       }
+      },
+      {
+       "en": "The researchers concede it sometimes invents details, and that data dominated by a 1990s sitcom is bound to skew its output.",
+       "say": "The researchers concede it sometimes invents details, and that data dominated by a nineteen-nineties sitcom is bound to skew its output.",
+       "ko": "연구진은 모델이 때로 없는 세부 요소를 지어내며, 1990년대 시트콤 위주의 데이터 탓에 결과가 치우칠 수밖에 없다는 점도 인정합니다.",
+       "hl": [
+        "concede",
+        "bound to"
+       ],
+       "visual": {
+        "icons": [
+         "warning",
+         "television"
+        ],
+        "big": "1990s",
+        "label": "Sitcom-heavy training data"
+       }
+      },
+      {
+       "en": "The work is sure to stoke privacy fears, though the team argues that long hours in a bulky scanner keep misuse at bay.",
+       "ko": "이번 연구는 사생활 침해 우려를 키울 게 분명하지만, 연구진은 거대한 스캐너 안에서 긴 시간을 보내야 한다는 점이 악용을 막아 준다고 주장합니다.",
+       "hl": [
+        "stoke privacy fears",
+        "keep misuse at bay"
+       ],
+       "visual": {
+        "icons": [
+         "locked",
+         "shield"
+        ],
+        "label": "Privacy fears vs. safeguards"
+       }
+      },
+      {
+       "en": "The nearer-term payoff may lie in hospitals, helping doctors spot unresponsive patients who may still be conscious.",
+       "ko": "더 가까운 성과는 병원에서 나올 수 있습니다. 반응이 없지만 의식이 남아 있을지 모르는 환자를 의사들이 가려내도록 돕는 것이죠.",
+       "hl": [
+        "payoff",
+        "may lie in"
+       ],
+       "visual": {
+        "icons": [
+         "hospital",
+         "stethoscope"
+        ],
+        "label": "Help for unresponsive patients"
+       }
+      },
+      {
+       "en": "The research has yet to be peer-reviewed, and Meta is holding back its code until it clears that hurdle.",
+       "say": "The research has yet to be peer reviewed, and Meta is holding back its code until it clears that hurdle.",
+       "ko": "이번 연구는 아직 동료 심사를 거치지 않았고, 메타는 그 관문을 통과할 때까지 코드 공개를 미루고 있습니다.",
+       "hl": [
+        "has yet to",
+        "clears that hurdle"
+       ],
+       "visual": {
+        "icons": [
+         "page-facing-up",
+         "hourglass-not-done"
+        ],
+        "label": "Awaiting peer review"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "piece together",
+       "meaning": "(흩어진 조각·정보를) 짜 맞추다, 재구성하다",
+       "note": "기사체·비유적. 단서·증거·기억을 퍼즐처럼 맞춰 전체 그림을 만들 때. piece together what happened 형태로 자주 씀.",
+       "examples": [
+        {
+         "en": "Investigators are still piecing together what caused the blackout.",
+         "ko": "조사관들은 정전 원인을 아직 짜 맞추고 있어요.",
+         "hl": [
+          "piecing together"
+         ]
+        },
+        {
+         "en": "I tried to piece together the night from blurry photos on my phone.",
+         "ko": "휴대폰 속 흐릿한 사진들로 그날 밤을 재구성해 보려 했어요."
+        },
+        {
+         "en": "Historians pieced together her life from old letters.",
+         "ko": "역사가들은 옛 편지들로 그녀의 삶을 복원해 냈어요.",
+         "hl": [
+          "pieced together"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "across the board",
+       "meaning": "전반적으로, 모든 부문에 걸쳐 (예외 없이)",
+       "note": "기사체 단골. 가격·임금·실적 등이 전 항목에 고루 해당할 때. 형용사로 across-the-board cuts(일괄 삭감).",
+       "examples": [
+        {
+         "en": "Grocery prices went up across the board this year.",
+         "ko": "올해는 장바구니 물가가 전방위로 올랐어요."
+        },
+        {
+         "en": "The company announced across-the-board pay raises.",
+         "ko": "회사는 전 직원 일괄 임금 인상을 발표했어요.",
+         "hl": [
+          "across-the-board"
+         ]
+        },
+        {
+         "en": "My son's grades improved across the board this semester.",
+         "ko": "이번 학기에 아들 성적이 전 과목에서 올랐어요."
+        }
+       ]
+      },
+      {
+       "phrase": "a far cry from",
+       "meaning": "~와는 거리가 먼, ~와는 딴판인",
+       "note": "비유적. 기대치나 예전 모습과 크게 다를 때. It's a far cry from ~ 형태로 기사·구어 모두에서 씀.",
+       "examples": [
+        {
+         "en": "This tiny apartment is a far cry from the house we grew up in.",
+         "ko": "이 좁은 아파트는 우리가 자란 집과는 딴판이에요."
+        },
+        {
+         "en": "Today's quiet streets are a far cry from the chaos of last week.",
+         "ko": "오늘의 조용한 거리는 지난주의 혼란과는 거리가 멀어요."
+        },
+        {
+         "en": "His new film is a far cry from his early comedies.",
+         "ko": "그의 신작은 초기 코미디 영화들과는 완전히 달라요."
+        }
+       ]
+      },
+      {
+       "phrase": "stoke fears",
+       "match": "stoke privacy fears",
+       "meaning": "불안·우려를 부추기다, 키우다",
+       "note": "기사체·다소 격식. stoke는 원래 '불을 지피다'. stoke fears / tensions / inflation처럼 좋지 않은 것을 키울 때 씀.",
+       "examples": [
+        {
+         "en": "The layoffs stoked fears of a wider downturn.",
+         "ko": "감원 소식은 더 큰 경기 침체에 대한 우려를 키웠어요.",
+         "hl": [
+          "stoked fears"
+         ]
+        },
+        {
+         "en": "Rumors online only stoked fears among parents.",
+         "ko": "온라인 소문은 학부모들의 불안만 부추겼어요.",
+         "hl": [
+          "stoked fears"
+         ]
+        },
+        {
+         "en": "Higher oil prices could stoke inflation again.",
+         "ko": "유가 상승이 다시 물가를 자극할 수 있어요.",
+         "hl": [
+          "stoke inflation"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "keep something at bay",
+       "match": "keep misuse at bay",
+       "meaning": "~을 막다, 가까이 오지 못하게 하다",
+       "note": "다소 격식·비유적. 질병·위협·감정 등을 '궁지에 묶어 두다'. keep A at bay 형태.",
+       "examples": [
+        {
+         "en": "I drink lots of water to keep colds at bay in winter.",
+         "ko": "겨울에 감기를 막으려고 물을 많이 마셔요.",
+         "hl": [
+          "keep colds at bay"
+         ]
+        },
+        {
+         "en": "A good daily routine helps keep stress at bay.",
+         "ko": "규칙적인 생활은 스트레스를 막는 데 도움이 돼요.",
+         "hl": [
+          "keep stress at bay"
+         ]
+        },
+        {
+         "en": "The fence kept the deer at bay all summer.",
+         "ko": "울타리 덕분에 여름 내내 사슴이 들어오지 못했어요.",
+         "hl": [
+          "kept the deer at bay"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "clear a hurdle",
+       "match": "clears that hurdle",
+       "meaning": "난관·관문을 넘다, 통과하다",
+       "note": "기사체·비유적. 승인·심사·규제 같은 절차를 통과할 때. clear the final hurdle = 마지막 관문을 넘다.",
+       "examples": [
+        {
+         "en": "The new drug cleared its final regulatory hurdle last week.",
+         "ko": "그 신약은 지난주 마지막 규제 관문을 넘었어요.",
+         "hl": [
+          "cleared its final regulatory hurdle"
+         ]
+        },
+        {
+         "en": "Once we clear this hurdle, the rest should be easy.",
+         "ko": "이 고비만 넘기면 나머지는 쉬울 거예요.",
+         "hl": [
+          "clear this hurdle"
+         ]
+        },
+        {
+         "en": "The bill still has to clear one more hurdle in the Senate.",
+         "ko": "그 법안은 아직 상원에서 관문을 하나 더 넘어야 해요.",
+         "hl": [
+          "clear one more hurdle"
+         ]
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Meta's Brain Perception Decoder Reconstructs Movies People Watched From Their fMRI Scans (OfficeChai, Dec 11, 2026)",
+       "url": "https://officechai.com/ai/metas-brain-perception-decoder-reconstructs-movies-people-watched-from-their-fmri-scans-video-sound-and-dialogue-together/"
+      },
+      {
+       "title": "Meta unveils AI that reconstructs approximate video and audio from brain scans (Crypto Briefing, Dec 11, 2026)",
+       "url": "https://cryptobriefing.com/meta-ai-reconstructs-video-audio-brain-scans/"
+      }
+     ],
+     "video": "videos/2026-12-14-b.mp4",
+     "video_mb": 7.92,
+     "duration": 715.73,
+     "chapters": [
+      4.0,
+      84.47,
+      477.67,
+      547.37,
+      627.83
+     ],
+     "practice": [
+      87.07,
+      138.07,
+      164.47,
+      196.47,
+      222.37,
+      265.9,
+      312.77,
+      343.67,
+      407.27,
+      434.67
+     ],
+     "exmarks": [
+      117.47,
+      246.77,
+      292.2,
+      370.77,
+      389.23,
+      458.27
+     ],
+     "audio": "videos/2026-12-14-b.m4a",
+     "audio_mb": 3.59
+    }
+   ]
+  },
+  {
    "date": "2026-12-13",
    "weekday_ko": "일",
    "stories": [
