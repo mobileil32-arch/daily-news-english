@@ -7,25 +7,25 @@
    "stories": [
     {
      "id": "a",
-     "topic_ko": "스포츠",
+     "topic_ko": "경제·스포츠",
      "voice": "af_heart",
      "speed": 1.0,
-     "headline_en": "Ohio State's Jeremiah Smith Wins the Heisman Trophy",
-     "headline_ko": "오하이오주립대 제러마이아 스미스, 하이즈먼 트로피 수상",
+     "headline_en": "Heisman Win Could Be Worth Millions for Jeremiah Smith",
+     "headline_ko": "하이즈먼 수상 제러마이아 스미스, 몸값 '수백만 달러'",
      "sentences": [
       {
-       "en": "Ohio State wide receiver Jeremiah Smith has won the Heisman Trophy, college football's top individual prize.",
-       "ko": "오하이오주립대의 와이드 리시버 제러마이아 스미스가 대학 미식축구 최고의 개인상인 하이즈먼 트로피를 받았습니다.",
+       "en": "Ohio State receiver Jeremiah Smith has won the Heisman Trophy, an honor that could be worth millions.",
+       "ko": "오하이오주립대 리시버 제러마이아 스미스가 하이즈먼 트로피를 받았습니다. 수백만 달러의 값어치를 할 수도 있는 영예입니다.",
        "hl": [
-        "top individual prize"
+        "worth millions"
        ],
        "visual": {
         "icons": [
-         "american-football",
-         "trophy"
+         "trophy",
+         "money-bag"
         ],
         "big": "Heisman",
-        "label": "College football's top prize"
+        "label": "An honor worth millions"
        }
       },
       {
@@ -44,279 +44,289 @@
        }
       },
       {
-       "en": "He piled up 2,341 points and 618 first-place votes, nearly 500 points ahead of Dampier.",
-       "say": "He piled up two thousand three hundred forty-one points and six hundred eighteen first-place votes, nearly five hundred points ahead of Dampier.",
-       "ko": "그는 2,341점과 1위 표 618장을 쓸어 담으며 댐피어를 500점 가까이 앞섰습니다.",
+       "en": "He led the nation with 1,572 receiving yards, even as Ohio State slumped to 8-4.",
+       "say": "He led the nation with one thousand five hundred seventy-two receiving yards, even as Ohio State slumped to eight and four.",
+       "ko": "그는 리시빙 1,572야드로 전국 1위에 올랐습니다. 오하이오주립대가 8승 4패로 부진했는데도 말이죠.",
        "hl": [
-        "piled up",
-        "first-place votes"
+        "led the nation",
+        "slumped to"
        ],
        "visual": {
         "icons": [
-         "ballot-box-with-ballot",
-         "bar-chart"
-        ],
-        "big": "2,341 pts",
-        "label": "618 first-place votes"
-       }
-      },
-      {
-       "en": "Smith led the nation with 1,572 receiving yards and 20 touchdown catches this season.",
-       "say": "Smith led the nation with one thousand five hundred seventy-two receiving yards and twenty touchdown catches this season.",
-       "ko": "스미스는 이번 시즌 리시빙 1,572야드와 터치다운 캐치 20개로 전국 1위에 올랐습니다.",
-       "hl": [
-        "led the nation"
-       ],
-       "visual": {
-        "icons": [
-         "man-running",
-         "american-football"
+         "american-football",
+         "chart-decreasing"
         ],
         "big": "1,572 yds",
-        "label": "20 touchdown catches"
+        "label": "Even as Ohio State went 8-4"
        }
       },
       {
-       "en": "Quarterbacks usually walk away with the trophy, so a win by a receiver is rare.",
-       "ko": "이 트로피는 대개 쿼터백들이 가져가기 때문에, 리시버가 상을 받는 일은 드뭅니다.",
+       "en": "Off the field, he already ranks among college football's top earners.",
+       "ko": "경기장 밖에서도 그는 이미 대학 미식축구에서 손꼽히는 고소득자입니다.",
        "hl": [
-        "walk away with"
+        "Off the field",
+        "top earners"
        ],
        "visual": {
         "icons": [
-         "trophy",
-         "glowing-star"
-        ],
-        "label": "A rare win for a receiver"
-       }
-      },
-      {
-       "en": "The last full-time wide receiver to take home the award was Alabama's DeVonta Smith in 2020.",
-       "say": "The last full-time wide receiver to take home the award was Alabama's DeVonta Smith in twenty twenty.",
-       "ko": "이 상을 받은 마지막 전업 와이드 리시버는 2020년 앨라배마대의 데본타 스미스였습니다.",
-       "hl": [
-        "take home"
-       ],
-       "visual": {
-        "icons": [
-         "spiral-calendar",
-         "sports-medal"
-        ],
-        "big": "2020",
-        "label": "Last receiver: DeVonta Smith"
-       }
-      },
-      {
-       "en": "Smith's win stands out even more because Ohio State struggled this year, finishing 8-4.",
-       "say": "Smith's win stands out even more because Ohio State struggled this year, finishing eight and four.",
-       "ko": "오하이오주립대가 올해 8승 4패로 고전했다는 점에서 스미스의 수상은 더욱 눈에 띕니다.",
-       "hl": [
-        "stands out",
-        "struggled"
-       ],
-       "visual": {
-        "icons": [
-         "chart-decreasing",
+         "money-bag",
          "american-football"
         ],
-        "big": "8-4",
-        "label": "A tough season for Ohio State"
+        "label": "A top earner off the field"
        }
       },
       {
-       "en": "No player from a team with four or more losses had won the Heisman since 1969.",
-       "say": "No player from a team with four or more losses had won the Heisman since nineteen sixty-nine.",
-       "ko": "4패 이상을 기록한 팀에서 하이즈먼 수상자가 나온 것은 1969년 이후 처음입니다.",
+       "en": "Since 2021, college athletes can cash in on their name, image and likeness, or NIL.",
+       "say": "Since twenty twenty-one, college athletes can cash in on their name, image and likeness, or N I L.",
+       "ko": "2021년부터 대학 선수들은 자신의 이름과 이미지, 초상권, 이른바 NIL로 돈을 벌 수 있습니다.",
        "hl": [
-        "four or more"
+        "cash in on",
+        "name, image and likeness"
        ],
        "visual": {
         "icons": [
-         "hourglass-done",
-         "trophy"
+         "handshake",
+         "dollar-banknote"
         ],
-        "big": "1969",
-        "label": "First since 1969"
+        "big": "NIL",
+        "label": "Name, image and likeness"
        }
       },
       {
-       "en": "It is Ohio State's eighth Heisman, and its first since quarterback Troy Smith in 2006.",
-       "say": "It is Ohio State's eighth Heisman, and its first since quarterback Troy Smith in two thousand six.",
-       "ko": "오하이오주립대로서는 여덟 번째 하이즈먼이자, 2006년 쿼터백 트로이 스미스 이후 첫 수상입니다.",
+       "en": "The website On3 values Smith's NIL at $5 million, up from about $752,000 in his freshman year.",
+       "say": "The website On Three values Smith's N I L at five million dollars, up from about seven hundred fifty-two thousand dollars in his freshman year.",
+       "ko": "웹사이트 On3는 스미스의 NIL 가치를 500만 달러로 평가합니다. 1학년 때 약 75만 2천 달러에서 크게 오른 금액입니다.",
        "hl": [
-        "its first since"
+        "values",
+        "up from"
+       ],
+       "visual": {
+        "icons": [
+         "chart-increasing",
+         "money-bag"
+        ],
+        "from": "$752K",
+        "to": "$5M",
+        "label": "On3 NIL valuation"
+       }
+      },
+      {
+       "en": "His deal with Ohio State is reportedly worth $5 million to $7 million.",
+       "say": "His deal with Ohio State is reportedly worth five million to seven million dollars.",
+       "ko": "오하이오주립대와 맺은 계약은 500만~700만 달러 규모로 알려졌습니다.",
+       "hl": [
+        "reportedly worth"
        ],
        "visual": {
         "icons": [
          "school",
-         "trophy"
+         "dollar-banknote"
         ],
-        "big": "8th",
-        "label": "First OSU winner since 2006"
+        "big": "$5M-$7M",
+        "label": "Reported Ohio State deal"
        }
       },
       {
-       "en": "Smith is now in the running to be the first pick in next spring's NFL Draft.",
-       "ko": "스미스는 이제 내년 봄 NFL 드래프트에서 전체 1순위 후보로 거론되고 있습니다.",
+       "en": "Sponsors rode the wave: Smith wore a Red Bull pin, and adidas rolled out a tribute video.",
+       "ko": "후원사들도 이 흐름에 올라탔습니다. 스미스는 레드불 배지를 달았고, 아디다스는 헌정 영상을 내놓았습니다.",
        "hl": [
-        "in the running",
-        "first pick"
+        "rode the wave",
+        "rolled out"
+       ],
+       "visual": {
+        "icons": [
+         "running-shoe",
+         "high-voltage",
+         "video-camera"
+        ],
+        "label": "Sponsors join the party"
+       }
+      },
+      {
+       "en": "The biggest payday could come from the NFL, where first-round picks get fully guaranteed deals.",
+       "ko": "가장 큰 돈은 NFL에서 나올 수 있습니다. 1라운드 지명 선수들은 전액 보장 계약을 받기 때문입니다.",
+       "hl": [
+        "payday",
+        "fully guaranteed"
+       ],
+       "visual": {
+        "icons": [
+         "money-with-wings",
+         "american-football"
+        ],
+        "label": "Fully guaranteed NFL deals"
+       }
+      },
+      {
+       "en": "Last spring's No. 1 pick was projected to earn more than $50 million over four years.",
+       "say": "Last spring's number one pick was projected to earn more than fifty million dollars over four years.",
+       "ko": "지난봄 전체 1순위 지명 선수는 4년간 5천만 달러 넘게 받을 것으로 예상됐습니다.",
+       "hl": [
+        "was projected to"
        ],
        "visual": {
         "icons": [
          "1st-place-medal",
-         "spiral-calendar"
+         "money-bag"
         ],
-        "big": "No. 1?",
-        "label": "2027 NFL Draft"
+        "big": "$50M+",
+        "label": "Last spring's No. 1 pick"
        }
       },
       {
-       "en": "For now, he gets to savor a night that puts his name alongside college football legends.",
-       "ko": "지금은 대학 미식축구 전설들과 이름을 나란히 올린 이 밤을 만끽하면 됩니다.",
+       "en": "Smith hasn't decided whether to turn pro, but his stock has never been higher.",
+       "ko": "스미스는 프로 전향 여부를 아직 정하지 않았지만, 그의 주가는 지금이 최고입니다.",
        "hl": [
-        "savor",
-        "alongside"
+        "turn pro",
+        "his stock has never been higher"
        ],
        "visual": {
         "icons": [
-         "party-popper",
-         "star"
+         "thinking-face",
+         "chart-increasing"
         ],
-        "label": "A night to savor"
+        "label": "Turn pro or stay?"
        }
       }
      ],
      "expressions": [
       {
-       "phrase": "beat out",
-       "meaning": "(경쟁에서) ~를 제치다, 이기다",
-       "note": "수상·선발·계약 경쟁에서 상대를 따돌릴 때. beat out A for B = B를 두고 A를 제치다.",
+       "phrase": "cash in on",
+       "meaning": "~로 돈을 벌다, (인기·기회를) 이용해 이득을 챙기다",
+       "note": "경제 기사 단골. 인기·유행·호황을 돈으로 바꿀 때. 문맥에 따라 '잇속을 챙기다'는 약간 부정적 뉘앙스도 가능.",
        "examples": [
         {
-         "en": "Our team beat out three other companies for the contract.",
-         "ko": "우리 팀이 다른 세 회사를 제치고 그 계약을 따냈어요."
+         "en": "Hotels are cashing in on the holiday travel rush.",
+         "ko": "호텔들이 연휴 여행 수요로 짭짤하게 벌고 있어요.",
+         "hl": [
+          "cashing in on"
+         ]
         },
         {
-         "en": "She beat out hundreds of applicants to land the job.",
-         "ko": "그녀는 수백 명의 지원자를 제치고 그 일자리를 얻었어요."
+         "en": "Local shops cashed in on the big game by selling team shirts.",
+         "ko": "동네 가게들은 팀 티셔츠를 팔아 큰 경기 특수를 누렸어요.",
+         "hl": [
+          "cashed in on"
+         ]
         },
         {
-         "en": "The small cafe beat out the big chains in the city's coffee awards.",
-         "ko": "그 작은 카페가 시 커피 시상식에서 대형 체인점들을 제쳤어요."
+         "en": "She wants to cash in on her cooking skills with a food truck.",
+         "ko": "그녀는 푸드트럭으로 요리 솜씨를 돈벌이로 삼고 싶어 해요."
         }
        ]
       },
       {
-       "phrase": "it wasn't close",
-       "meaning": "큰 차이로 끝났다, 비교가 안 됐다",
-       "note": "구어체. 경기·투표·비교에서 압도적인 차이를 강조할 때. 접전이었다면 It was close.",
+       "phrase": "ride the wave",
+       "match": "rode the wave",
+       "meaning": "(좋은) 흐름·인기에 올라타다, 편승하다",
+       "note": "비유적. 호황·인기·유행 같은 흐름을 이용할 때. ride the wave of ~ 형태도 자주 씀.",
        "examples": [
         {
-         "en": "We asked everyone which pizza was better, and it wasn't close.",
-         "ko": "어느 피자가 더 맛있는지 다들 물어봤는데, 비교가 안 됐어요."
+         "en": "Many startups rode the wave of interest in AI.",
+         "ko": "많은 스타트업이 AI 열풍에 올라탔어요."
         },
         {
-         "en": "He won the race, and honestly, it wasn't close.",
-         "ko": "그가 경주에서 이겼는데, 솔직히 큰 차이였어요."
-        },
-        {
-         "en": "Who's the best player on the team? It isn't even close.",
-         "ko": "팀에서 누가 제일 잘하냐고요? 비교도 안 돼요.",
+         "en": "The band is riding the wave of its hit single.",
+         "ko": "그 밴드는 히트곡 인기를 타고 승승장구하고 있어요.",
          "hl": [
-          "it isn't even close"
+          "riding the wave"
          ]
+        },
+        {
+         "en": "Let's ride the wave while sales are strong.",
+         "ko": "매출이 좋을 때 그 흐름을 타 봅시다."
         }
        ]
       },
       {
-       "phrase": "pile up",
-       "match": "piled up",
-       "meaning": "(점수·기록·일 등을) 잔뜩 쌓다; 쌓이다",
-       "note": "타동사로 '많이 쌓아 올리다', 자동사로 '(일·빚 등이) 쌓이다'. 스포츠 기사에서 점수·기록을 몰아칠 때 자주 씀.",
+       "phrase": "roll out",
+       "match": "rolled out",
+       "meaning": "(제품·서비스·정책을) 출시하다, 내놓다",
+       "note": "기업 기사 필수 표현. 새 제품·기능·정책을 공개하거나 단계적으로 도입할 때. 명사형 rollout(출시, 도입).",
        "examples": [
         {
-         "en": "Dirty dishes piled up in the sink while we were away.",
-         "ko": "우리가 집을 비운 사이 싱크대에 설거지가 잔뜩 쌓였어요."
+         "en": "The bank is rolling out a new mobile app next month.",
+         "ko": "그 은행은 다음 달 새 모바일 앱을 출시해요.",
+         "hl": [
+          "rolling out"
+         ]
         },
         {
-         "en": "The team piled up forty points in the first half.",
-         "ko": "그 팀은 전반에만 40점을 몰아쳤어요."
+         "en": "The city rolled out free Wi-Fi in all its parks.",
+         "ko": "시는 모든 공원에 무료 와이파이를 도입했어요."
         },
         {
-         "en": "Don't let your emails pile up over the holidays.",
-         "ko": "연휴 동안 이메일이 쌓이지 않게 하세요."
+         "en": "We'll roll out the update in stages.",
+         "ko": "업데이트는 단계적으로 배포할 거예요."
         }
        ]
       },
       {
-       "phrase": "walk away with",
-       "meaning": "(상·이익을) 거머쥐다, 차지하다",
-       "note": "상·상금·승리를 '들고 가다'. 비교적 손쉽게 차지했다는 뉘앙스가 있음.",
+       "phrase": "payday",
+       "meaning": "월급날; (비유) 큰돈을 버는 기회, 한몫",
+       "note": "a big payday = 큰돈이 들어오는 일. 스포츠·비즈니스 기사에서 계약금, 매각 대금 등을 말할 때 자주 씀.",
        "examples": [
         {
-         "en": "She walked away with first prize in the baking contest.",
-         "ko": "그녀는 제빵 대회에서 1등상을 거머쥐었어요.",
-         "hl": [
-          "walked away with"
-         ]
+         "en": "Friday is payday, so let's eat out.",
+         "ko": "금요일이 월급날이니까 외식하자."
         },
         {
-         "en": "Every child walked away with a small gift.",
-         "ko": "아이들 모두 작은 선물을 하나씩 받아 갔어요.",
-         "hl": [
-          "walked away with"
-         ]
+         "en": "Selling the company meant a huge payday for its founders.",
+         "ko": "회사를 팔면서 창업자들은 큰돈을 손에 쥐었어요."
         },
         {
-         "en": "The movie walked away with five awards last night.",
-         "ko": "그 영화는 어젯밤 상을 다섯 개나 휩쓸었어요.",
-         "hl": [
-          "walked away with"
-         ]
+         "en": "The boxer is hoping for one last big payday.",
+         "ko": "그 권투 선수는 마지막으로 한몫 크게 챙기길 바라고 있어요."
         }
        ]
       },
       {
-       "phrase": "take home",
-       "meaning": "(상·우승을) 차지하다; (세후 급여로) 손에 쥐다",
-       "note": "take home the award/title = 상·타이틀을 타다. take-home pay = 세후 실수령액.",
+       "phrase": "turn pro",
+       "meaning": "프로로 전향하다",
+       "note": "아마추어·대학 선수가 프로 무대로 갈 때. go pro라고도 함. 스포츠 외에 취미를 직업으로 삼을 때도 씀.",
        "examples": [
         {
-         "en": "Who do you think will take home the Oscar this year?",
-         "ko": "올해는 누가 오스카상을 받을 것 같아요?"
-        },
-        {
-         "en": "Our school took home the state basketball title.",
-         "ko": "우리 학교가 주 농구 대회 우승을 차지했어요.",
+         "en": "He turned pro at eighteen and never looked back.",
+         "ko": "그는 열여덟 살에 프로로 전향한 뒤 승승장구했어요.",
          "hl": [
-          "took home"
+          "turned pro"
          ]
         },
         {
-         "en": "After taxes, I take home less than I expected.",
-         "ko": "세금을 떼고 나니 생각보다 손에 쥐는 돈이 적어요."
+         "en": "She plans to turn pro after the Olympics.",
+         "ko": "그녀는 올림픽이 끝나면 프로로 전향할 계획이에요."
+        },
+        {
+         "en": "Many young golfers turn pro too early.",
+         "ko": "많은 젊은 골퍼들이 너무 일찍 프로로 전향해요."
         }
        ]
       },
       {
-       "phrase": "in the running",
-       "meaning": "(경쟁·선발에서) 가능성이 있는, 후보에 올라 있는",
-       "note": "be in the running for ~ / to ~. 반대는 out of the running(가능성이 없어진).",
+       "phrase": "someone's stock",
+       "match": "his stock has never been higher",
+       "meaning": "(사람의) 주가, 평판·시장 가치",
+       "note": "비유적. 사람이나 팀의 평가·몸값을 주식에 빗댐. stock is rising / falling, has never been higher 형태로 자주 씀.",
        "examples": [
         {
-         "en": "Three cities are still in the running to host the event.",
-         "ko": "세 도시가 여전히 그 행사 개최 후보로 남아 있어요."
-        },
-        {
-         "en": "Is she in the running for the manager job?",
-         "ko": "그녀가 매니저 자리 후보에 들어가 있어요?"
-        },
-        {
-         "en": "After that loss, they're out of the running for the playoffs.",
-         "ko": "그 패배로 그들은 플레이오프 진출이 물 건너갔어요.",
+         "en": "After landing that big client, her stock is rising at the company.",
+         "ko": "그 큰 고객을 따낸 뒤 회사에서 그녀의 주가가 오르고 있어요.",
          "hl": [
-          "out of the running"
+          "her stock is rising"
+         ]
+        },
+        {
+         "en": "The young coach's stock has never been higher.",
+         "ko": "그 젊은 감독의 주가는 지금이 최고예요.",
+         "hl": [
+          "stock has never been higher"
+         ]
+        },
+        {
+         "en": "His stock fell after a string of bad games.",
+         "ko": "연이은 부진한 경기로 그의 주가가 떨어졌어요.",
+         "hl": [
+          "His stock fell"
          ]
         }
        ]
@@ -328,47 +338,63 @@
        "url": "https://www.cbssports.com/college-football/news/jeremiah-smith-heisman-trophy-2026-winner/"
       },
       {
-       "title": "Heisman Trophy voting breakdown, finalist ballots as Jeremiah Smith takes home award (USA TODAY via Yahoo Sports, Dec 12, 2026)",
-       "url": "https://sports.yahoo.com/college-football/articles/heisman-trophy-voting-breakdown-finalist-011537429.html"
+       "title": "How NIL and the Transfer Portal Built This Year's Heisman Field (Front Office Sports, Dec 11, 2026)",
+       "url": "https://frontofficesports.com/article/nil-transfer-portal-built-heisman-field/"
       },
       {
-       "title": "Final Heisman voting results show Jeremiah Smith's official margin of victory (The Big Lead, Dec 12, 2026)",
-       "url": "https://www.thebiglead.com/final-heisman-trophy-voting-2026-results-jeremiah-smith-devon-dampier/"
+       "title": "Adidas releases tribute to Jeremiah Smith after winning Heisman Trophy (On3, Dec 12, 2026)",
+       "url": "https://www.on3.com/nil/news/adidas-releases-tribute-jeremiah-smith-heisman-trophy/"
+      },
+      {
+       "title": "Jeremiah Smith receives unique endorsement after historic Heisman win (Yahoo Sports, Dec 13, 2026)",
+       "url": "https://sports.yahoo.com/college-football/articles/jeremiah-smith-receives-unique-endorsement-154200276.html"
+      },
+      {
+       "title": "NFL rookie deals will top $50M for the first time since 2010 (Front Office Sports, 2026)",
+       "url": "https://frontofficesports.com/article/nfl-rookie-deals-will-top-50m-for-the-first-time-since-2010/"
+      },
+      {
+       "title": "Agent's Take: Previewing the NFL's 2026 rookie contracts (CBS Sports, May 1, 2026)",
+       "url": "https://www.cbssports.com/nfl/news/2026-nfl-draft-agents-take-rookie-contracts/"
+      },
+      {
+       "title": "Ohio State superstar Jeremiah Smith reveals decision on 2027 NFL Draft (Total Pro Sports, Dec 8, 2026)",
+       "url": "https://www.totalprosports.com/ncaa/ohio-state-university/jeremiah-smith-reveals-nfl-decision-2027-draft/"
       }
      ],
      "video": "videos/2026-12-14-a.mp4",
-     "video_mb": 7.24,
-     "duration": 664.57,
+     "video_mb": 7.11,
+     "duration": 655.0,
      "chapters": [
       4.0,
-      78.37,
-      446.97,
-      508.07,
-      582.43
+      77.6,
+      442.27,
+      500.1,
+      573.7
      ],
      "practice": [
-      80.97,
-      109.47,
-      170.17,
-      216.77,
-      243.17,
-      279.83,
-      321.87,
-      344.87,
-      366.47,
-      389.47,
-      425.77
+      80.2,
+      104.9,
+      128.6,
+      156.4,
+      173.5,
+      215.67,
+      248.37,
+      269.47,
+      326.57,
+      365.33,
+      388.43
      ],
      "exmarks": [
-      133.17,
-      151.97,
-      199.57,
-      262.67,
-      305.03,
-      408.57
+      197.1,
+      292.77,
+      309.7,
+      348.17,
+      407.83,
+      424.4
      ],
      "audio": "videos/2026-12-14-a.m4a",
-     "audio_mb": 3.21
+     "audio_mb": 3.16
     },
     {
      "id": "b",
