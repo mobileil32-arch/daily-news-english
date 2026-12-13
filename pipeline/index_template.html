@@ -58,11 +58,25 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .chaps b{display:block;font-size:14px}.chaps span{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
 .chaps button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chaps button.on span{color:inherit;opacity:.75}
 .note{font-size:13px;color:var(--mute);margin:8px 0 0}
+.apanel{position:absolute;inset:0;display:grid;align-content:center;gap:10px;padding:18px 22px;background:linear-gradient(135deg,#1b1a19,#45171a);color:#fff}
+.apanel[hidden]{display:none}
+.apanel small{font-size:13px;font-weight:700;letter-spacing:.04em;opacity:.75}
+.apanel b{font-size:clamp(18px,3.6vw,26px);line-height:1.25;text-wrap:balance}
+.apanel p{margin:0;font-size:14px;opacity:.85}
+.apanel audio{width:100%;margin-top:6px}
+body.audio-mode .player{aspect-ratio:auto}
+body.audio-mode .player video{display:none}
+body.audio-mode .apanel{position:static;padding:22px}
+.amode{margin:12px 0 0}.amode[hidden]{display:none}
+.abtn{width:100%;min-height:50px;border-radius:12px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font-size:16px;font-weight:800}
+.abtn[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .msg{padding:40px 0;color:var(--mute)}
 @media(max-width:520px){.chaps b{font-size:13px}}
 </style>
 <main class="wrap">
-  <div class="player"><video id="v" controls playsinline preload="metadata"></video><p class="gone" id="gone" hidden>이 날 영상은 보관 기간이 지나 내려갔습니다. 스크립트와 표현은 아래에서 볼 수 있습니다.</p></div>
+  <div class="player"><video id="v" controls playsinline preload="metadata"></video><p class="gone" id="gone" hidden>이 날 영상은 보관 기간이 지나 내려갔습니다. 스크립트와 표현은 아래에서 볼 수 있습니다.</p>
+    <div class="apanel" id="apanel" hidden><small id="asub">소리만 듣기</small><b id="atitle"></b><p>화면을 끄거나 다른 앱으로 가도 계속 재생됩니다. 잠금 화면에서도 멈추고 넘길 수 있어요.</p><audio id="au" controls preload="none"></audio></div></div>
+  <div class="amode" id="amode" hidden><button class="abtn" id="abtn" type="button" aria-pressed="false">소리만 듣기 · 화면 꺼도 재생</button></div>
   <div class="chaps" id="chaps"></div>
   <p class="note">문장이나 표현을 누르면 영상의 해당 연습 구간으로 이동합니다.</p>
 
@@ -159,7 +173,9 @@ function track(path, title) {
 }
 const STEPS = ['전체 듣기', '문장별 연습', '핵심 표현', '다시 듣기', '자막과 함께'];
 const $ = id => document.getElementById(id);
-const v = $('v');
+const v = $('v'), au = $('au');
+let mode = 'video', pend = null;
+const M = () => mode === 'audio' ? au : v;   // the element that is playing the lesson right now
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt = t => { t = Math.max(0, Math.floor(Number(t) || 0)); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); };
 const isWord = ch => !!ch && /[a-z]/.test(ch);
@@ -213,6 +229,12 @@ function render() {
   $('gone').hidden = !story.video_removed;
   if (story.video_removed) { v.removeAttribute('src'); v.load(); }
   else if (v.getAttribute('src') !== story.video) { v.setAttribute('src', story.video); v.load(); }
+  const hasAu = !!story.audio && !story.video_removed;
+  $('amode').hidden = !hasAu;
+  if (!hasAu && mode === 'audio') setMode('video');
+  if (hasAu && au.getAttribute('src') !== story.audio) { au.pause(); au.setAttribute('src', story.audio); pend = null; }
+  $('atitle').textContent = story.headline_en || '';
+  $('asub').textContent = '소리만 듣기 · 뉴스 ' + String(story.id).toUpperCase() + (story.topic_ko ? ' · ' + story.topic_ko : '');
   $('chaps').innerHTML = STEPS.map((s, i) =>
     '<button type="button" data-t="' + esc((story.chapters || [])[i] ?? 0) + '"><b>' + (i + 1) + ' ' + esc(s) + '</b><span>' + fmt((story.chapters || [])[i]) + '</span></button>').join('');
   $('script').innerHTML = (story.sentences || []).map((s, i) =>
@@ -221,7 +243,7 @@ function render() {
     '<button class="ex" type="button" data-t="' + esc((story.exmarks || [])[k] ?? 0) + '"><h3>' + esc(x.phrase) + '</h3><p class="m">' + esc(x.meaning) + '</p>' +
     (x.note ? '<p class="t">' + esc(x.note) + '</p>' : '') +
     ((x.examples || []).length ? '<ul>' + x.examples.map(e => '<li>' + mark(e.en, e.hl || [x.match || x.phrase, x.phrase]) + '<i class="ko-t">' + esc(e.ko) + '</i></li>').join('') + '</ul>' : '') + '</button>').join('');
-  $('src').innerHTML = '스크립트는 아래 보도 내용을 바탕으로 학습용으로 새로 쓴 문장이고, 음성은 AI 합성음입니다. 그림: Microsoft Fluent Emoji (MIT). 영상은 최근 약 두 달 치를 보관합니다.' +
+  $('src').innerHTML = '스크립트는 아래 보도 내용을 바탕으로 학습용으로 새로 쓴 문장이고, 음성은 AI 합성음입니다. 그림: Microsoft Fluent Emoji (MIT). 영상과 소리 파일은 최근 약 40일 치를 보관합니다.' +
     (GC ? ' 방문 통계는 쿠키 없이 익명으로 집계합니다(GoatCounter).' : '') +
     ((story.sources || []).length ? '<ul>' + story.sources.map(s => '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a></li>').join('') + '</ul>' : '');
   syncChap();
@@ -256,15 +278,60 @@ async function renderDays() {
 }
 function syncChap() {
   if (!story) return;
-  const t = v.currentTime || 0, ch = story.chapters || [];
+  const t = M().currentTime || 0, ch = story.chapters || [];
   let cur = -1; ch.forEach((c, i) => { if (t + 0.05 >= c) cur = i; });
   document.querySelectorAll('#chaps button').forEach((b, i) => b.classList.toggle('on', i === cur));
 }
+const play = el => { const p = el.play(); if (p && p.catch) p.catch(() => {}); };
+function setTime(el, t) { if (el.readyState >= 1) el.currentTime = t; else pend = t; }
 function seek(t) {
-  v.currentTime = Number(t) || 0;
-  const p = v.play(); if (p && p.catch) p.catch(() => {});
-  v.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  const el = M();
+  setTime(el, Number(t) || 0);
+  play(el);
+  document.querySelector('.player').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
 }
+// Audio mode: the same lesson as an audio file, which phones keep playing with the screen off.
+function setMode(m) {
+  if (m === mode) return;
+  const from = M(), t = from.currentTime || 0, wasPlaying = !from.paused;
+  from.pause();
+  mode = m;
+  document.body.classList.toggle('audio-mode', m === 'audio');
+  $('apanel').hidden = m !== 'audio';
+  $('abtn').setAttribute('aria-pressed', String(m === 'audio'));
+  $('abtn').textContent = m === 'audio' ? '영상으로 돌아가기' : '소리만 듣기 · 화면 꺼도 재생';
+  const to = M();
+  if (m === 'audio' && story && au.getAttribute('src') !== story.audio) au.setAttribute('src', story.audio);
+  setTime(to, t);
+  if (m === 'audio' || wasPlaying) play(to);
+}
+[v, au].forEach(el => el.addEventListener('loadedmetadata', () => { if (el === M() && pend != null) { el.currentTime = pend; pend = null; } }));
+$('abtn').addEventListener('click', () => setMode(mode === 'audio' ? 'video' : 'audio'));
+// Lock-screen / notification controls (Media Session API)
+const ms = 'mediaSession' in navigator ? navigator.mediaSession : null;
+function setMeta() {
+  if (!ms || !story || !day) return;
+  try {
+    ms.metadata = new MediaMetadata({ title: story.headline_en || '', artist: 'Daily News English · ' + dlabel(day),
+      album: '뉴스 ' + String(story.id).toUpperCase() + (story.topic_ko ? ' · ' + story.topic_ko : ''),
+      artwork: [{ src: new URL('og.png', location.href).href, sizes: '1200x630', type: 'image/png' }] });
+  } catch (e) {}
+}
+function chapJump(dir) {
+  if (!story) return;
+  const el = M(), t = el.currentTime || 0, ch = story.chapters || [];
+  if (dir > 0) { const n = ch.find(c => c > t + 0.5); if (n != null) el.currentTime = n; }
+  else { const p = ch.filter(c => c < t - 3); el.currentTime = p.length ? p[p.length - 1] : 0; }
+}
+if (ms) {
+  const h = (a, f) => { try { ms.setActionHandler(a, f); } catch (e) {} };
+  h('play', () => play(M())); h('pause', () => M().pause());
+  h('seekbackward', d => { const el = M(); el.currentTime = Math.max(0, (el.currentTime || 0) - ((d && d.seekOffset) || 10)); });
+  h('seekforward', d => { const el = M(); el.currentTime = Math.min(el.duration || 1e9, (el.currentTime || 0) + ((d && d.seekOffset) || 10)); });
+  h('seekto', d => { if (d && d.seekTime != null) M().currentTime = d.seekTime; });
+  h('previoustrack', () => chapJump(-1)); h('nexttrack', () => chapJump(1));
+}
+[v, au].forEach(el => el.addEventListener('play', setMeta));
 document.addEventListener('click', e => {
   const b = e.target.closest('button[data-t]');
   if (b) { seek(b.dataset.t); return; }
@@ -279,6 +346,8 @@ let qt = null;
 $('q').addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(renderDays, 250); });
 $('month').addEventListener('change', renderDays);
 v.addEventListener('timeupdate', syncChap);
+au.addEventListener('timeupdate', syncChap);
+au.addEventListener('play', () => { if (story && day) track('audio/' + sid(day, story), 'Audio ' + sid(day, story) + ' ' + (story.headline_en || '')); });
 v.addEventListener('play', () => { if (story && day) track('play/' + sid(day, story), 'Play ' + sid(day, story) + ' ' + (story.headline_en || '')); });
 v.addEventListener('timeupdate', () => { if (story && day && v.duration && v.currentTime / v.duration >= 0.9) track('finish/' + sid(day, story), 'Finish ' + sid(day, story) + ' ' + (story.headline_en || '')); });
 window.addEventListener('hashchange', () => { select(location.hash); window.scrollTo({ top: 0 }); });

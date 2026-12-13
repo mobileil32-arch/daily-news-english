@@ -8,7 +8,8 @@ History accumulates month by month; videos are kept on the site up to ~900 MB (n
 - `index.html` — the page (copy of `pipeline/index_template.html`; loads `archive/*.json`)
 - `og.png`, `.nojekyll`, `README.md`
 - `archive/index.json` — months + latest date; `archive/YYYY-MM.json` — every day of that month, both stories
-- `videos/YYYY-MM-DD-a.mp4`, `videos/YYYY-MM-DD-b.mp4` — 720p lesson videos (~6–7 MB each)
+- `videos/YYYY-MM-DD-a.mp4`, `videos/YYYY-MM-DD-b.mp4` — 720p lesson videos (~6–8 MB each)
+- `videos/YYYY-MM-DD-a.m4a`, `videos/YYYY-MM-DD-b.m4a` — the same lessons as audio only (~3–4 MB each), made automatically by make_episode.py; the page's "소리만 듣기" mode plays them so phones keep playing with the screen off
 - `pipeline/make_episode.py`, `pipeline/publish_site.py`, `pipeline/index_template.html`, `pipeline/RUNBOOK.md`
 
 ## Daily steps

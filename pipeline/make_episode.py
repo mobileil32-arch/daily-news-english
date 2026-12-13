@@ -594,11 +594,16 @@ def build_story(day, story, out, voice):
                     "-tune", "stillimage", "-crf", "27", "-g", "300", "-c:a", "aac", "-b:a", "48k", "-ac", "1", "-ar", "44100",
                     "-t", f"{total:.3f}", "-movflags", "+faststart", tmp], check=True)
     os.replace(tmp, final)
+    # audio-only copy of the same lesson (same timeline) for screen-off listening on phones
+    arel = rel[:-4] + ".m4a"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", final, "-vn", "-c:a", "copy", "-movflags", "+faststart",
+                    os.path.join(out, arel)], check=True)
     shutil.rmtree(work, ignore_errors=True)
     r = lambda x: round(x, 2)
     st = dict(story)
     st.update(video=rel, video_mb=round(os.path.getsize(final) / 1e6, 2), duration=r(total), chapters=[r(marks[f"step{i}"]) for i in range(1, 6)],
-              practice=[r(x) for x in marks["practice"]], exmarks=[r(x) for x in marks["ex"]])
+              practice=[r(x) for x in marks["practice"]], exmarks=[r(x) for x in marks["ex"]],
+              audio=arel, audio_mb=round(os.path.getsize(os.path.join(out, arel)) / 1e6, 2))
     return st
 
 # ---------------------------------------------------------------- archive

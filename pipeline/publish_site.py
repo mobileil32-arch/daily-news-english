@@ -38,7 +38,7 @@ def main():
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         shutil.copy(os.path.join(out, rel), dst)
         added.append(rel)
-    new_videos = sorted(os.path.relpath(p, out) for p in glob.glob(os.path.join(out, "videos", "*.mp4")))
+    new_videos = sorted(os.path.relpath(p, out) for ext in ("mp4", "m4a") for p in glob.glob(os.path.join(out, "videos", "*." + ext)))
     for rel in new_videos:
         dst = os.path.join(repo, rel)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
@@ -63,12 +63,14 @@ def main():
     stories.sort(key=lambda t: (t[0], t[1]), reverse=True)
     total, removed, changed = 0.0, [], set()
     for date, sid, p, s in stories:
-        mb = float(s.get("video_mb") or 8)
+        mb = float(s.get("video_mb") or 8) + (float(s.get("audio_mb") or 4) if s.get("audio") else 0)
         if total + mb <= a.budget_mb:
             total += mb
             continue
         s["video_removed"] = True
         removed.append(s["video"])
+        if s.get("audio"):
+            removed.append(s["audio"])
         changed.add(p)
     for p in changed:
         with open(p, "w", encoding="utf-8") as fh:
