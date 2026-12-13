@@ -361,366 +361,349 @@
     },
     {
      "id": "b",
-     "topic_ko": "문화·환경",
-     "voice": "af_bella",
-     "speed": 1.0,
-     "headline_en": "Maasai Warriors Hunt Medals, Not Lions",
-     "headline_ko": "마사이 전사들, 사자 대신 메달 사냥",
+     "topic_ko": "IT·보안 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Payment Firm Hack Exposes 500,000 Ryanair Passengers",
+     "headline_ko": "결제대행사 해킹으로 라이언에어 승객 50만 명 정보 유출",
      "sentences": [
       {
-       "en": "In southern Kenya, young Maasai warriors gathered on Saturday for a very special sports day.",
-       "ko": "케냐 남부에서 젊은 마사이 전사들이 토요일 아주 특별한 운동회를 위해 모였습니다.",
+       "en": "Europe's budget airlines are scrambling to reassure passengers after a breach at a little-known payment firm laid bare the details of more than half a million travellers.",
+       "ko": "유럽 저가 항공사들이 승객 안심시키기에 진땀을 빼고 있습니다. 잘 알려지지 않은 결제 업체가 뚫리면서 50만 명이 넘는 여행객의 정보가 고스란히 드러났기 때문입니다.",
        "hl": [
-        "gathered"
+        "scrambling to",
+        "laid bare"
        ],
        "visual": {
         "icons": [
-         "man-running-dark",
-         "sports-medal"
+         "airplane",
+         "warning"
         ],
-        "label": "A special sports day"
+        "big": "500,000+",
+        "label": "Travellers exposed"
        }
       },
       {
-       "en": "The Maasai Olympics took place near the foot of Mount Kilimanjaro.",
-       "ko": "마사이 올림픽은 킬리만자로산 기슭 근처에서 열렸습니다.",
+       "en": "Ryanair says hackers broke into a database run by APEXX, a London-based payment provider, on or around 3 December.",
+       "say": "Ryanair says hackers broke into a database run by APEXX, a London-based payment provider, on or around the third of December.",
+       "ko": "라이언에어는 해커들이 런던에 본사를 둔 결제대행사 APEXX가 운영하는 데이터베이스에 12월 3일 무렵 침입했다고 밝혔습니다.",
        "hl": [
-        "took place",
-        "the foot of"
+        "broke into",
+        "on or around"
        ],
        "visual": {
         "icons": [
-         "snow-capped-mountain",
-         "1st-place-medal"
+         "detective",
+         "office-building"
         ],
-        "label": "Maasai Olympics"
+        "big": "3 Dec",
+        "label": "APEXX database hit"
        }
       },
       {
-       "en": "For generations, killing a lion was a way for young men to prove their courage.",
-       "ko": "여러 세대 동안 사자를 죽이는 것은 젊은 남성이 용기를 증명하는 방법이었습니다.",
+       "en": "The names, contact details and booking references of around 500,000 Ryanair passengers were exposed, though the airline insists no card data was compromised.",
+       "say": "The names, contact details and booking references of around five hundred thousand Ryanair passengers were exposed, though the airline insists no card data was compromised.",
+       "ko": "라이언에어 승객 약 50만 명의 이름과 연락처, 예약 번호가 노출됐지만, 항공사 측은 카드 정보는 유출되지 않았다고 강조합니다.",
        "hl": [
-        "For generations",
-        "prove their courage"
+        "insists",
+        "compromised"
        ],
        "visual": {
         "icons": [
-         "lion",
-         "man-dark"
+         "envelope",
+         "credit-card"
         ],
-        "label": "An old rite of passage"
+        "big": "500,000",
+        "label": "Ryanair passengers"
        }
       },
       {
-       "en": "Lions were seen as enemies because they attacked the community's cattle.",
-       "ko": "사자는 마을의 소를 공격했기 때문에 적으로 여겨졌습니다.",
+       "en": "Jet2 has also been caught up in the breach, with some 75,000 customers affected and 23 of them having their payment details accessed.",
+       "say": "Jet2 has also been caught up in the breach, with some seventy-five thousand customers affected and twenty-three of them having their payment details accessed.",
+       "ko": "제트투도 이번 유출에 휘말려 고객 약 7만 5천 명이 피해를 입었고, 그중 23명은 결제 정보까지 접근당했습니다.",
        "hl": [
-        "were seen as"
+        "caught up in"
        ],
        "visual": {
         "icons": [
-         "lion",
-         "cow"
+         "airplane-departure",
+         "credit-card"
         ],
-        "label": "Lions vs. cattle"
+        "big": "75,000",
+        "label": "Jet2 customers"
        }
       },
       {
-       "en": "But as lion numbers fell sharply, local elders and a conservation group came up with a better idea.",
-       "ko": "하지만 사자 수가 크게 줄자, 마을 원로들과 한 환경보호 단체가 더 나은 방법을 생각해 냈습니다.",
+       "en": "Ryanair has been quick to distance itself from the fallout, stressing that its own IT systems were never breached.",
+       "ko": "라이언에어는 서둘러 이번 사태와 선을 그으며, 자사 IT 시스템은 전혀 뚫리지 않았다고 강조했습니다.",
        "hl": [
-        "fell sharply",
-        "came up with"
+        "distance itself from",
+        "fallout"
        ],
        "visual": {
         "icons": [
-         "chart-decreasing",
-         "light-bulb"
+         "shield",
+         "desktop-computer"
         ],
-        "label": "A better idea"
+        "label": "Our systems are safe"
        }
       },
       {
-       "en": "Every two years, warriors now compete for medals instead of hunting lions.",
-       "ko": "이제 전사들은 2년마다 사자 사냥 대신 메달을 놓고 겨룹니다.",
+       "en": "It has nonetheless suspended all payments through APEXX until the problem is fully resolved, and alerted Ireland's data watchdog.",
+       "ko": "그럼에도 문제가 완전히 해결될 때까지 APEXX를 통한 결제를 모두 중단했고, 아일랜드 개인정보 감독기관에도 알렸습니다.",
        "hl": [
-        "Every two years",
-        "instead of"
+        "nonetheless",
+        "watchdog"
        ],
        "visual": {
         "icons": [
-         "sports-medal",
-         "spiral-calendar"
+         "stop-sign",
+         "magnifying-glass-tilted-left"
         ],
-        "big": "Every 2 years",
-        "label": "Medals, not lions"
+        "label": "Payments suspended"
        }
       },
       {
-       "en": "They throw javelins and wooden clubs, run races, and show off their high jumps.",
-       "ko": "창과 나무 곤봉을 던지고, 달리기 경주를 하고, 높이뛰기 실력을 뽐냅니다.",
+       "en": "APEXX, for its part, says the intrusion was swiftly contained, but it has declined to shed further light on how far the attack reached.",
+       "ko": "APEXX 측은 침입을 신속히 차단했다고 밝혔지만, 공격이 어디까지 미쳤는지에 대해서는 더 이상의 설명을 거부했습니다.",
        "hl": [
-        "show off"
+        "for its part",
+        "swiftly contained"
        ],
        "visual": {
         "icons": [
-         "man-running-dark",
-         "man-cartwheeling-dark"
+         "office-building",
+         "man-shrugging"
         ],
-        "label": "Throw, run, jump"
+        "label": "Details withheld"
        }
       },
       {
-       "en": "Young Maasai women also take part, running in their own races.",
-       "ko": "젊은 마사이 여성들도 참가해 여자부 달리기 경주에 나섭니다.",
+       "en": "The airline itself warns the stolen details could be used in phishing scams, and with the Christmas getaway fast approaching, the timing could hardly be worse.",
+       "ko": "항공사 스스로도 유출된 정보가 피싱 사기에 쓰일 수 있다고 경고합니다. 크리스마스 여행 대이동이 코앞이라 시기도 더없이 좋지 않습니다.",
        "hl": [
-        "take part"
+        "fast approaching"
        ],
        "visual": {
         "icons": [
-         "woman-running-dark",
-         "sports-medal"
+         "fishing-pole",
+         "christmas-tree"
         ],
-        "label": "Women's races"
+        "label": "Phishing season"
        }
       },
       {
-       "en": "Over about twenty years, lion numbers in the area have grown from a few dozen to more than 270.",
-       "say": "Over about twenty years, lion numbers in the area have grown from a few dozen to more than two hundred seventy.",
-       "ko": "약 20년 동안 이 지역의 사자 수는 수십 마리에서 270마리 넘게 늘었습니다.",
+       "en": "It is the latest in a spate of cyber attacks to rattle British firms, with Premier Inn and Gumtree also affected by the APEXX breach.",
+       "ko": "이번 사고는 영국 기업들을 뒤흔든 잇단 사이버 공격의 최신 사례로, 프리미어 인과 검트리도 APEXX 유출의 영향을 받았습니다.",
        "hl": [
-        "have grown from"
+        "rattle"
        ],
        "visual": {
         "icons": [
-         "lion",
-         "chart-increasing"
+         "collision",
+         "hotel"
         ],
-        "big": "270+",
-        "label": "Lions in the area"
-       }
-      },
-      {
-       "en": "One 19-year-old said being a hero now depends on talent, not on killing a lion.",
-       "say": "One nineteen-year-old said being a hero now depends on talent, not on killing a lion.",
-       "ko": "열아홉 살의 한 청년은 이제 영웅이 되는 건 사자를 죽이는 게 아니라 재능에 달려 있다고 말했습니다.",
-       "hl": [
-        "depends on"
-       ],
-       "visual": {
-        "icons": [
-         "speaking-head",
-         "trophy"
-        ],
-        "label": "Talent makes a hero"
-       }
-      },
-      {
-       "en": "An elder added that wild animals now bring benefits to the community through tourism.",
-       "ko": "한 원로는 이제 야생동물이 관광을 통해 마을에 이익을 가져다준다고 덧붙였습니다.",
-       "hl": [
-        "bring benefits to"
-       ],
-       "visual": {
-        "icons": [
-         "old-man-dark",
-         "camera-with-flash"
-        ],
-        "label": "Wildlife and tourism"
+        "label": "Not the only victims"
        }
       }
      ],
      "expressions": [
       {
-       "phrase": "take place",
-       "match": "took place",
-       "meaning": "(행사·일이) 열리다, 일어나다",
-       "note": "수동태로 쓰지 않음(be taken place ×)",
+       "phrase": "scramble to",
+       "match": "scrambling to",
+       "meaning": "(급하게) ~하느라 허둥대다, 서둘러 ~하려 애쓰다",
+       "note": "기사체 단골. 예상치 못한 일에 뒤늦게 대응하는 느낌. 뒤에 동사원형.",
        "examples": [
         {
-         "en": "The wedding will take place in May.",
-         "ko": "결혼식은 5월에 열려요."
-        },
-        {
-         "en": "The meeting took place online.",
-         "ko": "회의는 온라인으로 열렸어요.",
+         "en": "Shops are scrambling to restock shelves before the holiday rush.",
+         "ko": "상점들이 연휴 대목 전에 진열대를 다시 채우느라 허둥대고 있다.",
          "hl": [
-          "took place"
+          "scrambling to"
          ]
         },
         {
-         "en": "Where did the accident take place?",
-         "ko": "사고는 어디서 일어났나요?"
+         "en": "The government scrambled to contain the damage after the leak.",
+         "ko": "유출 이후 정부는 피해를 수습하느라 서둘러 움직였다.",
+         "hl": [
+          "scrambled to"
+         ]
+        },
+        {
+         "en": "I had to scramble to finish the report before the meeting.",
+         "ko": "회의 전에 보고서를 끝내느라 허겁지겁해야 했다."
         }
        ]
       },
       {
-       "phrase": "for generations",
-       "match": "For generations",
-       "meaning": "여러 세대에 걸쳐, 대대로",
-       "note": "오래 이어져 온 전통이나 습관을 말할 때",
+       "phrase": "lay bare",
+       "match": "laid bare",
+       "meaning": "(숨겨진 것을) 드러내다, 적나라하게 보여주다",
+       "note": "격식·기사체. 문제·약점·실상을 '까발리다'에 가까운 뉘앙스. lay–laid–laid.",
        "examples": [
         {
-         "en": "This farm has been in our family for generations.",
-         "ko": "이 농장은 대대로 우리 가족 것이었어요."
-        },
-        {
-         "en": "The recipe has been passed down for generations.",
-         "ko": "그 요리법은 여러 세대에 걸쳐 전해졌어요."
-        },
-        {
-         "en": "For generations, people have told this story to children.",
-         "ko": "사람들은 대대로 이 이야기를 아이들에게 들려줬어요.",
+         "en": "The crisis laid bare the weaknesses in the banking system.",
+         "ko": "이번 위기는 은행 시스템의 약점을 적나라하게 드러냈다.",
          "hl": [
-          "For generations"
-         ]
-        }
-       ]
-      },
-      {
-       "phrase": "come up with",
-       "match": "came up with",
-       "meaning": "(생각·계획을) 떠올리다, 내놓다",
-       "note": "think of보다 '새로 만들어 낸다'는 느낌",
-       "examples": [
-        {
-         "en": "She came up with a great name for the café.",
-         "ko": "그녀가 카페 이름을 기막히게 지었어요.",
-         "hl": [
-          "came up with"
+          "laid bare"
          ]
         },
         {
-         "en": "We need to come up with a plan by Friday.",
-         "ko": "금요일까지 계획을 내놔야 해요."
+         "en": "The documentary lays bare the human cost of the war.",
+         "ko": "그 다큐멘터리는 전쟁이 남긴 인명 피해를 고스란히 보여준다.",
+         "hl": [
+          "lays bare"
+         ]
         },
         {
-         "en": "Who came up with this idea?",
-         "ko": "이 아이디어 누가 냈어요?",
+         "en": "Her memoir lays bare a difficult childhood.",
+         "ko": "그녀의 회고록은 힘들었던 어린 시절을 숨김없이 드러낸다.",
          "hl": [
-          "came up with"
+          "lays bare"
          ]
         }
        ]
       },
       {
-       "phrase": "instead of",
-       "meaning": "~ 대신에",
-       "note": "뒤에 명사나 -ing가 옴",
+       "phrase": "distance oneself from",
+       "match": "distance itself from",
+       "meaning": "~와 거리를 두다, ~와 선을 긋다",
+       "note": "책임·논란과 엮이지 않으려 할 때. oneself 자리에 itself/himself 등이 들어간다.",
        "examples": [
         {
-         "en": "Let's walk instead of taking a taxi.",
-         "ko": "택시 타지 말고 걸어가자."
-        },
-        {
-         "en": "I had tea instead of coffee this morning.",
-         "ko": "오늘 아침엔 커피 대신 차를 마셨어요."
-        },
-        {
-         "en": "Instead of complaining, let's try to fix it.",
-         "ko": "불평하는 대신 고쳐 보자.",
+         "en": "The company quickly distanced itself from the chief executive's remarks.",
+         "ko": "회사는 최고경영자의 발언과 재빨리 선을 그었다.",
          "hl": [
-          "Instead of"
+          "distanced itself from"
+         ]
+        },
+        {
+         "en": "Several sponsors have distanced themselves from the team.",
+         "ko": "여러 후원사가 그 팀과 거리를 두었다.",
+         "hl": [
+          "distanced themselves from"
+         ]
+        },
+        {
+         "en": "He tried to distance himself from his old friends.",
+         "ko": "그는 옛 친구들과 거리를 두려고 했다.",
+         "hl": [
+          "distance himself from"
          ]
         }
        ]
       },
       {
-       "phrase": "show off",
-       "meaning": "뽐내다, 자랑하다",
-       "note": "좋은 뜻(실력을 보여 주다)과 나쁜 뜻(잘난 척하다) 모두 있음",
+       "phrase": "shed light on",
+       "match": "shed further light on",
+       "meaning": "~을 밝히다, ~에 대해 설명하다(실마리를 주다)",
+       "note": "보도·연구 문맥에서 자주. 부정문 decline to shed light on = 설명을 거부하다. shed–shed–shed.",
        "examples": [
         {
-         "en": "He loves to show off his new car.",
-         "ko": "그는 새 차 자랑하는 걸 좋아해요."
-        },
-        {
-         "en": "The kids showed off their dance moves at the party.",
-         "ko": "아이들이 파티에서 춤 실력을 뽐냈어요.",
+         "en": "The new study sheds light on how the brain stores memories.",
+         "ko": "새 연구는 뇌가 기억을 저장하는 방식을 밝혀준다.",
          "hl": [
-          "showed off"
+          "sheds light on"
          ]
         },
         {
-         "en": "Stop showing off and help me!",
-         "ko": "잘난 척 그만하고 좀 도와줘!",
+         "en": "Police hope the footage will shed light on what happened that night.",
+         "ko": "경찰은 그 영상이 그날 밤 무슨 일이 있었는지 밝혀주길 기대한다."
+        },
+        {
+         "en": "Can you shed some light on why the project was cancelled?",
+         "ko": "프로젝트가 왜 취소됐는지 설명 좀 해줄 수 있나요?",
          "hl": [
-          "showing off"
+          "shed some light on"
          ]
         }
        ]
       },
       {
-       "phrase": "depend on",
-       "match": "depends on",
-       "meaning": "~에 달려 있다",
-       "note": "'It depends.'만으로 '상황에 따라 달라요'라는 대답이 됨",
+       "phrase": "could hardly be worse",
+       "match": "could hardly be worse",
+       "meaning": "이보다 더 나쁠 수 없다, 최악이다",
+       "note": "영국식 절제 화법의 전형. 반대로 could hardly be better = 더할 나위 없이 좋다.",
        "examples": [
         {
-         "en": "Our picnic depends on the weather.",
-         "ko": "소풍은 날씨에 달려 있어요.",
-         "hl": [
-          "depends on"
-         ]
+         "en": "The timing of the strike could hardly be worse for travellers.",
+         "ko": "여행객들에게 이번 파업의 시점은 최악이다."
         },
         {
-         "en": "Your final grade depends on this exam.",
-         "ko": "최종 성적은 이 시험에 달려 있어요.",
-         "hl": [
-          "depends on"
-         ]
+         "en": "With rain all week, the forecast could hardly be worse.",
+         "ko": "일주일 내내 비라니, 일기예보가 이보다 나쁠 수 없다."
         },
         {
-         "en": "The price will depend on the size.",
-         "ko": "가격은 크기에 따라 달라질 거예요."
+         "en": "The results could hardly be better.",
+         "ko": "결과는 더할 나위 없이 좋다.",
+         "hl": [
+          "could hardly be better"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "a spate of",
+       "match": "a spate of",
+       "meaning": "(나쁜 일이) 잇따른, 연이은",
+       "note": "짧은 기간에 사건·사고가 몰릴 때. 주로 부정적인 일에 쓴다(a spate of burglaries).",
+       "examples": [
+        {
+         "en": "There has been a spate of burglaries in the area.",
+         "ko": "그 지역에서 빈집털이가 잇따르고 있다."
+        },
+        {
+         "en": "A spate of resignations has left the board in disarray.",
+         "ko": "연이은 사퇴로 이사회가 혼란에 빠졌다."
+        },
+        {
+         "en": "The town was hit by a spate of power cuts last winter.",
+         "ko": "그 마을은 지난겨울 잇단 정전을 겪었다."
         }
        ]
       }
      ],
      "sources": [
       {
-       "title": "Maasai warriors trade hunting lions for sports medals in new conservation efforts (AP via WRAL, Dec. 12, 2026)",
-       "url": "https://www.wral.com/news/ap/30165-maasai-warriors-trade-hunting-lions-for-sports-medals-in-new-conservation-efforts/"
+       "title": "Ryanair data breach at payment provider impacts 500,000 passengers (BleepingComputer, Dec 11, 2026)",
+       "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
       },
       {
-       "title": "Maasai warriors trade hunting lions for sports medals in new conservation efforts (AP via CTV News, Dec. 12, 2026)",
-       "url": "https://www.ctvnews.ca/world/article/maasai-warriors-trade-hunting-lions-for-sports-medals-in-new-conservation-efforts/"
+       "title": "Ryanair wasn't alone: Wizz Air and Jet2 confirm data breaches (Security Affairs, Dec 12, 2026)",
+       "url": "https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html"
       },
       {
-       "title": "The Maasai Olympics (Big Life Foundation)",
-       "url": "https://biglife.org/maasai-olympics/"
+       "title": "Airlines say data from over half a million customers has been compromised (AP via U.S. News, Dec 12, 2026)",
+       "url": "https://www.usnews.com/news/business/articles/2026-12-12/airlines-say-data-from-over-half-a-million-customers-has-been-compromised"
       }
      ],
      "video": "videos/2026-12-13-b.mp4",
-     "video_mb": 6.09,
-     "duration": 582.17,
+     "video_mb": 8.38,
+     "duration": 756.7,
      "chapters": [
       4.0,
-      67.57,
-      392.0,
-      447.3,
-      510.87
+      90.13,
+      495.9,
+      577.07,
+      663.2
      ],
      "practice": [
-      70.17,
-      92.67,
-      123.23,
-      161.93,
-      179.83,
-      219.33,
-      253.97,
-      290.17,
-      307.57,
-      332.77,
-      370.8
+      92.73,
+      169.07,
+      198.87,
+      237.77,
+      271.07,
+      316.43,
+      344.93,
+      393.7,
+      446.07
      ],
      "exmarks": [
-      109.27,
-      143.33,
-      204.43,
-      238.33,
-      274.97,
-      355.37
+      130.13,
+      149.97,
+      296.67,
+      374.23,
+      428.0,
+      476.67
      ]
     }
    ]
