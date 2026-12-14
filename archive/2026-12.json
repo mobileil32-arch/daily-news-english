@@ -2,6 +2,757 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-15",
+   "weekday_ko": "화",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "생활·경제",
+     "voice": "af_heart",
+     "speed": 1.0,
+     "headline_en": "Holiday Shipping Deadlines Are Just Days Away",
+     "headline_ko": "크리스마스 택배 마감 임박…미국 우체국은 17일부터",
+     "sentences": [
+      {
+       "en": "If you still have gifts to send, the clock is ticking: holiday shipping deadlines are just days away.",
+       "ko": "아직 보낼 선물이 남았다면 서두르셔야 합니다. 연말 배송 마감이 며칠 앞으로 다가왔습니다.",
+       "hl": [
+        "the clock is ticking",
+        "just days away"
+       ],
+       "visual": {
+        "icons": [
+         "wrapped-gift",
+         "hourglass-not-done"
+        ],
+        "label": "Shipping deadlines are near"
+       }
+      },
+      {
+       "en": "This week kicked off with Green Monday, one of the last big online shopping days before Christmas.",
+       "ko": "이번 주는 '그린 먼데이'로 시작했습니다. 크리스마스 전 마지막 대형 온라인 쇼핑일 중 하나입니다.",
+       "hl": [
+        "kicked off with"
+       ],
+       "visual": {
+        "icons": [
+         "laptop",
+         "shopping-cart"
+        ],
+        "big": "Green Monday",
+        "label": "A last big online shopping day"
+       }
+      },
+      {
+       "en": "Shoppers have already been busy, spending a record $15.6 billion online on Cyber Monday alone.",
+       "say": "Shoppers have already been busy, spending a record fifteen point six billion dollars online on Cyber Monday alone.",
+       "ko": "소비자들은 이미 지갑을 활짝 열었습니다. 사이버 먼데이 하루에만 온라인에서 사상 최대인 156억 달러를 썼습니다.",
+       "hl": [
+        "a record",
+        "on Cyber Monday alone"
+       ],
+       "visual": {
+        "icons": [
+         "money-bag",
+         "credit-card"
+        ],
+        "big": "$15.6B",
+        "label": "Cyber Monday, a record"
+       }
+      },
+      {
+       "en": "For the Postal Service, the first cutoff is Thursday, Dec. 17, for Ground Advantage and First-Class Mail.",
+       "say": "For the Postal Service, the first cutoff is Thursday, December seventeenth, for Ground Advantage and First-Class Mail.",
+       "ko": "미국 우체국(USPS)의 첫 마감은 12월 17일 목요일로, '그라운드 어드밴티지'와 일반 우편(퍼스트클래스)이 대상입니다.",
+       "hl": [
+        "cutoff"
+       ],
+       "visual": {
+        "icons": [
+         "postbox",
+         "spiral-calendar"
+        ],
+        "big": "Dec. 17",
+        "label": "USPS Ground Advantage"
+       }
+      },
+      {
+       "en": "Priority Mail runs through Friday, and Priority Mail Express gives you until Saturday, Dec. 19.",
+       "say": "Priority Mail runs through Friday, and Priority Mail Express gives you until Saturday, December nineteenth.",
+       "ko": "우선 우편(프라이어리티 메일)은 금요일까지, 특급 우편(프라이어리티 메일 익스프레스)은 12월 19일 토요일까지 여유가 있습니다.",
+       "hl": [
+        "runs through",
+        "gives you until"
+       ],
+       "visual": {
+        "icons": [
+         "envelope",
+         "alarm-clock"
+        ],
+        "big": "Dec. 19",
+        "label": "Priority Mail Express"
+       }
+      },
+      {
+       "en": "UPS customers can wait a little longer, with 3 Day Select on Dec. 21 and Next Day Air on Dec. 23.",
+       "say": "U P S customers can wait a little longer, with Three Day Select on December twenty-first and Next Day Air on December twenty-third.",
+       "ko": "UPS 이용자는 조금 더 기다려도 됩니다. '3일 배송'은 12월 21일, '익일 항공 배송'은 12월 23일이 마감입니다.",
+       "hl": [
+        "wait a little longer"
+       ],
+       "visual": {
+        "icons": [
+         "delivery-truck",
+         "airplane"
+        ],
+        "from": "Dec. 21",
+        "to": "Dec. 23",
+        "label": "UPS 3 Day to Next Day Air"
+       }
+      },
+      {
+       "en": "FedEx Ground dates depend on distance, starting Dec. 17 for packages that need five days.",
+       "say": "FedEx Ground dates depend on distance, starting December seventeenth for packages that need five days.",
+       "ko": "페덱스 그라운드는 거리에 따라 마감일이 다릅니다. 배송에 5일이 걸리는 소포는 12월 17일이 마감입니다.",
+       "hl": [
+        "depend on distance"
+       ],
+       "visual": {
+        "icons": [
+         "package",
+         "globe-showing-americas"
+        ],
+        "big": "Dec. 17",
+        "label": "FedEx Ground, 5-day trips"
+       }
+      },
+      {
+       "en": "For true last-minute shoppers, FedEx's SameDay service has a final cutoff of Dec. 24.",
+       "say": "For true last-minute shoppers, FedEx's SameDay service has a final cutoff of December twenty-fourth.",
+       "ko": "정말 막판까지 미룬 쇼핑객이라면, 페덱스 '당일 배송' 서비스의 최종 마감은 12월 24일입니다.",
+       "hl": [
+        "last-minute shoppers"
+       ],
+       "visual": {
+        "icons": [
+         "stopwatch",
+         "christmas-tree"
+        ],
+        "big": "Dec. 24",
+        "label": "FedEx SameDay"
+       }
+      },
+      {
+       "en": "Amazon doesn't list a single order-by date, so check the delivery estimate at checkout.",
+       "ko": "아마존은 하나로 정해진 주문 마감일을 내놓지 않았으니, 결제할 때 나오는 예상 배송일을 꼭 확인하세요.",
+       "hl": [
+        "order-by date",
+        "at checkout"
+       ],
+       "visual": {
+        "icons": [
+         "mobile-phone",
+         "magnifying-glass-tilted-left"
+        ],
+        "label": "Check the date at checkout"
+       }
+      },
+      {
+       "en": "The bottom line: faster shipping costs more, so the sooner you order, the more you save.",
+       "ko": "결론은 이렇습니다. 빠른 배송일수록 비싸니, 일찍 주문할수록 돈을 아낄 수 있습니다.",
+       "hl": [
+        "The bottom line",
+        "the sooner you order, the more you save"
+       ],
+       "visual": {
+        "icons": [
+         "light-bulb",
+         "money-bag"
+        ],
+        "label": "Order early, save more"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "the clock is ticking",
+       "meaning": "시간이 얼마 남지 않았다, 시간이 촉박하다",
+       "note": "마감·기한이 다가올 때 쓰는 관용구. 뉴스와 일상 모두 자주 씀. The clock is ticking on ~(~의 시한이 다가온다) 형태도 많음.",
+       "examples": [
+        {
+         "en": "The clock is ticking, so let's finish this report today.",
+         "ko": "시간이 얼마 없으니 오늘 이 보고서를 끝냅시다."
+        },
+        {
+         "en": "With the exam next week, the clock is ticking.",
+         "ko": "시험이 다음 주라 시간이 촉박해요."
+        },
+        {
+         "en": "The clock is ticking on the deal, and both sides know it.",
+         "ko": "협상 시한이 다가오고 있고, 양쪽 다 그걸 알고 있어요."
+        }
+       ]
+      },
+      {
+       "phrase": "kick off",
+       "match": "kicked off with",
+       "meaning": "(행사·기간을) 시작하다, 막을 올리다",
+       "note": "축구 킥오프에서 온 말. 구어와 기사체 모두 자주 씀. kick off with ~ = ~로 시작하다. 명사형 kickoff(개시).",
+       "examples": [
+        {
+         "en": "We kicked off the meeting with a quick update.",
+         "ko": "우리는 간단한 현황 공유로 회의를 시작했어요.",
+         "hl": [
+          "kicked off"
+         ]
+        },
+        {
+         "en": "The festival kicks off this Friday.",
+         "ko": "축제는 이번 주 금요일에 막을 올려요.",
+         "hl": [
+          "kicks off"
+         ]
+        },
+        {
+         "en": "Let's kick off the new year with a family trip.",
+         "ko": "가족 여행으로 새해를 시작해요."
+        }
+       ]
+      },
+      {
+       "phrase": "cutoff",
+       "meaning": "마감 (시한), 기준선",
+       "note": "배송·신청·접수가 끝나는 시점. cutoff date, cutoff time 형태로 자주 씀. 붙여 쓰면 명사, 띄어 쓴 cut off는 '끊다'라는 동사구.",
+       "examples": [
+        {
+         "en": "The cutoff for same-day orders is 3 p.m.",
+         "say": "The cutoff for same-day orders is three p m.",
+         "ko": "당일 주문 마감은 오후 3시예요."
+        },
+        {
+         "en": "Did you miss the cutoff date for the application?",
+         "ko": "지원서 마감일을 놓쳤어요?"
+        },
+        {
+         "en": "There's an age cutoff of 65 for this program.",
+         "say": "There's an age cutoff of sixty-five for this program.",
+         "ko": "이 프로그램은 65세라는 나이 기준이 있어요."
+        }
+       ]
+      },
+      {
+       "phrase": "give someone until",
+       "match": "gives you until",
+       "meaning": "~까지 (시간을) 주다, ~까지 여유가 있다",
+       "note": "기한을 말할 때 아주 자연스러운 표현. I'll give you until Friday.(금요일까지 시간 줄게) 처럼 씀.",
+       "examples": [
+        {
+         "en": "My boss gave me until Monday to finish the slides.",
+         "ko": "상사가 슬라이드를 끝낼 시간을 월요일까지 줬어요.",
+         "hl": [
+          "gave me until"
+         ]
+        },
+        {
+         "en": "I'll give you until noon to decide.",
+         "ko": "정오까지 결정할 시간을 줄게요.",
+         "hl": [
+          "give you until"
+         ]
+        },
+        {
+         "en": "The landlord gave us until the end of the month.",
+         "ko": "집주인이 월말까지 시간을 줬어요.",
+         "hl": [
+          "gave us until"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "last-minute",
+       "match": "last-minute shoppers",
+       "meaning": "막판의, 마지막 순간의",
+       "note": "명사 앞에서 형용사로 씀: last-minute shopping / changes / deal. 부사구 at the last minute(막판에)도 함께 알아 두기.",
+       "examples": [
+        {
+         "en": "We made a few last-minute changes to the plan.",
+         "ko": "계획을 막판에 몇 가지 바꿨어요.",
+         "hl": [
+          "last-minute changes"
+         ]
+        },
+        {
+         "en": "I found a cheap last-minute flight to Jeju.",
+         "ko": "제주행 막판 항공권을 싸게 구했어요.",
+         "hl": [
+          "last-minute flight"
+         ]
+        },
+        {
+         "en": "He always does his homework at the last minute.",
+         "ko": "그는 항상 숙제를 막판에 해요.",
+         "hl": [
+          "at the last minute"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "the bottom line",
+       "meaning": "요점, 핵심 결론",
+       "note": "손익계산서 맨 아랫줄(순이익)에서 온 말. 말을 정리할 때 The bottom line is ~. 경제 기사에서는 '이익, 수익'이라는 뜻으로도 씀.",
+       "examples": [
+        {
+         "en": "The bottom line is that we need more time.",
+         "ko": "요점은 우리에게 시간이 더 필요하다는 거예요."
+        },
+        {
+         "en": "Bottom line: the plan costs too much.",
+         "ko": "결론만 말하면, 그 계획은 비용이 너무 많이 들어요.",
+         "hl": [
+          "Bottom line"
+         ]
+        },
+        {
+         "en": "Rising costs are hurting the company's bottom line.",
+         "ko": "비용 상승이 회사 이익을 갉아먹고 있어요.",
+         "hl": [
+          "bottom line"
+         ]
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Shipping time: UPS, USPS, FedEx set holiday shipping schedule (WFTV / Cox Media Group, Dec 14, 2026)",
+       "url": "https://www.wftv.com/news/trending/shipping-time-ups-usps-fedex-set-holiday-shipping-schedule/DF3ZYKB5EBGBVNH73D2K7KY6HM/"
+      },
+      {
+       "title": "2026 holiday shipping deadlines are approaching: What to know (ABC News, Dec 2026)",
+       "url": "https://abcnews.com/GMA/Living/2026-holiday-shipping-deadlines/story?id=138560383"
+      },
+      {
+       "title": "Christmas Shipping Deadlines 2026 and Last Days to Order Gifts (Technobezz, Dec 13, 2026)",
+       "url": "https://www.technobezz.com/news/christmas-shipping-deadlines"
+      },
+      {
+       "title": "Adobe: U.S. Cyber Monday Hits Record $15.6 Billion Online (Adobe, Dec 2026)",
+       "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record"
+      },
+      {
+       "title": "Cyber Monday online shopping hits record $15.6B (Fox Business, Dec 2026)",
+       "url": "https://www.foxbusiness.com/economy/cyber-monday-online-shopping-hits-record-ai-tools-reshape-how-consumers-find-deals"
+      },
+      {
+       "title": "Green Monday (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Green_Monday"
+      }
+     ],
+     "video": "videos/2026-12-15-a.mp4",
+     "video_mb": 6.93,
+     "duration": 638.53,
+     "chapters": [
+      4.0,
+      75.27,
+      425.73,
+      488.5,
+      559.77
+     ],
+     "practice": [
+      77.87,
+      119.0,
+      157.07,
+      183.67,
+      228.57,
+      271.03,
+      301.43,
+      326.03,
+      366.87,
+      388.27
+     ],
+     "exmarks": [
+      101.27,
+      141.5,
+      210.87,
+      254.47,
+      350.43,
+      408.87
+     ],
+     "audio": "videos/2026-12-15-a.m4a",
+     "audio_mb": 3.1
+    },
+    {
+     "id": "b",
+     "topic_ko": "제약·증시 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Stroke Drug Flop Sends Bristol Myers Shares Sliding",
+     "headline_ko": "BMS 뇌졸중 신약 임상 실패…주가 8% 급락",
+     "sentences": [
+      {
+       "en": "Bristol Myers Squibb shares tumbled about 8% on Monday after a closely watched stroke drug fell short in a late-stage trial.",
+       "say": "Bristol Myers Squibb shares tumbled about eight percent on Monday after a closely watched stroke drug fell short in a late-stage trial.",
+       "ko": "브리스톨마이어스스큅(BMS) 주가가 월요일 약 8% 급락했습니다. 시장의 이목이 쏠렸던 뇌졸중 치료제가 후기 임상시험에서 기대에 못 미쳤기 때문입니다.",
+       "hl": [
+        "closely watched",
+        "fell short"
+       ],
+       "visual": {
+        "icons": [
+         "chart-decreasing",
+         "pill"
+        ],
+        "big": "-8%",
+        "label": "Bristol Myers shares"
+       }
+      },
+      {
+       "en": "The experimental blood thinner, milvexian, is co-developed with Johnson & Johnson, whose shares also slipped.",
+       "say": "The experimental blood thinner, milvexian, is co-developed with Johnson and Johnson, whose shares also slipped.",
+       "ko": "실험 단계의 혈전 예방약(항응고제) '밀벡시안'은 존슨앤드존슨과 공동 개발 중이며, J&J 주가도 함께 내렸습니다.",
+       "hl": [
+        "co-developed with",
+        "slipped"
+       ],
+       "visual": {
+        "icons": [
+         "handshake",
+         "pill"
+        ],
+        "label": "Co-developed with J&J"
+       }
+      },
+      {
+       "en": "Among patients who had recently had a stroke or mini-stroke, the pill trimmed repeat strokes, but not enough to clear the statistical bar.",
+       "ko": "최근 뇌졸중이나 미니 뇌졸중(일과성 허혈 발작)을 겪은 환자들에게서 이 약은 뇌졸중 재발을 다소 줄였지만, 통계적 기준을 넘을 만큼은 아니었습니다.",
+       "hl": [
+        "trimmed",
+        "clear the statistical bar"
+       ],
+       "visual": {
+        "icons": [
+         "brain",
+         "bar-chart"
+        ],
+        "label": "Fewer strokes, but not enough"
+       }
+      },
+      {
+       "en": "The one bright spot was safety: major bleeding, long the Achilles' heel of blood thinners, did not rise.",
+       "ko": "유일한 위안은 안전성이었습니다. 오랫동안 항응고제의 아킬레스건이었던 중대 출혈이 늘지 않았습니다.",
+       "hl": [
+        "bright spot",
+        "Achilles' heel"
+       ],
+       "visual": {
+        "icons": [
+         "shield",
+         "check-mark-button"
+        ],
+        "label": "No rise in major bleeding"
+       }
+      },
+      {
+       "en": "It is the program's second stumble, after a separate trial in heart patients was scrapped in November 2025.",
+       "say": "It is the program's second stumble, after a separate trial in heart patients was scrapped in November twenty twenty-five.",
+       "ko": "이 신약 개발 프로그램의 두 번째 좌절입니다. 앞서 2025년 11월에는 심장 질환자를 대상으로 한 별도 임상이 중단됐습니다.",
+       "hl": [
+        "second stumble",
+        "scrapped"
+       ],
+       "visual": {
+        "icons": [
+         "anatomical-heart",
+         "cross-mark"
+        ],
+        "big": "Nov. 2025",
+        "label": "Heart trial scrapped"
+       }
+      },
+      {
+       "en": "The stakes are high, as the company races to replace sales from blockbusters like Eliquis and Opdivo, whose patents are running out.",
+       "ko": "걸린 것이 큽니다. 회사는 특허가 끝나 가는 엘리퀴스, 옵디보 같은 블록버스터 약의 매출을 메우려고 서두르고 있기 때문입니다.",
+       "hl": [
+        "The stakes are high",
+        "running out"
+       ],
+       "visual": {
+        "icons": [
+         "hourglass-not-done",
+         "money-bag"
+        ],
+        "label": "Blockbuster patents expiring"
+       }
+      },
+      {
+       "en": "All eyes are now on the bigger prize: a trial in atrial fibrillation, a common heart rhythm disorder, due in early 2027.",
+       "say": "All eyes are now on the bigger prize: a trial in atrial fibrillation, a common heart rhythm disorder, due in early twenty twenty-seven.",
+       "ko": "이제 모든 관심은 더 큰 목표로 쏠립니다. 흔한 심장 리듬 이상인 심방세동 대상 임상으로, 결과는 2027년 초에 나옵니다.",
+       "hl": [
+        "All eyes are now on",
+        "the bigger prize"
+       ],
+       "visual": {
+        "icons": [
+         "eyes",
+         "beating-heart"
+        ],
+        "big": "Early 2027",
+        "label": "Atrial fibrillation trial"
+       }
+      },
+      {
+       "en": "Some analysts say Monday's miss throws cold water on that study too, even though it tests a dose four times higher.",
+       "ko": "일부 애널리스트들은 이번 실패가 그 임상에도 찬물을 끼얹는다고 말합니다. 그 임상은 네 배 높은 용량을 시험하는데도 말이죠.",
+       "hl": [
+        "throws cold water on"
+       ],
+       "visual": {
+        "icons": [
+         "snowflake",
+         "test-tube"
+        ],
+        "big": "4x dose",
+        "label": "Doubts over the next trial"
+       }
+      },
+      {
+       "en": "Rival Bayer has pulled ahead in the race, after its own similar pill cut repeat strokes by 26% in a late-stage trial.",
+       "say": "Rival Bayer has pulled ahead in the race, after its own similar pill cut repeat strokes by twenty-six percent in a late-stage trial.",
+       "ko": "경쟁사 바이엘은 이 경쟁에서 앞서 나갔습니다. 자사의 비슷한 알약이 후기 임상에서 뇌졸중 재발을 26% 줄였기 때문입니다.",
+       "hl": [
+        "pulled ahead"
+       ],
+       "visual": {
+        "icons": [
+         "1st-place-medal",
+         "pill"
+        ],
+        "big": "-26%",
+        "label": "Bayer: repeat strokes"
+       }
+      },
+      {
+       "en": "Analysts say the setback could ramp up pressure on Bristol Myers to plug the gap through acquisitions.",
+       "ko": "애널리스트들은 이번 차질로 BMS가 인수합병으로 매출 공백을 메워야 한다는 압박이 커질 수 있다고 봅니다.",
+       "hl": [
+        "ramp up pressure",
+        "plug the gap"
+       ],
+       "visual": {
+        "icons": [
+         "office-building",
+         "puzzle-piece"
+        ],
+        "label": "Deals to fill the gap?"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "clear the bar",
+       "match": "clear the statistical bar",
+       "meaning": "(요구되는) 기준을 넘다, 문턱을 통과하다",
+       "note": "비유적·기사체. 높이뛰기 바를 넘는 이미지. set the bar(기준을 정하다), raise the bar(기준을 높이다)와 함께 알아 두기.",
+       "examples": [
+        {
+         "en": "Her proposal easily cleared the bar for funding.",
+         "ko": "그녀의 제안서는 지원 기준을 가뿐히 넘었어요.",
+         "hl": [
+          "cleared the bar"
+         ]
+        },
+        {
+         "en": "Few startups clear the bar set by top investors.",
+         "ko": "일류 투자자들이 세운 기준을 넘는 스타트업은 많지 않아요."
+        },
+        {
+         "en": "The new model failed to clear the bar for safety approval.",
+         "ko": "신모델은 안전 승인 기준을 통과하지 못했어요."
+        }
+       ]
+      },
+      {
+       "phrase": "Achilles' heel",
+       "meaning": "치명적 약점, 아킬레스건",
+       "note": "그리스 신화에서 온 표현으로 한국어 '아킬레스건'과 같은 뜻. 사람·조직·제품의 결정적 약점. 기사체·격식체에서 자주 씀.",
+       "examples": [
+        {
+         "en": "Customer service has long been the airline's Achilles' heel.",
+         "ko": "고객 서비스는 오랫동안 그 항공사의 아킬레스건이었어요."
+        },
+        {
+         "en": "My Achilles' heel is late-night snacking.",
+         "ko": "제 치명적 약점은 야식이에요."
+        },
+        {
+         "en": "Battery life remains the phone's Achilles' heel.",
+         "ko": "배터리 수명이 여전히 그 휴대폰의 약점이에요."
+        }
+       ]
+      },
+      {
+       "phrase": "all eyes are on",
+       "match": "All eyes are now on",
+       "meaning": "모든 이목이 ~에 쏠리다",
+       "note": "기사체·방송 단골. 다음 이벤트나 인물에 관심이 집중될 때. 미래형 All eyes will be on ~도 자주 씀.",
+       "examples": [
+        {
+         "en": "All eyes are on the Fed's decision this week.",
+         "ko": "이번 주 모든 이목이 연준의 결정에 쏠려 있어요."
+        },
+        {
+         "en": "All eyes will be on the rookie in tonight's game.",
+         "ko": "오늘 밤 경기에서는 모든 시선이 그 신인 선수에게 쏠릴 거예요.",
+         "hl": [
+          "All eyes will be on"
+         ]
+        },
+        {
+         "en": "With the CEO stepping down, all eyes are on who comes next.",
+         "ko": "CEO가 물러나면서 후임이 누가 될지에 모든 관심이 쏠려 있어요."
+        }
+       ]
+      },
+      {
+       "phrase": "throw cold water on",
+       "match": "throws cold water on",
+       "meaning": "~에 찬물을 끼얹다, (기대·계획에) 제동을 걸다",
+       "note": "비유적. 기대·희망·계획을 꺾을 때. 한국어 '찬물을 끼얹다'와 거의 같음. pour cold water on도 같은 뜻.",
+       "examples": [
+        {
+         "en": "The weak jobs report threw cold water on hopes for a rebound.",
+         "ko": "부진한 고용 지표가 경기 반등 기대에 찬물을 끼얹었어요.",
+         "hl": [
+          "threw cold water on"
+         ]
+        },
+        {
+         "en": "Don't throw cold water on her idea before you hear it out.",
+         "ko": "끝까지 들어 보기도 전에 그녀의 아이디어에 찬물 끼얹지 마세요."
+        },
+        {
+         "en": "The forecast of heavy rain threw cold water on our picnic plans.",
+         "ko": "폭우 예보가 우리 소풍 계획에 찬물을 끼얹었어요.",
+         "hl": [
+          "threw cold water on"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "pull ahead",
+       "match": "pulled ahead",
+       "meaning": "(경쟁에서) 앞서 나가다, 우위를 점하다",
+       "note": "경주·스포츠·시장 경쟁 기사에서 자주 씀. pull ahead of ~ = ~를 앞지르다. 반대는 fall behind.",
+       "examples": [
+        {
+         "en": "The home team pulled ahead in the second half.",
+         "ko": "홈팀이 후반전에 앞서 나갔어요.",
+         "hl": [
+          "pulled ahead"
+         ]
+        },
+        {
+         "en": "Electric cars are pulling ahead of gas cars in some countries.",
+         "ko": "몇몇 나라에서는 전기차가 휘발유차를 앞지르고 있어요.",
+         "hl": [
+          "pulling ahead of"
+         ]
+        },
+        {
+         "en": "She pulled ahead of the other runners in the final lap.",
+         "ko": "그녀는 마지막 바퀴에서 다른 주자들을 앞질렀어요.",
+         "hl": [
+          "pulled ahead of"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "plug the gap",
+       "meaning": "(부족분·공백을) 메우다",
+       "note": "plug = 구멍을 막다. 예산·매출·인력 공백을 메울 때 쓰는 기사체 표현. fill the gap보다 '급히 틀어막는다'는 뉘앙스.",
+       "examples": [
+        {
+         "en": "The city raised fees to plug the gap in its budget.",
+         "ko": "시는 예산 구멍을 메우려고 수수료를 올렸어요."
+        },
+        {
+         "en": "We hired two part-timers to plug the gap over the holidays.",
+         "ko": "연휴 동안 빈자리를 메우려고 아르바이트생 두 명을 뽑았어요."
+        },
+        {
+         "en": "Savings alone won't plug the gap in retirement income.",
+         "ko": "저축만으로는 노후 소득의 부족분을 메울 수 없어요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Bristol Myers drops 8% premarket as milvexian fails to cut repeat strokes in Phase 3 trial (StockAnalysis, Dec 14, 2026)",
+       "url": "https://stockanalysis.com/news/bristol-myers-jnj-milvexian-stroke-trial-fails/"
+      },
+      {
+       "title": "Why Is Bristol Myers Squibb Stock Falling Today? (Benzinga, Dec 14, 2026)",
+       "url": "https://www.benzinga.com/news/health-care/26/12/64112056/bristol-myers-squibb-johnson-johnson-milvexian-stroke-trial-falls-short-of-primary-goal"
+      },
+      {
+       "title": "Bristol Myers Squibb stock falls on a stroke trial miss (Yahoo Finance, Dec 14, 2026)",
+       "url": "https://finance.yahoo.com/markets/stocks/article/bristol-myers-squibb-stock-falls-on-a-stroke-trial-miss-153158898.html"
+      },
+      {
+       "title": "The 'stunning' failure of a stroke-prevention drug is rippling across several biopharma stocks (MarketWatch via Longbridge, Dec 14, 2026)",
+       "url": "https://longbridge.com/en/news/308680733"
+      },
+      {
+       "title": "Bristol Myers Squibb Stocks Plunge 8.21% After Milvexian Misses Its Stroke Endpoint (GuruFocus, Dec 14, 2026)",
+       "url": "https://www.gurufocus.com/news/9255122/bristol-myers-squibb-stocks-plunge-821-after-milvexian-misses-its-stroke-endpoint"
+      },
+      {
+       "title": "Racing BMS and J&J, Bayer links asundexian to 26% stroke reduction (Fierce Biotech)",
+       "url": "https://fiercebiotech.com/biotech/racing-bms-and-jj-bayer-links-asundexian-26-stroke-reduction-unblock-path-fda"
+      }
+     ],
+     "video": "videos/2026-12-15-b.mp4",
+     "video_mb": 8.04,
+     "duration": 729.47,
+     "chapters": [
+      4.0,
+      86.33,
+      485.0,
+      557.37,
+      639.7
+     ],
+     "practice": [
+      88.93,
+      119.33,
+      145.63,
+      193.93,
+      237.53,
+      264.33,
+      293.73,
+      343.73,
+      392.07,
+      441.43
+     ],
+     "exmarks": [
+      175.23,
+      219.03,
+      324.83,
+      370.73,
+      422.47,
+      465.33
+     ],
+     "audio": "videos/2026-12-15-b.m4a",
+     "audio_mb": 3.67
+    }
+   ]
+  },
+  {
    "date": "2026-12-14",
    "weekday_ko": "월",
    "stories": [
