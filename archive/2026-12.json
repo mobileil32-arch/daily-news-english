@@ -2,6 +2,764 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-16",
+   "weekday_ko": "수",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "문화·언어",
+     "voice": "af_bella",
+     "speed": 1.0,
+     "headline_en": "\"Agency\" Is Merriam-Webster's Word of the Year",
+     "headline_ko": "메리엄웹스터 올해의 단어는 'agency'…AI 시대의 주체성",
+     "sentences": [
+      {
+       "en": "Merriam-Webster has picked its word of the year for 2026, and the winner is \"agency.\"",
+       "say": "Merriam-Webster has picked its word of the year for twenty twenty-six, and the winner is, agency.",
+       "ko": "미국 사전 출판사 메리엄웹스터가 2026년 올해의 단어를 뽑았는데, 주인공은 'agency'입니다.",
+       "hl": [
+        "word of the year",
+        "the winner is"
+       ],
+       "visual": {
+        "icons": [
+         "open-book",
+         "trophy"
+        ],
+        "big": "agency",
+        "label": "2026 Word of the Year"
+       }
+      },
+      {
+       "en": "We're not talking about a travel agency or a government office here.",
+       "ko": "여기서 말하는 것은 여행사(travel agency)나 정부 기관이 아닙니다.",
+       "hl": [
+        "We're not talking about"
+       ],
+       "visual": {
+        "icons": [
+         "airplane-departure",
+         "classical-building",
+         "cross-mark"
+        ],
+        "label": "Not that kind of agency"
+       }
+      },
+      {
+       "en": "In this sense, agency means having the power to make your own choices and shape your own life.",
+       "ko": "이 맥락에서 agency는 스스로 선택하고 자기 삶을 만들어 갈 수 있는 힘, 즉 '주체성'을 뜻합니다.",
+       "hl": [
+        "In this sense",
+        "shape your own life"
+       ],
+       "visual": {
+        "icons": [
+         "person-raising-hand",
+         "compass"
+        ],
+        "label": "The power to choose"
+       }
+      },
+      {
+       "en": "The dictionary's editors say the word struck a chord as artificial intelligence got better at acting on its own.",
+       "ko": "사전 편집진은 인공지능이 스스로 행동하는 능력을 키워 가면서 이 단어가 큰 공감을 얻었다고 말합니다.",
+       "hl": [
+        "struck a chord",
+        "on its own"
+       ],
+       "visual": {
+        "icons": [
+         "robot",
+         "speech-balloon"
+        ],
+        "label": "Why this word, why now"
+       }
+      },
+      {
+       "en": "So-called AI agents can now make decisions and carry out tasks with very little human help.",
+       "ko": "이른바 'AI 에이전트'는 이제 사람의 도움을 거의 받지 않고도 결정을 내리고 일을 처리할 수 있습니다.",
+       "hl": [
+        "So-called",
+        "carry out tasks"
+       ],
+       "visual": {
+        "icons": [
+         "robot",
+         "laptop",
+         "check-mark-button"
+        ],
+        "label": "AI agents at work"
+       }
+      },
+      {
+       "en": "That has left many people wondering who is really calling the shots.",
+       "ko": "그러다 보니 많은 사람이 정말로 결정권을 쥔 쪽은 누구인지 의문을 품게 됐습니다.",
+       "hl": [
+        "left many people wondering",
+        "calling the shots"
+       ],
+       "visual": {
+        "icons": [
+         "thinking-face",
+         "red-question-mark"
+        ],
+        "label": "Who is in charge?"
+       }
+      },
+      {
+       "en": "Lookups usually shoot up after a big news event, but this one was different.",
+       "ko": "단어 검색은 보통 큰 뉴스가 터진 뒤에 급증하지만, 이번 단어는 달랐습니다.",
+       "hl": [
+        "shoot up"
+       ],
+       "visual": {
+        "icons": [
+         "magnifying-glass-tilted-left",
+         "newspaper"
+        ],
+        "label": "Dictionary lookups"
+       }
+      },
+      {
+       "en": "Interest in \"agency\" kept climbing all year long, without a single big spike.",
+       "say": "Interest in agency kept climbing all year long, without a single big spike.",
+       "ko": "'agency'에 대한 관심은 한 번의 큰 급등 없이 일 년 내내 꾸준히 높아졌습니다.",
+       "hl": [
+        "kept climbing",
+        "all year long"
+       ],
+       "visual": {
+        "icons": [
+         "chart-increasing",
+         "spiral-calendar"
+        ],
+        "label": "A slow, steady climb"
+       }
+      },
+      {
+       "en": "Last year's winner was \"slop,\" the low-quality content churned out by AI.",
+       "say": "Last year's winner was slop, the low-quality content churned out by AI.",
+       "ko": "지난해의 단어는 AI가 마구 찍어 내는 저질 콘텐츠를 가리키는 'slop'이었습니다.",
+       "hl": [
+        "low-quality content",
+        "churned out"
+       ],
+       "visual": {
+        "icons": [
+         "robot",
+         "wastebasket"
+        ],
+        "big": "slop",
+        "label": "2025 Word of the Year"
+       }
+      },
+      {
+       "en": "Other words that made the cut this year include \"odyssey,\" \"trillionaire\" and \"prompt.\"",
+       "say": "Other words that made the cut this year include odyssey, trillionaire, and prompt.",
+       "ko": "올해 목록에 이름을 올린 다른 단어로는 'odyssey(긴 모험)', 'trillionaire(조만장자)', 'prompt(AI 지시문)' 등이 있습니다.",
+       "hl": [
+        "made the cut"
+       ],
+       "visual": {
+        "icons": [
+         "sailboat",
+         "money-bag",
+         "keyboard"
+        ],
+        "label": "Also on the 2026 list"
+       }
+      },
+      {
+       "en": "The takeaway: even in the age of AI, people still want to be in the driver's seat.",
+       "ko": "결론은 이렇습니다. AI 시대에도 사람들은 여전히 스스로 운전대를 잡고 싶어 합니다.",
+       "hl": [
+        "The takeaway",
+        "in the driver's seat"
+       ],
+       "visual": {
+        "icons": [
+         "automobile",
+         "person-raising-hand"
+        ],
+        "label": "People want control"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "strike a chord",
+       "match": "struck a chord",
+       "meaning": "공감을 불러일으키다, 심금을 울리다",
+       "note": "chord는 '화음'. strike a chord with + 사람 형태로 자주 쓴다.",
+       "examples": [
+        {
+         "en": "Her speech struck a chord with working parents.",
+         "ko": "그녀의 연설은 맞벌이 부모들의 공감을 얻었어요.",
+         "hl": [
+          "struck a chord"
+         ]
+        },
+        {
+         "en": "The song struck a chord with people in their 40s.",
+         "ko": "그 노래는 40대의 마음을 울렸어요.",
+         "hl": [
+          "struck a chord"
+         ],
+         "say": "The song struck a chord with people in their forties."
+        },
+        {
+         "en": "I hope this book strikes a chord with young readers.",
+         "ko": "이 책이 젊은 독자들의 공감을 얻으면 좋겠어요.",
+         "hl": [
+          "strikes a chord"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "call the shots",
+       "match": "calling the shots",
+       "meaning": "결정권을 쥐다, 주도권을 잡다",
+       "note": "구어·뉴스 모두 자주 쓴다. 비슷한 말: be in charge",
+       "examples": [
+        {
+         "en": "At our house, my wife calls the shots.",
+         "ko": "우리 집에서는 아내가 결정권을 쥐고 있어요.",
+         "hl": [
+          "calls the shots"
+         ]
+        },
+        {
+         "en": "You're the customer, so you call the shots.",
+         "ko": "고객이시니까 결정은 직접 하시면 됩니다."
+        },
+        {
+         "en": "The new boss wants to call the shots on everything.",
+         "ko": "새 상사는 모든 일을 자기가 결정하고 싶어 해요."
+        }
+       ]
+      },
+      {
+       "phrase": "shoot up",
+       "meaning": "(수치·가격이) 급등하다, 치솟다",
+       "note": "과거형은 shot up. rise보다 훨씬 빠르고 가파른 느낌.",
+       "examples": [
+        {
+         "en": "Gas prices shot up over the weekend.",
+         "ko": "주말 사이에 기름값이 확 올랐어요.",
+         "hl": [
+          "shot up"
+         ]
+        },
+        {
+         "en": "My electric bill always shoots up in August.",
+         "ko": "8월이면 전기요금이 늘 치솟아요.",
+         "hl": [
+          "shoots up"
+         ]
+        },
+        {
+         "en": "My son shot up five inches last year.",
+         "ko": "우리 아들은 작년에 키가 13센티나 훌쩍 컸어요.",
+         "hl": [
+          "shot up"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "churn out",
+       "match": "churned out",
+       "meaning": "(대량으로) 찍어 내다, 쏟아 내다",
+       "note": "질보다 양이라는 부정적 어감이 섞일 때가 많다.",
+       "examples": [
+        {
+         "en": "The studio churns out three sequels a year.",
+         "ko": "그 영화사는 속편을 1년에 세 편씩 찍어 내요.",
+         "hl": [
+          "churns out"
+         ]
+        },
+        {
+         "en": "He can churn out a report in under an hour.",
+         "ko": "그는 한 시간도 안 돼 보고서를 뚝딱 써 내요."
+        },
+        {
+         "en": "The factory churns out 5,000 pairs of shoes a day.",
+         "ko": "그 공장은 하루에 신발 5,000켤레를 찍어 내요.",
+         "hl": [
+          "churns out"
+         ],
+         "say": "The factory churns out five thousand pairs of shoes a day."
+        }
+       ]
+      },
+      {
+       "phrase": "make the cut",
+       "match": "made the cut",
+       "meaning": "(선발·기준을) 통과하다, 명단에 들다",
+       "note": "골프의 '컷 통과'에서 온 말. 반대는 miss the cut.",
+       "examples": [
+        {
+         "en": "Only ten players will make the cut.",
+         "ko": "열 명의 선수만 최종 명단에 들게 됩니다."
+        },
+        {
+         "en": "My essay didn't make the cut this time.",
+         "ko": "제 에세이는 이번에 뽑히지 못했어요."
+        },
+        {
+         "en": "Which photos made the cut for the album?",
+         "ko": "앨범에 어떤 사진들이 뽑혔어요?",
+         "hl": [
+          "made the cut"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "in the driver's seat",
+       "meaning": "주도권을 쥔, 상황을 통제하는",
+       "note": "영국에서는 in the driving seat라고 한다.",
+       "examples": [
+        {
+         "en": "With two job offers, she's in the driver's seat.",
+         "ko": "일자리 제안을 두 개 받아서 그녀가 칼자루를 쥐었어요."
+        },
+        {
+         "en": "The win puts our team in the driver's seat.",
+         "ko": "이번 승리로 우리 팀이 유리한 고지를 차지했어요."
+        },
+        {
+         "en": "Buyers are back in the driver's seat this year.",
+         "ko": "올해는 다시 매수자들이 주도권을 잡았어요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Merriam-Webster reveals its 2026 word of the year (AP via Yahoo News, Dec 14, 2026)",
+       "url": "https://www.yahoo.com/news/us/articles/merriam-webster-reveals-2026-word-082353612.html"
+      },
+      {
+       "title": "Merriam-Webster reveals 2026 Word of the Year. It's not internet slang (USA TODAY via Yahoo, Dec 14, 2026)",
+       "url": "https://www.yahoo.com/entertainment/articles/merriam-webster-reveals-2026-word-153647822.html"
+      },
+      {
+       "title": "Merriam-Webster's 2026 Word of the Year, explained (Deseret News, Dec 14, 2026)",
+       "url": "https://www.deseret.com/u-s-world/2026/12/14/merriam-webster-word-of-the-year-2026/"
+      }
+     ],
+     "video": "videos/2026-12-16-a.mp4",
+     "video_mb": 6.34,
+     "duration": 588.93,
+     "chapters": [
+      4.0,
+      67.9,
+      398.43,
+      453.37,
+      517.27
+     ],
+     "practice": [
+      70.5,
+      93.5,
+      110.6,
+      133.1,
+      175.77,
+      200.37,
+      233.83,
+      269.5,
+      289.8,
+      326.27,
+      361.3
+     ],
+     "exmarks": [
+      159.0,
+      217.47,
+      252.93,
+      309.1,
+      345.97,
+      381.9
+     ],
+     "audio": "videos/2026-12-16-a.m4a",
+     "audio_mb": 2.76
+    },
+    {
+     "id": "b",
+     "topic_ko": "경제·증시 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Sticky Wholesale Inflation Sends Dow Down Nearly 800 Points",
+     "headline_ko": "끈질긴 도매 물가에 다우 786포인트 급락…엔비디아 연중 최저",
+     "sentences": [
+      {
+       "en": "Wall Street took another beating on Tuesday after a closely watched gauge of wholesale inflation came in hotter than expected.",
+       "ko": "시장이 주목하는 도매 물가 지표가 예상보다 높게 나오면서, 화요일 미국 증시가 또 한 번 크게 흔들렸습니다.",
+       "hl": [
+        "took another beating",
+        "came in hotter than expected"
+       ],
+       "visual": {
+        "icons": [
+         "chart-decreasing",
+         "fire"
+        ],
+        "label": "Wall Street slides again"
+       }
+      },
+      {
+       "en": "At first glance, the numbers looked benign: producer prices slipped 0.1% in November, their first drop since June.",
+       "say": "At first glance, the numbers looked benign: producer prices slipped zero point one percent in November, their first drop since June.",
+       "ko": "언뜻 보면 수치는 무난해 보였습니다. 11월 생산자물가는 0.1% 내려, 6월 이후 처음으로 하락했습니다.",
+       "hl": [
+        "At first glance",
+        "looked benign"
+       ],
+       "visual": {
+        "icons": [
+         "factory",
+         "package"
+        ],
+        "big": "-0.1%",
+        "label": "Producer prices, November"
+       }
+      },
+      {
+       "en": "But that was largely thanks to a 15.6% plunge in gasoline, which papered over stubborn price pressures elsewhere.",
+       "say": "But that was largely thanks to a fifteen point six percent plunge in gasoline, which papered over stubborn price pressures elsewhere.",
+       "ko": "하지만 이는 대부분 휘발유 가격이 15.6% 급락한 덕분이었고, 그 바람에 다른 부문의 끈질긴 물가 압력이 가려졌습니다.",
+       "hl": [
+        "largely thanks to",
+        "papered over"
+       ],
+       "visual": {
+        "icons": [
+         "fuel-pump",
+         "chart-decreasing"
+        ],
+        "big": "-15.6%",
+        "label": "Gasoline prices"
+       }
+      },
+      {
+       "en": "Strip out food, energy and trade services, and prices climbed 0.4%, double what economists had penciled in.",
+       "say": "Strip out food, energy and trade services, and prices climbed zero point four percent, double what economists had penciled in.",
+       "ko": "식품과 에너지, 유통 마진을 빼고 보면 물가는 0.4% 올랐습니다. 경제학자들이 예상한 수치의 두 배입니다.",
+       "hl": [
+        "Strip out",
+        "penciled in"
+       ],
+       "visual": {
+        "icons": [
+         "magnifying-glass-tilted-left",
+         "chart-increasing"
+        ],
+        "from": "0.2%",
+        "to": "0.4%",
+        "label": "Core PPI: forecast vs. actual"
+       }
+      },
+      {
+       "en": "Part of the blame lies with the AI boom, whose insatiable appetite for hardware is driving up computer prices.",
+       "ko": "원인의 일부는 AI 열풍에 있습니다. 하드웨어를 끝없이 빨아들이는 수요가 컴퓨터 가격을 끌어올리고 있는 것입니다.",
+       "hl": [
+        "Part of the blame lies with",
+        "insatiable appetite for"
+       ],
+       "visual": {
+        "icons": [
+         "robot",
+         "desktop-computer",
+         "chart-increasing"
+        ],
+        "label": "AI demand lifts hardware costs"
+       }
+      },
+      {
+       "en": "That leaves the Federal Reserve little wiggle room, and traders now see an 85% chance of another rate hike in January.",
+       "say": "That leaves the Federal Reserve little wiggle room, and traders now see an eighty-five percent chance of another rate hike in January.",
+       "ko": "이로써 연방준비제도(연준)가 운신할 여지는 거의 없어졌고, 트레이더들은 1월 추가 금리 인상 확률을 85%로 보고 있습니다.",
+       "hl": [
+        "wiggle room",
+        "rate hike"
+       ],
+       "visual": {
+        "icons": [
+         "bank",
+         "spiral-calendar"
+        ],
+        "big": "85%",
+        "label": "Odds of a January hike"
+       }
+      },
+      {
+       "en": "The Dow shed nearly 800 points, wiping out its 2026 gains, while Nvidia, once the darling of the AI trade, hit a new low for the year.",
+       "say": "The Dow shed nearly eight hundred points, wiping out its twenty twenty-six gains, while Nvidia, once the darling of the AI trade, hit a new low for the year.",
+       "ko": "다우지수는 800포인트 가까이 빠지며 올해 상승분을 모두 반납했고, 한때 AI 투자 열풍의 총아였던 엔비디아는 연중 최저치로 떨어졌습니다.",
+       "hl": [
+        "wiping out",
+        "the darling of"
+       ],
+       "visual": {
+        "icons": [
+         "chart-decreasing",
+         "office-building"
+        ],
+        "big": "-786 points",
+        "label": "Dow Jones · Tuesday's close"
+       }
+      },
+      {
+       "en": "Oracle bucked the trend, surging about 10% on the back of blockbuster earnings.",
+       "say": "Oracle bucked the trend, surging about ten percent on the back of blockbuster earnings.",
+       "ko": "오라클은 깜짝 실적에 힘입어 약 10% 급등하며 시장 흐름을 거슬렀습니다.",
+       "hl": [
+        "bucked the trend",
+        "on the back of"
+       ],
+       "visual": {
+        "icons": [
+         "rocket",
+         "cloud"
+        ],
+        "big": "+10%",
+        "label": "Oracle shares"
+       }
+      },
+      {
+       "en": "Not everyone is sold on higher rates: one money manager blames pricey energy and calls policymakers too aggressive.",
+       "ko": "모두가 금리 인상에 동의하는 것은 아닙니다. 한 자산운용사 대표는 비싼 에너지를 원인으로 꼽으며 정책 당국이 지나치게 공격적이라고 지적합니다.",
+       "hl": [
+        "sold on",
+        "pricey"
+       ],
+       "visual": {
+        "icons": [
+         "balance-scale",
+         "oil-drum"
+        ],
+        "label": "Are rate hikes the answer?"
+       }
+      },
+      {
+       "en": "Either way, after one of the S&P 500's worst starts to December since 1950, hopes of a year-end rally are hanging by a thread.",
+       "say": "Either way, after one of the S and P five hundred's worst starts to December since nineteen fifty, hopes of a year-end rally are hanging by a thread.",
+       "ko": "어느 쪽이든, S&P 500이 1950년 이후 손꼽히게 나쁜 12월 출발을 보인 터라 연말 랠리에 대한 기대는 위태롭기만 합니다.",
+       "hl": [
+        "Either way",
+        "hanging by a thread"
+       ],
+       "visual": {
+        "icons": [
+         "thread",
+         "christmas-tree"
+        ],
+        "big": "-4.9%",
+        "label": "S&P 500, first 10 days of Dec."
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "paper over",
+       "match": "papered over",
+       "meaning": "(문제를) 덮어 감추다, 임시로 가리다",
+       "note": "비유적·기사체. 벽의 금을 벽지로 가리는 이미지.",
+       "examples": [
+        {
+         "en": "A bonus won't paper over the team's deeper problems.",
+         "ko": "보너스로 팀의 근본적인 문제를 덮을 수는 없어요."
+        },
+        {
+         "en": "They tried to paper over their differences.",
+         "ko": "그들은 의견 차이를 적당히 덮고 넘어가려 했어요."
+        },
+        {
+         "en": "Strong holiday sales papered over a weak year.",
+         "ko": "연말 매출 호조가 부진했던 한 해를 가려 줬어요.",
+         "hl": [
+          "papered over"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "pencil in",
+       "match": "penciled in",
+       "meaning": "(잠정적으로) 예상하다, 일정을 잡아 두다",
+       "note": "연필로 적어 둔다는 이미지. 확정 전이라는 뉘앙스. 시장 기사 단골.",
+       "examples": [
+        {
+         "en": "Analysts have penciled in 5% growth for next year.",
+         "ko": "애널리스트들은 내년 성장률을 5%로 잡아 뒀어요.",
+         "hl": [
+          "penciled in"
+         ],
+         "say": "Analysts have penciled in five percent growth for next year."
+        },
+        {
+         "en": "Let's pencil in lunch for Friday.",
+         "ko": "일단 금요일 점심으로 잡아 둡시다."
+        },
+        {
+         "en": "The launch is penciled in for early March.",
+         "ko": "출시는 잠정적으로 3월 초로 잡혀 있어요.",
+         "hl": [
+          "penciled in"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "insatiable appetite for",
+       "meaning": "~에 대한 끝없는 욕구, 채워지지 않는 수요",
+       "note": "다소 격식·기사체. insatiable은 '만족할 줄 모르는'.",
+       "examples": [
+        {
+         "en": "He has an insatiable appetite for detective novels.",
+         "ko": "그는 추리 소설이라면 아무리 읽어도 질리지 않아요."
+        },
+        {
+         "en": "Fans have an insatiable appetite for behind-the-scenes clips.",
+         "ko": "팬들은 비하인드 영상을 끝없이 원해요."
+        },
+        {
+         "en": "The city has an insatiable appetite for new housing.",
+         "ko": "그 도시의 신규 주택 수요는 끝이 없어요."
+        }
+       ]
+      },
+      {
+       "phrase": "wiggle room",
+       "meaning": "운신의 폭, 융통성을 발휘할 여지",
+       "note": "구어적이지만 기사에도 흔하다. 격식체로는 leeway, latitude.",
+       "examples": [
+        {
+         "en": "There's no wiggle room in our budget this month.",
+         "ko": "이번 달 예산에는 여유가 전혀 없어요."
+        },
+        {
+         "en": "The contract leaves us some wiggle room on price.",
+         "ko": "그 계약은 가격 면에서 우리에게 약간의 여지를 줘요."
+        },
+        {
+         "en": "Give yourself some wiggle room before the flight.",
+         "ko": "비행기 타기 전에 시간 여유를 좀 두세요."
+        }
+       ]
+      },
+      {
+       "phrase": "buck the trend",
+       "match": "bucked the trend",
+       "meaning": "대세를 거스르다, 나 홀로 다른 흐름을 보이다",
+       "note": "기사체. 증시·통계 기사에서 '나 홀로 상승/하락'을 말할 때.",
+       "examples": [
+        {
+         "en": "Small bookstores are bucking the trend and growing.",
+         "ko": "동네 서점들이 대세를 거슬러 성장하고 있어요.",
+         "hl": [
+          "bucking the trend"
+         ]
+        },
+        {
+         "en": "One airline bucked the trend and cut its fares.",
+         "ko": "한 항공사는 흐름을 거슬러 운임을 내렸어요.",
+         "hl": [
+          "bucked the trend"
+         ]
+        },
+        {
+         "en": "It's hard to buck the trend when everyone is selling.",
+         "ko": "모두가 팔 때 대세를 거스르기는 어려워요."
+        }
+       ]
+      },
+      {
+       "phrase": "hang by a thread",
+       "match": "hanging by a thread",
+       "meaning": "매우 위태롭다, 풍전등화이다",
+       "note": "비유적. 실 한 올에 매달린 이미지. 목숨·협상·희망 등에 쓴다.",
+       "examples": [
+        {
+         "en": "The peace talks are hanging by a thread.",
+         "ko": "평화 협상이 깨지기 직전의 위태로운 상태예요.",
+         "hl": [
+          "hanging by a thread"
+         ]
+        },
+        {
+         "en": "After the scandal, his career hung by a thread.",
+         "ko": "그 스캔들 이후 그의 경력은 풍전등화였어요.",
+         "hl": [
+          "hung by a thread"
+         ]
+        },
+        {
+         "en": "Our playoff hopes hang by a thread.",
+         "ko": "우리 팀의 플레이오프 진출 희망은 아슬아슬해요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Producer Price Index News Release, November 2026 (U.S. Bureau of Labor Statistics, Dec 15, 2026)",
+       "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+      },
+      {
+       "title": "PPI: Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January (Yahoo Finance, Dec 15, 2026)",
+       "url": "https://finance.yahoo.com/economy/policy/article/ppi-hotter-than-expected-wholesale-inflation-keeps-fed-rate-hike-in-play-for-january-152942880.html"
+      },
+      {
+       "title": "미 증시 일제히 하락 마감…다우 1.62% 급락·S&P500 1.30% 내려 (서울신문, 2026.12.16)",
+       "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/16/20261216500012"
+      },
+      {
+       "title": "Dow falls 640 points as Nvidia stock hits a new low for the year (Quartz, Dec 15, 2026)",
+       "url": "https://qz.com/dow-drops-640-points-nvidia-new-low-121526"
+      },
+      {
+       "title": "Producer price data adds to Wall Street's rate worries (Proactive via Yahoo Finance, Dec 15, 2026)",
+       "url": "https://finance.yahoo.com/economy/policy/articles/producer-price-data-adds-wall-180400306.html"
+      }
+     ],
+     "video": "videos/2026-12-16-b.mp4",
+     "video_mb": 8.2,
+     "duration": 745.83,
+     "chapters": [
+      4.0,
+      89.93,
+      493.0,
+      566.5,
+      652.43
+     ],
+     "practice": [
+      92.53,
+      121.33,
+      150.73,
+      197.57,
+      245.43,
+      292.97,
+      340.73,
+      375.13,
+      414.53,
+      442.33
+     ],
+     "exmarks": [
+      179.63,
+      227.47,
+      272.63,
+      322.77,
+      396.23,
+      475.93
+     ],
+     "audio": "videos/2026-12-16-b.m4a",
+     "audio_mb": 3.77
+    }
+   ]
+  },
+  {
    "date": "2026-12-15",
    "weekday_ko": "화",
    "stories": [
