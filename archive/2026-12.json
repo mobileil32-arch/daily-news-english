@@ -2,6 +2,750 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-17",
+   "weekday_ko": "목",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "과학·자연",
+     "voice": "af_heart",
+     "speed": 1.0,
+     "headline_en": "Colorado Shrew Is First New U.S. Land Mammal in 88 Years",
+     "headline_ko": "콜로라도서 신종 땃쥐 발견…미국 육상 포유류로는 88년 만",
+     "sentences": [
+      {
+       "en": "For the first time in 88 years, scientists have turned up a completely new land mammal in the United States.",
+       "say": "For the first time in eighty-eight years, scientists have turned up a completely new land mammal in the United States.",
+       "ko": "과학자들이 미국에서 88년 만에 처음으로 완전히 새로운 육상 포유류를 찾아냈습니다.",
+       "hl": [
+        "For the first time in 88 years",
+        "turned up"
+       ],
+       "visual": {
+        "icons": [
+         "magnifying-glass-tilted-left",
+         "paw-prints"
+        ],
+        "big": "88 years",
+        "label": "First since 1938"
+       }
+      },
+      {
+       "en": "It's a tiny shrew from the mountains of southwestern Colorado, and it weighs less than a nickel.",
+       "ko": "콜로라도 남서부 산악 지대에 사는 아주 작은 땃쥐로, 무게가 5센트 동전보다도 가볍습니다.",
+       "hl": [
+        "weighs less than"
+       ],
+       "visual": {
+        "icons": [
+         "mouse",
+         "coin"
+        ],
+        "label": "Lighter than a nickel"
+       }
+      },
+      {
+       "en": "The story goes back to 2012, when one unusually small skull jumped out at biologist Christy McCain.",
+       "say": "The story goes back to twenty twelve, when one unusually small skull jumped out at biologist Christy McCain.",
+       "ko": "이야기는 2012년으로 거슬러 올라갑니다. 당시 유난히 작은 두개골 하나가 생물학자 크리스티 매케인의 눈에 확 띄었습니다.",
+       "hl": [
+        "goes back to",
+        "jumped out at"
+       ],
+       "visual": {
+        "icons": [
+         "woman-scientist",
+         "eyes"
+        ],
+        "big": "2012",
+        "label": "An unusually small skull"
+       }
+      },
+      {
+       "en": "But the mystery sat on the back burner until her team returned in 2024 and trapped two more.",
+       "say": "But the mystery sat on the back burner until her team returned in twenty twenty-four and trapped two more.",
+       "ko": "하지만 이 수수께끼는 한동안 뒷전으로 밀려 있다가, 2024년 연구팀이 현장을 다시 찾아 두 마리를 더 잡으면서 풀리기 시작했습니다.",
+       "hl": [
+        "on the back burner"
+       ],
+       "visual": {
+        "icons": [
+         "hourglass-done",
+         "mountain"
+        ],
+        "from": "2012",
+        "to": "2024",
+        "label": "Back to the mountains"
+       }
+      },
+      {
+       "en": "Skull scans and DNA tests left no doubt: this was a species new to science.",
+       "ko": "두개골 스캔과 DNA 검사 결과는 명확했습니다. 학계에 알려지지 않은 새로운 종이었습니다.",
+       "hl": [
+        "left no doubt",
+        "new to science"
+       ],
+       "visual": {
+        "icons": [
+         "dna",
+         "microscope",
+         "check-mark-button"
+        ],
+        "label": "DNA confirms a new species"
+       }
+      },
+      {
+       "en": "Most recent \"new\" mammals were really familiar animals that DNA tests had split into two species.",
+       "say": "Most recent, quote, new mammals were really familiar animals that DNA tests had split into two species.",
+       "ko": "최근 '새로 발견됐다'는 포유류는 대부분, 이미 알려진 동물을 DNA 검사로 두 종으로 나눈 경우였습니다.",
+       "hl": [
+        "split into"
+       ],
+       "visual": {
+        "icons": [
+         "dna",
+         "scissors"
+        ],
+        "label": "Why this one is different"
+       }
+      },
+      {
+       "en": "The newcomer is called the Miipuvuchi shrew, after the Ute people's word for \"tiny.\"",
+       "say": "The newcomer is called the Mee-poo-vooch shrew, after the Yoot people's word for tiny.",
+       "ko": "이 새 식구의 이름은 '미푸부치 땃쥐'로, 원주민인 유트족 말로 '아주 작다'는 뜻에서 따왔습니다.",
+       "hl": [
+        "The newcomer"
+       ],
+       "visual": {
+        "icons": [
+         "pinching-hand",
+         "speech-balloon"
+        ],
+        "big": "\"tiny\"",
+        "label": "Named after the Ute word"
+       }
+      },
+      {
+       "en": "With only nine ever found, the little animals are few and far between.",
+       "ko": "지금까지 발견된 개체가 단 아홉 마리일 만큼, 이 작은 동물은 아주 드뭅니다.",
+       "hl": [
+        "few and far between"
+       ],
+       "visual": {
+        "icons": [
+         "mouse",
+         "magnifying-glass-tilted-right"
+        ],
+        "big": "Only 9",
+        "label": "Found so far"
+       }
+      },
+      {
+       "en": "Researchers warn that wildfires, cattle grazing and rising temperatures could take a toll on its forest home.",
+       "ko": "연구진은 산불과 소 방목, 기온 상승이 이 땃쥐가 사는 숲에 큰 피해를 줄 수 있다고 경고합니다.",
+       "hl": [
+        "take a toll on"
+       ],
+       "visual": {
+        "icons": [
+         "fire",
+         "cow",
+         "thermometer"
+        ],
+        "label": "Threats to its habitat"
+       }
+      },
+      {
+       "en": "Still, the discovery is proof that nature can hide big surprises right under our noses.",
+       "ko": "그래도 이번 발견은 자연이 바로 우리 코앞에 큰 놀라움을 숨겨 둘 수 있다는 증거입니다.",
+       "hl": [
+        "is proof that",
+        "right under our noses"
+       ],
+       "visual": {
+        "icons": [
+         "evergreen-tree",
+         "mountain",
+         "sparkles"
+        ],
+        "label": "Hidden in plain sight"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "turn up",
+       "match": "turned up",
+       "meaning": "(뜻밖의 것을) 찾아내다, 나타나다",
+       "note": "목적어가 있으면 '찾아내다', 없으면 '(불쑥) 나타나다·발견되다'.",
+       "examples": [
+        {
+         "en": "My lost keys turned up in the laundry basket.",
+         "ko": "잃어버린 열쇠가 빨래 바구니에서 나왔어요.",
+         "hl": [
+          "turned up"
+         ]
+        },
+        {
+         "en": "A quick search turned up some great deals.",
+         "ko": "잠깐 검색했더니 괜찮은 특가가 꽤 나왔어요.",
+         "hl": [
+          "turned up"
+         ]
+        },
+        {
+         "en": "Don't worry, your wallet will turn up.",
+         "ko": "걱정 마세요, 지갑은 어디선가 나올 거예요."
+        }
+       ]
+      },
+      {
+       "phrase": "jump out at",
+       "match": "jumped out at",
+       "meaning": "(눈에) 확 띄다, 바로 들어오다",
+       "note": "보는 순간 저절로 눈에 들어온다는 느낌. at 뒤에 사람을 쓴다.",
+       "examples": [
+        {
+         "en": "One mistake jumped out at me right away.",
+         "ko": "실수 하나가 바로 제 눈에 들어왔어요.",
+         "hl": [
+          "jumped out at"
+         ]
+        },
+        {
+         "en": "Nothing on the menu really jumps out at me.",
+         "ko": "메뉴에 딱히 끌리는 게 없네요.",
+         "hl": [
+          "jumps out at"
+         ]
+        },
+        {
+         "en": "Which name jumps out at you on this list?",
+         "ko": "이 명단에서 어떤 이름이 눈에 확 들어오나요?",
+         "hl": [
+          "jumps out at"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "on the back burner",
+       "meaning": "뒷전으로 밀린, 잠시 보류된",
+       "note": "가스레인지 뒤쪽 화구에 올려 둔다는 데서 온 말. put A on the back burner로 자주 쓴다.",
+       "examples": [
+        {
+         "en": "We put our travel plans on the back burner.",
+         "ko": "우리는 여행 계획을 잠시 미뤄 뒀어요."
+        },
+        {
+         "en": "My diet is on the back burner until January.",
+         "ko": "다이어트는 1월까지 보류예요."
+        },
+        {
+         "en": "The project has been on the back burner for months.",
+         "ko": "그 프로젝트는 몇 달째 뒷전이에요."
+        }
+       ]
+      },
+      {
+       "phrase": "few and far between",
+       "meaning": "아주 드문, 좀처럼 보기 힘든",
+       "note": "명사 앞이 아니라 be동사 뒤에 쓴다.",
+       "examples": [
+        {
+         "en": "Good parking spots downtown are few and far between.",
+         "ko": "시내에서 좋은 주차 자리는 정말 드물어요."
+        },
+        {
+         "en": "With two kids, quiet evenings are few and far between.",
+         "ko": "아이가 둘이라 조용한 저녁은 좀처럼 없어요."
+        },
+        {
+         "en": "Gas stations are few and far between out here.",
+         "ko": "이 근방에는 주유소가 아주 드물어요."
+        }
+       ]
+      },
+      {
+       "phrase": "take a toll on",
+       "meaning": "~에 큰 타격을 주다, 서서히 해치다",
+       "note": "건강·관계·환경 등이 서서히 상할 때 쓴다. take its toll on도 같은 뜻.",
+       "examples": [
+        {
+         "en": "Working nights is taking a toll on his health.",
+         "ko": "야간 근무가 그의 건강을 갉아먹고 있어요.",
+         "hl": [
+          "taking a toll on"
+         ]
+        },
+        {
+         "en": "Long winters take a toll on the roads here.",
+         "ko": "긴 겨울은 이곳 도로를 많이 상하게 해요."
+        },
+        {
+         "en": "The stress took a toll on their marriage.",
+         "ko": "스트레스가 두 사람의 결혼 생활에 타격을 줬어요.",
+         "hl": [
+          "took a toll on"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "right under one's nose",
+       "match": "right under our noses",
+       "meaning": "바로 코앞에, 눈앞에 두고도 모르게",
+       "note": "가까이 있는데 알아채지 못했다는 뉘앙스. one's 자리에 my, your 등을 넣는다.",
+       "examples": [
+        {
+         "en": "My glasses were right under my nose.",
+         "ko": "안경이 바로 코앞에 있었네요.",
+         "hl": [
+          "right under my nose"
+         ]
+        },
+        {
+         "en": "The answer was right under our noses all along.",
+         "ko": "답은 처음부터 우리 코앞에 있었어요.",
+         "hl": [
+          "right under our noses"
+         ]
+        },
+        {
+         "en": "He ate the cookies right under my nose!",
+         "ko": "그가 제 눈앞에서 쿠키를 먹어 치웠는데도 몰랐어요!",
+         "hl": [
+          "right under my nose"
+         ]
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "CU Scientists Discover First New Land Mammal From the US in Eight Decades (CU Boulder via Newswise, Dec 15, 2026)",
+       "url": "https://www.newswise.com/articles/cu-scientists-discover-first-new-land-mammal-from-the-us-in-eight-decades"
+      },
+      {
+       "title": "CU scientists discover new shrew species in Colorado (Axios Boulder, Dec 15, 2026)",
+       "url": "https://www.axios.com/local/boulder/2026/12/15/new-shrew-species-colorado-mammal-discovery"
+      },
+      {
+       "title": "Scientists find new mammal species in US for first time after 88 years (Interesting Engineering, Dec 16, 2026)",
+       "url": "https://interestingengineering.com/science/us-finds-new-land-mammal-in-80-years"
+      }
+     ],
+     "video": "videos/2026-12-17-a.mp4",
+     "video_mb": 6.54,
+     "duration": 602.97,
+     "chapters": [
+      4.0,
+      69.53,
+      401.6,
+      464.37,
+      529.9
+     ],
+     "practice": [
+      72.13,
+      113.1,
+      134.8,
+      178.13,
+      218.1,
+      238.5,
+      264.4,
+      284.1,
+      320.23,
+      362.87
+     ],
+     "exmarks": [
+      97.23,
+      162.1,
+      201.03,
+      302.0,
+      346.93,
+      385.17
+     ],
+     "audio": "videos/2026-12-17-a.m4a",
+     "audio_mb": 2.88
+    },
+    {
+     "id": "b",
+     "topic_ko": "경제·소비 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Flat Retail Sales Belie a Resilient U.S. Shopper",
+     "headline_ko": "11월 소매판매 보합에도…미국 소비는 여전히 탄탄",
+     "sentences": [
+      {
+       "en": "American shoppers are shrugging off stubborn inflation, even though November's headline retail sales figure looked decidedly lackluster.",
+       "ko": "11월 소매판매 헤드라인 수치는 확연히 부진해 보였지만, 미국 소비자들은 끈질긴 인플레이션에도 아랑곳하지 않고 지갑을 열고 있습니다.",
+       "hl": [
+        "shrugging off",
+        "decidedly lackluster"
+       ],
+       "visual": {
+        "icons": [
+         "shopping-bags",
+         "person-shrugging"
+        ],
+        "label": "Shoppers keep spending"
+       }
+      },
+      {
+       "en": "The Commerce Department said Wednesday that sales were flat last month, following a 0.3% gain in October.",
+       "say": "The Commerce Department said Wednesday that sales were flat last month, following a zero point three percent gain in October.",
+       "ko": "미 상무부는 10월에 0.3% 늘었던 소매판매가 지난달에는 제자리걸음을 했다고 수요일 발표했습니다.",
+       "hl": [
+        "were flat"
+       ],
+       "visual": {
+        "icons": [
+         "classical-building",
+         "receipt"
+        ],
+        "from": "+0.3%",
+        "to": "0.0%",
+        "label": "Retail sales, Oct. to Nov."
+       }
+      },
+      {
+       "en": "But cheaper gasoline badly skewed the picture, with sales at the pump tumbling 5.3%.",
+       "say": "But cheaper gasoline badly skewed the picture, with sales at the pump tumbling five point three percent.",
+       "ko": "하지만 주유소 매출이 5.3% 급감하는 등, 휘발유 가격 하락이 전체 그림을 크게 왜곡했습니다.",
+       "hl": [
+        "skewed the picture",
+        "at the pump"
+       ],
+       "visual": {
+        "icons": [
+         "fuel-pump",
+         "chart-decreasing"
+        ],
+        "big": "-5.3%",
+        "label": "Gas station sales"
+       }
+      },
+      {
+       "en": "Strip out gas stations, and spending rose a healthy 0.5%, with clothing, electronics and restaurants all posting solid gains.",
+       "say": "Strip out gas stations, and spending rose a healthy zero point five percent, with clothing, electronics and restaurants all posting solid gains.",
+       "ko": "주유소를 빼고 보면 소비는 0.5% 늘어 양호했고, 의류와 전자제품, 외식 모두 탄탄한 증가세를 보였습니다.",
+       "hl": [
+        "Strip out",
+        "posting solid gains"
+       ],
+       "visual": {
+        "icons": [
+         "t-shirt",
+         "television",
+         "fork-and-knife-with-plate"
+        ],
+        "big": "+0.5%",
+        "label": "Sales excluding gas stations"
+       }
+      },
+      {
+       "en": "A narrower core measure, closely watched by economists, climbed 0.7%, handily beating forecasts of 0.4%.",
+       "say": "A narrower core measure, closely watched by economists, climbed zero point seven percent, handily beating forecasts of zero point four percent.",
+       "ko": "경제학자들이 주시하는 더 좁은 범위의 근원 지표는 0.7% 올라, 예상치 0.4%를 가뿐히 웃돌았습니다.",
+       "hl": [
+        "handily beating forecasts"
+       ],
+       "visual": {
+        "icons": [
+         "chart-increasing",
+         "bullseye"
+        ],
+        "big": "+0.7%",
+        "label": "Core sales vs. 0.4% forecast"
+       }
+      },
+      {
+       "en": "Look beneath the surface, though, and the cracks are starting to show in household finances.",
+       "ko": "하지만 한 꺼풀 들춰 보면, 가계 재정에는 균열의 조짐이 나타나고 있습니다.",
+       "hl": [
+        "beneath the surface",
+        "the cracks are starting to show"
+       ],
+       "visual": {
+        "icons": [
+         "house",
+         "magnifying-glass-tilted-left"
+        ],
+        "label": "Beneath the surface"
+       }
+      },
+      {
+       "en": "Brian LeBlanc, an economist at PNC, says families are leaning harder on credit cards while paying off less of what they owe.",
+       "say": "Brian LeBlanc, an economist at P N C, says families are leaning harder on credit cards while paying off less of what they owe.",
+       "ko": "PNC 은행의 이코노미스트 브라이언 르블랑은 가계가 신용카드에 더 크게 기대면서도 갚는 금액의 비중은 줄고 있다고 말합니다.",
+       "hl": [
+        "leaning harder on",
+        "paying off"
+       ],
+       "visual": {
+        "icons": [
+         "credit-card",
+         "money-with-wings"
+        ],
+        "label": "Leaning on credit cards"
+       }
+      },
+      {
+       "en": "He doubts spending is about to fall off a cliff, but he sees a slow, steady erosion.",
+       "ko": "그는 소비가 당장 급격히 꺾일 것으로 보지는 않지만, 더디고 꾸준한 약화가 이어지고 있다고 봅니다.",
+       "hl": [
+        "fall off a cliff",
+        "slow, steady erosion"
+       ],
+       "visual": {
+        "icons": [
+         "shopping-cart",
+         "chart-decreasing"
+        ],
+        "label": "Slow erosion, not a crash"
+       }
+      },
+      {
+       "en": "Upscale furniture chain RH is already battening down the hatches, trimming its annual forecast and blaming high mortgage rates.",
+       "say": "Upscale furniture chain R H is already battening down the hatches, trimming its annual forecast and blaming high mortgage rates.",
+       "ko": "고급 가구 체인 RH는 벌써 어려운 시기에 대비해, 높은 주택담보대출 금리를 이유로 연간 실적 전망을 낮췄습니다.",
+       "hl": [
+        "battening down the hatches",
+        "trimming its annual forecast"
+       ],
+       "visual": {
+        "icons": [
+         "couch-and-lamp",
+         "house"
+        ],
+        "label": "RH cuts its outlook"
+       }
+      },
+      {
+       "en": "Even so, retailers still expect holiday sales to top $1 trillion, though higher prices account for about half the growth.",
+       "say": "Even so, retailers still expect holiday sales to top one trillion dollars, though higher prices account for about half the growth.",
+       "ko": "그럼에도 유통업계는 연말 매출이 1조 달러를 넘을 것으로 기대합니다. 다만 증가분의 절반가량은 물가 상승 덕분입니다.",
+       "hl": [
+        "account for"
+       ],
+       "visual": {
+        "icons": [
+         "wrapped-gift",
+         "christmas-tree"
+        ],
+        "big": "$1 trillion+",
+        "label": "Holiday sales forecast"
+       }
+      },
+      {
+       "en": "And with shoppers this resilient, another Federal Reserve rate hike in January remains firmly on the table.",
+       "ko": "소비자들이 이렇게 잘 버티고 있는 만큼, 연방준비제도가 1월에 금리를 또 올릴 가능성은 여전히 열려 있습니다.",
+       "hl": [
+        "resilient",
+        "firmly on the table"
+       ],
+       "visual": {
+        "icons": [
+         "bank",
+         "spiral-calendar"
+        ],
+        "label": "Another rate hike in January?"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "shrug off",
+       "match": "shrugging off",
+       "meaning": "(악재·비판을) 대수롭지 않게 넘기다",
+       "note": "증시·경제 기사 단골 표현. 어깨를 으쓱하며 털어 낸다는 이미지.",
+       "examples": [
+        {
+         "en": "Investors shrugged off the weak jobs report.",
+         "ko": "투자자들은 부진한 고용 보고서를 대수롭지 않게 넘겼어요.",
+         "hl": [
+          "shrugged off"
+         ]
+        },
+        {
+         "en": "She shrugged off the criticism and kept working.",
+         "ko": "그녀는 비판을 가볍게 넘기고 하던 일을 계속했어요.",
+         "hl": [
+          "shrugged off"
+         ]
+        },
+        {
+         "en": "You can't just shrug off a fever that high.",
+         "ko": "그렇게 높은 열을 그냥 넘기면 안 돼요."
+        }
+       ]
+      },
+      {
+       "phrase": "skew the picture",
+       "match": "skewed the picture",
+       "meaning": "전체 그림(실상)을 왜곡하다",
+       "note": "기사체·분석체. 특정 요인 때문에 통계가 실제와 달라 보일 때 쓴다.",
+       "examples": [
+        {
+         "en": "One huge order can skew the picture for the whole month.",
+         "ko": "대형 주문 한 건이 한 달 전체 실적을 왜곡할 수 있어요."
+        },
+        {
+         "en": "A few very high salaries skew the picture.",
+         "ko": "몇몇 초고액 연봉이 전체 그림을 왜곡해요."
+        },
+        {
+         "en": "The holiday week skewed the picture, so let's wait.",
+         "ko": "연휴 주간 때문에 수치가 왜곡됐으니 좀 더 기다려 봅시다.",
+         "hl": [
+          "skewed the picture"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "strip out",
+       "meaning": "(특정 요소를) 빼고 보다, 제거하다",
+       "note": "명령문 + and 구조로 '~을 빼면 …하다'를 간결하게 전하는 경제 기사 문형.",
+       "examples": [
+        {
+         "en": "Strip out the shipping fee, and it's actually cheaper.",
+         "ko": "배송비를 빼면 사실 더 저렴해요.",
+         "hl": [
+          "Strip out"
+         ]
+        },
+        {
+         "en": "If you strip out one-time costs, profits went up.",
+         "ko": "일회성 비용을 제외하면 이익은 늘었어요."
+        },
+        {
+         "en": "They stripped out the old kitchen last week.",
+         "ko": "그들은 지난주에 낡은 주방을 뜯어냈어요.",
+         "hl": [
+          "stripped out"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "the cracks are starting to show",
+       "meaning": "균열이 드러나기 시작하다, 문제가 표면화되다",
+       "note": "비유적. 겉은 멀쩡해도 속에서 문제가 생기고 있다는 뉘앙스.",
+       "examples": [
+        {
+         "en": "They look happy, but the cracks are starting to show.",
+         "ko": "행복해 보이지만 둘 사이에 금이 가기 시작했어요."
+        },
+        {
+         "en": "After three losses, the cracks are starting to show.",
+         "ko": "세 번 지고 나니 팀의 문제가 드러나기 시작하네요."
+        },
+        {
+         "en": "The staff is overworked, and the cracks are starting to show.",
+         "ko": "직원들이 과로하다 보니 문제가 하나둘 드러나고 있어요."
+        }
+       ]
+      },
+      {
+       "phrase": "fall off a cliff",
+       "meaning": "(수치·실적이) 급격히 추락하다",
+       "note": "구어·기사 모두 쓰는 강한 비유. 완만한 감소인 taper off와 대비된다.",
+       "examples": [
+        {
+         "en": "Ice cream sales fall off a cliff in October.",
+         "ko": "10월이 되면 아이스크림 판매가 뚝 떨어져요."
+        },
+        {
+         "en": "My energy falls off a cliff after lunch.",
+         "ko": "점심을 먹고 나면 기운이 확 떨어져요.",
+         "hl": [
+          "falls off a cliff"
+         ]
+        },
+        {
+         "en": "Website traffic fell off a cliff after the update.",
+         "ko": "업데이트 이후 웹사이트 방문자가 급감했어요.",
+         "hl": [
+          "fell off a cliff"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "batten down the hatches",
+       "match": "battening down the hatches",
+       "meaning": "(위기·어려움에) 단단히 대비하다",
+       "note": "폭풍 전 배의 승강구를 막던 항해 용어에서 온 관용구. 비유적이고 생생한 느낌.",
+       "examples": [
+        {
+         "en": "A big storm is coming, so batten down the hatches.",
+         "ko": "큰 폭풍이 오니 단단히 대비하세요."
+        },
+        {
+         "en": "With layoffs looming, many families are battening down the hatches.",
+         "ko": "감원이 다가오자 많은 가정이 허리띠를 졸라매고 있어요.",
+         "hl": [
+          "battening down the hatches"
+         ]
+        },
+        {
+         "en": "The company battened down the hatches and froze hiring.",
+         "ko": "그 회사는 위기에 대비해 채용을 동결했어요.",
+         "hl": [
+          "battened down the hatches"
+         ]
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Retail sales flatten in November from October but lower gas prices masked strong spending elsewhere (AP via KSAT, Dec 16, 2026)",
+       "url": "https://www.ksat.com/business/2026/12/16/retail-sales-flatten-in-november-from-october-but-lower-gas-prices-masked-strong-spending-elsewhere/"
+      },
+      {
+       "title": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient (Reuters via The Spokesman-Review, Dec 16, 2026)",
+       "url": "https://www.spokesman.com/stories/2026/dec/16/lower-gasoline-prices-curb-us-retail-sales-but-con/"
+      }
+     ],
+     "video": "videos/2026-12-17-b.mp4",
+     "video_mb": 8.43,
+     "duration": 767.93,
+     "chapters": [
+      4.0,
+      93.43,
+      511.0,
+      581.33,
+      670.77
+     ],
+     "practice": [
+      96.03,
+      144.2,
+      172.5,
+      214.77,
+      265.7,
+      298.4,
+      338.7,
+      368.0,
+      406.73,
+      455.8,
+      485.3
+     ],
+     "exmarks": [
+      126.73,
+      196.6,
+      248.27,
+      319.6,
+      389.0,
+      436.43
+     ],
+     "audio": "videos/2026-12-17-b.m4a",
+     "audio_mb": 3.88
+    }
+   ]
+  },
+  {
    "date": "2026-12-16",
    "weekday_ko": "수",
    "stories": [
