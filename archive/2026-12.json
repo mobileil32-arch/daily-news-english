@@ -2,6 +2,723 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-18",
+   "weekday_ko": "금",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "생활·IT",
+     "voice": "af_bella",
+     "speed": 1.0,
+     "headline_en": "Resy Is Back Online After a Daylong Outage",
+     "headline_ko": "미국 식당 예약 앱 '레지', 하루 가까이 먹통 뒤 복구",
+     "sentences": [
+      {
+       "en": "One of America's biggest restaurant booking apps is back up and running after going dark for almost a day.",
+       "ko": "미국 최대 식당 예약 앱 중 하나가 하루 가까이 먹통이 됐다가 다시 정상 가동되고 있습니다.",
+       "hl": [
+        "back up and running",
+        "going dark"
+       ],
+       "visual": {
+        "icons": [
+         "mobile-phone",
+         "fork-and-knife-with-plate"
+        ],
+        "big": "Back online",
+        "label": "After almost a day offline"
+       }
+      },
+      {
+       "en": "Resy, owned by American Express, went offline early Wednesday after spotting suspicious activity on its systems.",
+       "say": "Rezzy, owned by American Express, went offline early Wednesday after spotting suspicious activity on its systems.",
+       "ko": "아메리칸 익스프레스가 소유한 레지는 시스템에서 수상한 활동을 포착한 뒤 수요일 새벽 서비스가 중단됐습니다.",
+       "hl": [
+        "went offline",
+        "suspicious activity"
+       ],
+       "visual": {
+        "icons": [
+         "warning",
+         "laptop"
+        ],
+        "label": "Suspicious activity spotted"
+       }
+      },
+      {
+       "en": "The company says it acted to protect customers, but it hasn't explained what happened.",
+       "ko": "회사 측은 고객을 보호하기 위한 조치였다고 하지만, 무슨 일이 있었는지는 설명하지 않았습니다.",
+       "visual": {
+        "icons": [
+         "shield",
+         "red-question-mark"
+        ],
+        "label": "Cause not explained"
+       }
+      },
+      {
+       "en": "More than 25,000 restaurants and other venues use Resy, so the outage caused confusion in city after city.",
+       "say": "More than twenty-five thousand restaurants and other venues use Rezzy, so the outage caused confusion in city after city.",
+       "ko": "레지를 쓰는 식당과 업소가 2만 5천 곳이 넘다 보니, 도시마다 혼란이 이어졌습니다.",
+       "hl": [
+        "city after city"
+       ],
+       "visual": {
+        "icons": [
+         "cityscape",
+         "fork-and-knife"
+        ],
+        "big": "25,000+",
+        "label": "Restaurants and other venues"
+       }
+      },
+      {
+       "en": "Managers couldn't see who was coming, and diners were left in the dark.",
+       "ko": "매니저들은 누가 오는지 확인할 수 없었고, 손님들은 영문도 모른 채 답답해했습니다.",
+       "hl": [
+        "left in the dark"
+       ],
+       "visual": {
+        "icons": [
+         "woman-office-worker",
+         "person-shrugging"
+        ],
+        "label": "No way to check bookings"
+       }
+      },
+      {
+       "en": "Some restaurants turned away callers because they couldn't tell which tables were already taken.",
+       "ko": "어느 테이블이 이미 예약됐는지 알 수 없어 전화 예약까지 거절한 식당도 있었습니다.",
+       "hl": [
+        "turned away",
+        "already taken"
+       ],
+       "visual": {
+        "icons": [
+         "telephone-receiver",
+         "no-entry"
+        ],
+        "label": "Phone bookings refused"
+       }
+      },
+      {
+       "en": "Others fell back on emails and spreadsheets, and one New York spot went walk-in only.",
+       "ko": "이메일과 스프레드시트로 버틴 곳도 있었고, 뉴욕의 한 식당은 예약 없이 오는 손님만 받았습니다.",
+       "hl": [
+        "fell back on",
+        "walk-in only"
+       ],
+       "visual": {
+        "icons": [
+         "e-mail",
+         "bar-chart",
+         "person-walking"
+        ],
+        "label": "Plan B: email and spreadsheets"
+       }
+      },
+      {
+       "en": "And it all happened during the holidays, when good tables are already hard to come by.",
+       "ko": "게다가 이 모든 일이 하필 좋은 자리 잡기가 안 그래도 힘든 연말에 벌어졌습니다.",
+       "hl": [
+        "hard to come by"
+       ],
+       "visual": {
+        "icons": [
+         "christmas-tree",
+         "spiral-calendar"
+        ],
+        "label": "Busy holiday season"
+       }
+      },
+      {
+       "en": "By Thursday, diners could search and book again.",
+       "ko": "목요일에는 손님들이 다시 식당을 검색하고 예약할 수 있게 됐습니다.",
+       "visual": {
+        "icons": [
+         "check-mark-button",
+         "mobile-phone"
+        ],
+        "big": "Thursday",
+        "label": "Booking works again"
+       }
+      },
+      {
+       "en": "But whether any customer information was exposed is still up in the air.",
+       "ko": "하지만 고객 정보가 유출됐는지는 아직 확실하지 않습니다.",
+       "hl": [
+        "up in the air"
+       ],
+       "visual": {
+        "icons": [
+         "locked",
+         "magnifying-glass-tilted-left"
+        ],
+        "label": "Was any data exposed?"
+       }
+      },
+      {
+       "en": "For restaurant owners, it's a reminder not to put all their eggs in one basket.",
+       "ko": "식당 주인들에게는 한 곳에만 모든 것을 걸지 말라는 교훈을 남긴 셈입니다.",
+       "hl": [
+        "put all their eggs in one basket"
+       ],
+       "visual": {
+        "icons": [
+         "egg",
+         "basket"
+        ],
+        "label": "Don't rely on just one app"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "back up and running",
+       "meaning": "(고장·중단 뒤) 다시 정상 가동되는",
+       "note": "서버, 기계, 가게 등이 복구됐을 때 쓰는 단골 표현. get A back up and running.",
+       "examples": [
+        {
+         "en": "The Wi-Fi is finally back up and running.",
+         "ko": "와이파이가 드디어 다시 돼요."
+        },
+        {
+         "en": "We'll have your car back up and running by Friday.",
+         "ko": "금요일까지 차를 다시 굴러가게 해 드릴게요."
+        },
+        {
+         "en": "After the flood, the café was back up and running in a week.",
+         "ko": "침수 피해 뒤 그 카페는 일주일 만에 다시 문을 열었어요."
+        }
+       ]
+      },
+      {
+       "phrase": "go dark",
+       "match": "going dark",
+       "meaning": "(서비스·화면·연락이) 갑자기 끊기다, 먹통이 되다",
+       "note": "불이 꺼지듯 사이트나 연락이 뚝 끊긴다는 느낌.",
+       "examples": [
+        {
+         "en": "The website went dark right before the sale started.",
+         "ko": "세일 시작 직전에 그 사이트가 먹통이 됐어요.",
+         "hl": [
+          "went dark"
+         ]
+        },
+        {
+         "en": "My phone went dark in the middle of the call.",
+         "ko": "통화하던 중에 휴대폰이 꺼져 버렸어요.",
+         "hl": [
+          "went dark"
+         ]
+        },
+        {
+         "en": "He goes dark on social media every summer.",
+         "ko": "그는 여름마다 SNS 활동을 딱 끊어요.",
+         "hl": [
+          "goes dark"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "leave someone in the dark",
+       "match": "left in the dark",
+       "meaning": "~에게 상황을 알려 주지 않다, 깜깜이로 두다",
+       "note": "알아야 할 사람이 모른다는 불만의 뉘앙스. be left in the dark로 자주 쓴다.",
+       "examples": [
+        {
+         "en": "Don't leave me in the dark. What did the doctor say?",
+         "ko": "나만 모르게 하지 말고 말해 줘. 의사가 뭐래?",
+         "hl": [
+          "leave me in the dark"
+         ]
+        },
+        {
+         "en": "Parents were left in the dark about the schedule change.",
+         "ko": "학부모들은 일정 변경을 전혀 안내받지 못했어요.",
+         "hl": [
+          "left in the dark"
+         ]
+        },
+        {
+         "en": "Our boss left us in the dark about the move.",
+         "ko": "상사는 이전 계획을 우리에게 알려 주지 않았어요.",
+         "hl": [
+          "left us in the dark"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "fall back on",
+       "match": "fell back on",
+       "meaning": "(다른 방법이 없을 때) ~에 기대다, ~로 버티다",
+       "note": "원래 계획이 안 될 때 쓰는 '차선책·비상수단'이 on 뒤에 온다.",
+       "examples": [
+        {
+         "en": "When the oven broke, we fell back on takeout.",
+         "ko": "오븐이 고장 나서 결국 포장 음식으로 때웠어요.",
+         "hl": [
+          "fell back on"
+         ]
+        },
+        {
+         "en": "It's good to have some savings to fall back on.",
+         "ko": "급할 때 기댈 저축이 있으면 좋죠."
+        },
+        {
+         "en": "If it rains, we can fall back on board games.",
+         "ko": "비가 오면 보드게임을 하면 돼요."
+        }
+       ]
+      },
+      {
+       "phrase": "hard to come by",
+       "meaning": "구하기 힘든, 얻기 어려운",
+       "note": "come by는 '(어렵게) 손에 넣다'. 표, 일자리, 집 등에 두루 쓴다.",
+       "examples": [
+        {
+         "en": "Cheap apartments are hard to come by in this city.",
+         "ko": "이 도시에서는 싼 아파트를 구하기가 힘들어요."
+        },
+        {
+         "en": "Tickets for that show are really hard to come by.",
+         "ko": "그 공연 표는 정말 구하기 어려워요."
+        },
+        {
+         "en": "Good babysitters are hard to come by.",
+         "ko": "좋은 베이비시터는 구하기가 쉽지 않아요."
+        }
+       ]
+      },
+      {
+       "phrase": "up in the air",
+       "meaning": "아직 정해지지 않은, 불확실한",
+       "note": "계획이나 결과가 공중에 떠 있듯 미정이라는 뜻. 주로 still과 함께 쓴다.",
+       "examples": [
+        {
+         "en": "Our vacation plans are still up in the air.",
+         "ko": "우리 휴가 계획은 아직 미정이에요."
+        },
+        {
+         "en": "Where we'll have the party is up in the air.",
+         "ko": "파티를 어디서 할지는 아직 안 정해졌어요."
+        },
+        {
+         "en": "Everything is up in the air until we hear from the bank.",
+         "ko": "은행에서 연락이 올 때까지는 다 불확실해요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Resy dining reservation service taken offline after security incident (BleepingComputer, Dec 16, 2026)",
+       "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"
+      },
+      {
+       "title": "Resy recovers after daylong suspicious activity outage (Rough Draft Atlanta, Dec 17, 2026)",
+       "url": "https://roughdraftatlanta.com/2026/12/17/major-resy-outage/"
+      },
+      {
+       "title": "NYC diners scramble for enviable restaurant reservations after Resy goes dark at 20,000 spots (New York Post via Yahoo, Dec 17, 2026)",
+       "url": "https://www.yahoo.com/news/articles/nyc-diners-scramble-enviable-restaurant-160030000.html"
+      },
+      {
+       "title": "Resy is down as the reservation platform investigates 'suspicious activity' (The Philadelphia Inquirer, Dec 16, 2026)",
+       "url": "https://www.inquirer.com/food/resy-outage-philadelphia-michelin-restaurant-reservations-20261216.html"
+      }
+     ],
+     "video": "videos/2026-12-18-a.mp4",
+     "video_mb": 6.45,
+     "duration": 598.77,
+     "chapters": [
+      4.0,
+      68.6,
+      404.83,
+      461.87,
+      526.47
+     ],
+     "practice": [
+      71.2,
+      131.0,
+      159.2,
+      179.3,
+      208.0,
+      242.3,
+      263.1,
+      301.13,
+      337.9,
+      351.6,
+      385.63
+     ],
+     "exmarks": [
+      96.4,
+      113.97,
+      225.0,
+      284.0,
+      320.83,
+      369.2
+     ],
+     "audio": "videos/2026-12-18-a.m4a",
+     "audio_mb": 2.83
+    },
+    {
+     "id": "b",
+     "topic_ko": "경제·부동산 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Housing Slump All but Wipes Out Lennar's Quarterly Profit",
+     "headline_ko": "미국 주택시장 침체에…대형 건설사 레나, 분기 순이익 97% 급감",
+     "sentences": [
+      {
+       "en": "America's housing slump has caught up with Lennar, one of the nation's biggest homebuilders, all but wiping out its quarterly profit.",
+       "ko": "미국 주택시장 침체의 여파가 결국 대형 건설사 레나에까지 미치면서, 이 회사의 분기 순이익이 거의 사라지다시피 했습니다.",
+       "hl": [
+        "caught up with",
+        "all but"
+       ],
+       "visual": {
+        "icons": [
+         "house",
+         "chart-decreasing"
+        ],
+        "label": "Lennar's profit nearly gone"
+       }
+      },
+      {
+       "en": "The company earned just $14 million in the three months through November, compared with $490 million a year earlier.",
+       "say": "The company earned just fourteen million dollars in the three months through November, compared with four hundred and ninety million dollars a year earlier.",
+       "ko": "레나의 9~11월 순이익은 1,400만 달러에 그쳐, 1년 전 4억 9,000만 달러와 큰 차이를 보였습니다.",
+       "visual": {
+        "icons": [
+         "money-with-wings",
+         "office-building"
+        ],
+        "from": "$490M",
+        "to": "$14M",
+        "label": "Quarterly net earnings"
+       }
+      },
+      {
+       "en": "New orders tumbled 20%, as higher borrowing costs and frayed nerves kept would-be buyers on the sidelines.",
+       "say": "New orders tumbled twenty percent, as higher borrowing costs and frayed nerves kept would-be buyers on the sidelines.",
+       "ko": "대출 금리 상승과 불안 심리로 예비 구매자들이 관망세를 유지하면서 신규 주문은 20% 급감했습니다.",
+       "hl": [
+        "frayed nerves",
+        "on the sidelines"
+       ],
+       "visual": {
+        "icons": [
+         "houses",
+         "person-shrugging"
+        ],
+        "big": "-20%",
+        "label": "New home orders"
+       }
+      },
+      {
+       "en": "To coax them off the fence, Lennar has dangled discounts and other sweeteners worth nearly 13% of revenue.",
+       "say": "To coax them off the fence, Lennar has dangled discounts and other sweeteners worth nearly thirteen percent of revenue.",
+       "ko": "망설이는 이들을 움직이려고 레나는 매출의 13%에 가까운 할인과 각종 혜택을 내걸어 왔습니다.",
+       "hl": [
+        "off the fence",
+        "dangled discounts"
+       ],
+       "visual": {
+        "icons": [
+         "wrapped-gift",
+         "label"
+        ],
+        "big": "~13%",
+        "label": "Incentives, share of revenue"
+       }
+      },
+      {
+       "en": "But chief executive Stuart Miller concedes those perks have hit their limit, and sometimes no longer drum up extra sales.",
+       "ko": "하지만 스튜어트 밀러 최고경영자는 이런 혜택이 한계에 이르렀고, 때로는 추가 판매로 이어지지도 않는다고 인정합니다.",
+       "hl": [
+        "hit their limit",
+        "drum up"
+       ],
+       "visual": {
+        "icons": [
+         "man-office-worker",
+         "stop-sign"
+        ],
+        "label": "Incentives hit their limit"
+       }
+      },
+      {
+       "en": "Rather than force the issue, the company is reining in its plans, aiming for about 70,000 homes this fiscal year, down from nearly 78,000.",
+       "say": "Rather than force the issue, the company is reining in its plans, aiming for about seventy thousand homes this fiscal year, down from nearly seventy-eight thousand.",
+       "ko": "회사는 무리하게 밀어붙이는 대신 계획을 줄여, 이번 회계연도 인도 목표를 전년 약 7만 8,000채에서 7만 채로 낮췄습니다.",
+       "hl": [
+        "force the issue",
+        "reining in"
+       ],
+       "visual": {
+        "icons": [
+         "building-construction",
+         "house-with-garden"
+        ],
+        "from": "78,000",
+        "to": "70,000",
+        "label": "Homes delivered, fiscal year"
+       }
+      },
+      {
+       "en": "Investors took a dim view of the numbers, knocking Lennar shares down roughly 5% in early trading Thursday.",
+       "say": "Investors took a dim view of the numbers, knocking Lennar shares down roughly five percent in early trading Thursday.",
+       "ko": "투자자들은 실적을 곱지 않게 봤고, 레나 주가는 목요일 장 초반 5%가량 떨어졌습니다.",
+       "hl": [
+        "took a dim view of"
+       ],
+       "visual": {
+        "icons": [
+         "chart-decreasing",
+         "thumbs-down"
+        ],
+        "big": "-5%",
+        "label": "Lennar shares, early Thursday"
+       }
+      },
+      {
+       "en": "The broader picture is hardly rosier: existing home sales sank in November to their slowest pace in more than 16 years.",
+       "say": "The broader picture is hardly rosier: existing home sales sank in November to their slowest pace in more than sixteen years.",
+       "ko": "시장 전반의 상황도 나을 게 없습니다. 11월 기존주택 판매는 16여 년 만에 가장 부진한 수준으로 떨어졌습니다.",
+       "hl": [
+        "hardly rosier"
+       ],
+       "visual": {
+        "icons": [
+         "houses",
+         "snail"
+        ],
+        "big": "16+ years",
+        "label": "Slowest existing-home sales"
+       }
+      },
+      {
+       "en": "One glimmer of hope: the average 30-year mortgage rate eased to 7.15% this week, its lowest in over a month.",
+       "say": "One glimmer of hope: the average thirty-year mortgage rate eased to seven point one five percent this week, its lowest in over a month.",
+       "ko": "한 줄기 희망도 있습니다. 30년 만기 주택담보대출 평균 금리가 이번 주 7.15%로 내려, 한 달여 만에 가장 낮았습니다.",
+       "hl": [
+        "glimmer of hope"
+       ],
+       "visual": {
+        "icons": [
+         "bank",
+         "sun-behind-small-cloud"
+        ],
+        "from": "7.23%",
+        "to": "7.15%",
+        "label": "30-year mortgage rate"
+       }
+      },
+      {
+       "en": "But that's still nearly a full percentage point above last year's level, so builders aren't out of the woods yet.",
+       "ko": "하지만 1년 전보다는 여전히 1%포인트 가까이 높아, 건설사들이 고비를 넘겼다고 보기는 어렵습니다.",
+       "hl": [
+        "out of the woods"
+       ],
+       "visual": {
+        "icons": [
+         "evergreen-tree",
+         "construction-worker"
+        ],
+        "from": "6.21%",
+        "to": "7.15%",
+        "label": "Mortgage rate vs. a year ago"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "all but",
+       "meaning": "거의 ~나 다름없이, 사실상",
+       "note": "'~을 제외한 모두'가 아니라 almost의 뜻. 동사·형용사 앞에 쓰는 기사체.",
+       "examples": [
+        {
+         "en": "By midnight, the streets were all but empty.",
+         "ko": "자정이 되자 거리는 거의 텅 비었어요."
+        },
+        {
+         "en": "She has all but given up on learning the piano.",
+         "ko": "그녀는 피아노 배우기를 사실상 포기했어요."
+        },
+        {
+         "en": "A win tonight would all but guarantee them a playoff spot.",
+         "ko": "오늘 밤 이기면 플레이오프 진출이 거의 확정돼요."
+        }
+       ]
+      },
+      {
+       "phrase": "on the sidelines",
+       "meaning": "관망하며, 나서지 않고 지켜보며",
+       "note": "경기장 사이드라인 밖에 있다는 비유. 투자·부동산 기사의 단골 표현.",
+       "examples": [
+        {
+         "en": "Many investors are staying on the sidelines for now.",
+         "ko": "많은 투자자가 일단은 관망하고 있어요."
+        },
+        {
+         "en": "Don't just sit on the sidelines. Come and join us!",
+         "ko": "구경만 하지 말고 와서 같이해요!"
+        },
+        {
+         "en": "He stayed on the sidelines while his sisters argued.",
+         "ko": "누나들이 다투는 동안 그는 끼어들지 않았어요."
+        }
+       ]
+      },
+      {
+       "phrase": "drum up",
+       "meaning": "(손님·지지·관심을) 적극적으로 끌어모으다",
+       "note": "북을 쳐서 사람을 모으는 데서 온 말. 목적어로 business, support, interest가 많다.",
+       "examples": [
+        {
+         "en": "She's handing out flyers to drum up business.",
+         "ko": "그녀는 손님을 끌려고 전단지를 돌리고 있어요."
+        },
+        {
+         "en": "We need to drum up support for the school fundraiser.",
+         "ko": "학교 모금 행사에 대한 지지를 끌어모아야 해요."
+        },
+        {
+         "en": "The band went on tour to drum up interest in the album.",
+         "ko": "그 밴드는 앨범에 대한 관심을 모으려고 투어에 나섰어요."
+        }
+       ]
+      },
+      {
+       "phrase": "rein in",
+       "match": "reining in",
+       "meaning": "(지출·계획·권한 등을) 억제하다, 고삐를 죄다",
+       "note": "말고삐(rein)를 당기는 비유. 물가·지출·과욕을 다룬 기사에 자주 나온다.",
+       "examples": [
+        {
+         "en": "We really need to rein in our spending this month.",
+         "ko": "이번 달에는 정말 지출을 줄여야 해요."
+        },
+        {
+         "en": "The new coach reined in the players' late nights.",
+         "ko": "새 감독은 선수들이 밤늦게 노는 것을 단속했어요.",
+         "hl": [
+          "reined in"
+         ]
+        },
+        {
+         "en": "Can you rein in the kids before the guests arrive?",
+         "ko": "손님들 오기 전에 애들 좀 진정시켜 줄래요?"
+        }
+       ]
+      },
+      {
+       "phrase": "take a dim view of",
+       "match": "took a dim view of",
+       "meaning": "~을 못마땅하게 여기다, 부정적으로 보다",
+       "note": "다소 격식 있고 절제된 어조. 돌려 말하지만 실제로는 꽤 강한 반감이다.",
+       "examples": [
+        {
+         "en": "My boss takes a dim view of people who show up late.",
+         "ko": "제 상사는 지각하는 사람을 아주 못마땅해해요.",
+         "hl": [
+          "takes a dim view of"
+         ]
+        },
+        {
+         "en": "The neighbors took a dim view of our loud party.",
+         "ko": "이웃들은 우리의 시끄러운 파티를 곱게 보지 않았어요.",
+         "hl": [
+          "took a dim view of"
+         ]
+        },
+        {
+         "en": "Most teachers take a dim view of phones in class.",
+         "ko": "선생님들은 대부분 수업 중 휴대폰 사용을 싫어해요."
+        }
+       ]
+      },
+      {
+       "phrase": "out of the woods",
+       "meaning": "위기에서 벗어난, 고비를 넘긴",
+       "note": "거의 항상 부정문으로 쓴다(not out of the woods yet). 병세·경제에 두루 쓴다.",
+       "examples": [
+        {
+         "en": "Grandpa is feeling better, but he's not out of the woods yet.",
+         "ko": "할아버지가 나아지셨지만 아직 고비를 넘기신 건 아니에요."
+        },
+        {
+         "en": "The company made a profit, but it isn't out of the woods.",
+         "ko": "그 회사는 흑자를 냈지만 아직 위기를 벗어나진 못했어요."
+        },
+        {
+         "en": "Once this exam is over, I'll be out of the woods.",
+         "ko": "이 시험만 끝나면 큰 고비는 넘기는 거예요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Lennar Reports Fourth Quarter and Fiscal 2026 Results (Lennar Newsroom, Dec 16, 2026)",
+       "url": "https://newsroom.lennar.com/2026-12-16-Lennar-Reports-Fourth-Quarter-and-Fiscal-2026-Results"
+      },
+      {
+       "title": "Earnings call transcript: Lennar misses Q4 2026 estimates as housing weakens (Investing.com, Dec 2026)",
+       "url": "https://ca.investing.com/news/stock-market-news/earnings-call-transcript-lennar-misses-q4-2026-estimates-as-housing-weakens-93CH-5019502"
+      },
+      {
+       "title": "Lennar Stocks Fall 5.33% as Orders Drop 20% and Margin Guide Sinks to 11% (GuruFocus via Yahoo Finance, Dec 17, 2026)",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/lennar-stocks-fall-5-33-185840431.html"
+      },
+      {
+       "title": "Mortgage Rates Fall to 7.15% (Freddie Mac via GlobeNewswire, Dec 17, 2026)",
+       "url": "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html"
+      },
+      {
+       "title": "US home sales slump deepened in November as sales ground to slowest pace in more than 16 years (AP via WTTW, Dec 2026)",
+       "url": "https://news.wttw.com/node/55581"
+      }
+     ],
+     "video": "videos/2026-12-18-b.mp4",
+     "video_mb": 8.13,
+     "duration": 740.23,
+     "chapters": [
+      4.0,
+      88.97,
+      490.4,
+      562.8,
+      647.77
+     ],
+     "practice": [
+      91.57,
+      138.3,
+      169.7,
+      214.77,
+      241.37,
+      288.67,
+      341.87,
+      387.1,
+      416.6,
+      446.8
+     ],
+     "exmarks": [
+      120.27,
+      196.3,
+      270.37,
+      323.77,
+      368.37,
+      471.3
+     ],
+     "audio": "videos/2026-12-18-b.m4a",
+     "audio_mb": 3.73
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "weekday_ko": "목",
    "stories": [
