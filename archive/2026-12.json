@@ -2,6 +2,755 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-19",
+   "weekday_ko": "토",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "문화·영화",
+     "voice": "af_heart",
+     "speed": 1.0,
+     "headline_en": "New Avengers Movie Smashes Preview-Night Record",
+     "headline_ko": "'어벤져스: 둠스데이', 개봉 전야 7,500만 달러로 역대 최고 기록",
+     "sentences": [
+      {
+       "en": "The Avengers are back on the big screen, and they've already smashed a box office record.",
+       "ko": "어벤져스가 스크린으로 돌아오자마자 벌써 박스오피스 기록을 갈아치웠습니다.",
+       "hl": [
+        "smashed a box office record"
+       ],
+       "visual": {
+        "icons": [
+         "man-superhero",
+         "clapper-board"
+        ],
+        "label": "A record-breaking return"
+       }
+      },
+      {
+       "en": "\"Avengers: Doomsday\" raked in $75 million from Thursday night previews in the U.S. and Canada.",
+       "say": "Avengers Doomsday raked in seventy-five million dollars from Thursday night previews in the U.S. and Canada.",
+       "ko": "'어벤져스: 둠스데이'는 목요일 밤 미국과 캐나다 전야 상영에서만 7,500만 달러를 쓸어 담았습니다.",
+       "hl": [
+        "raked in"
+       ],
+       "visual": {
+        "icons": [
+         "admission-tickets",
+         "money-bag"
+        ],
+        "big": "$75M",
+        "label": "Thursday night previews"
+       }
+      },
+      {
+       "en": "That edges out the $72 million the latest Spider-Man movie made in previews this July.",
+       "say": "That edges out the seventy-two million dollars the latest Spider-Man movie made in previews this July.",
+       "ko": "지난 7월 스파이더맨 최신작이 전야 상영에서 거둔 7,200만 달러를 근소하게 앞선 기록입니다.",
+       "hl": [
+        "edges out"
+       ],
+       "visual": {
+        "icons": [
+         "spider-web",
+         "trophy"
+        ],
+        "from": "$72M",
+        "to": "$75M",
+        "label": "Preview-night record"
+       }
+      },
+      {
+       "en": "Spider-Man went on to have the biggest opening weekend ever in North America, at $360 million.",
+       "say": "Spider-Man went on to have the biggest opening weekend ever in North America, at three hundred and sixty million dollars.",
+       "ko": "스파이더맨은 이후 개봉 첫 주말 3억 6,000만 달러로 북미 역대 최고 오프닝 기록을 세웠습니다.",
+       "hl": [
+        "went on to"
+       ],
+       "visual": {
+        "icons": [
+         "spider",
+         "crown"
+        ],
+        "big": "$360M",
+        "label": "Biggest opening weekend ever"
+       }
+      },
+      {
+       "en": "Now that title is up for grabs, and one forecast gives the Avengers at least $370 million.",
+       "say": "Now that title is up for grabs, and one forecast gives the Avengers at least three hundred and seventy million dollars.",
+       "ko": "이제 그 타이틀의 주인이 바뀔 수도 있는데, 어벤져스가 최소 3억 7,000만 달러를 벌 것이라는 전망도 나왔습니다.",
+       "hl": [
+        "up for grabs"
+       ],
+       "visual": {
+        "icons": [
+         "trophy",
+         "chart-increasing"
+        ],
+        "big": "$370M+",
+        "label": "One opening weekend forecast"
+       }
+      },
+      {
+       "en": "A big draw is Robert Downey Jr., once the hero Iron Man, now back as the villain Doctor Doom.",
+       "say": "A big draw is Robert Downey Junior, once the hero Iron Man, now back as the villain Doctor Doom.",
+       "ko": "큰 볼거리는 로버트 다우니 주니어입니다. 한때 영웅 아이언맨이었던 그가 이번에는 악당 닥터 둠으로 돌아왔습니다.",
+       "hl": [
+        "a big draw"
+       ],
+       "visual": {
+        "icons": [
+         "man-superhero",
+         "man-supervillain"
+        ],
+        "from": "Iron Man",
+        "to": "Doctor Doom",
+        "label": "Robert Downey Jr.'s new role"
+       }
+      },
+      {
+       "en": "Critics aren't sold on the movie, though: only 42% of their reviews on Rotten Tomatoes are positive.",
+       "say": "Critics aren't sold on the movie, though. Only forty-two percent of their reviews on Rotten Tomatoes are positive.",
+       "ko": "하지만 평론가들의 반응은 시큰둥합니다. 로튼토마토에서 긍정적인 평론은 42%에 그쳤습니다.",
+       "hl": [
+        "sold on"
+       ],
+       "visual": {
+        "icons": [
+         "tomato",
+         "thumbs-down"
+        ],
+        "big": "42%",
+        "label": "Critics' score"
+       }
+      },
+      {
+       "en": "Fans beg to differ, giving it an audience score of 84%.",
+       "say": "Fans beg to differ, giving it an audience score of eighty-four percent.",
+       "ko": "팬들의 생각은 다릅니다. 관객 점수는 84%를 기록했습니다.",
+       "hl": [
+        "beg to differ"
+       ],
+       "visual": {
+        "icons": [
+         "popcorn",
+         "thumbs-up"
+        ],
+        "big": "84%",
+        "label": "Audience score"
+       }
+      },
+      {
+       "en": "The Avengers also have company, because \"Dune: Part Three\" came out the same day.",
+       "say": "The Avengers also have company, because Dune, Part Three came out the same day.",
+       "ko": "어벤져스에게는 경쟁작도 있습니다. '듄: 파트 3'가 같은 날 개봉했기 때문입니다.",
+       "hl": [
+        "have company"
+       ],
+       "visual": {
+        "icons": [
+         "man-superhero",
+         "vs-button",
+         "desert"
+        ],
+        "label": "Two giants, one opening day"
+       }
+      },
+      {
+       "en": "People are calling the matchup \"Dunesday,\" and some theaters are running shows around the clock.",
+       "say": "People are calling the matchup Doonzday, and some theaters are running shows around the clock.",
+       "ko": "사람들은 이 맞대결을 '둔스데이'라고 부르고, 일부 극장은 24시간 내내 영화를 상영하고 있습니다.",
+       "hl": [
+        "around the clock"
+       ],
+       "visual": {
+        "icons": [
+         "cinema",
+         "night-with-stars"
+        ],
+        "big": "24 hours",
+        "label": "Shows around the clock"
+       }
+      },
+      {
+       "en": "One theater owner expects to pack the house for the rest of the year.",
+       "ko": "한 극장주는 연말까지 계속 만석을 이룰 것으로 기대하고 있습니다.",
+       "hl": [
+        "pack the house"
+       ],
+       "visual": {
+        "icons": [
+         "seat",
+         "popcorn",
+         "spiral-calendar"
+        ],
+        "label": "Full theaters through December"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "rake in",
+       "match": "raked in",
+       "meaning": "(돈을) 쓸어 담다, 긁어모으다",
+       "note": "갈퀴(rake)로 낙엽을 긁어모으듯 큰돈을 번다는 구어체. 흥행·매출 기사의 단골.",
+       "examples": [
+        {
+         "en": "That food truck rakes in money every weekend.",
+         "ko": "저 푸드트럭은 주말마다 돈을 쓸어 담아요.",
+         "hl": [
+          "rakes in"
+         ]
+        },
+        {
+         "en": "The school fair raked in over two thousand dollars.",
+         "ko": "학교 바자회에서 2천 달러 넘게 벌었어요.",
+         "hl": [
+          "raked in"
+         ]
+        },
+        {
+         "en": "He's raking in tips at his new job.",
+         "ko": "그는 새 직장에서 팁을 쏠쏠하게 벌고 있어요.",
+         "hl": [
+          "raking in"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "edge out",
+       "match": "edges out",
+       "meaning": "~을 근소한 차이로 이기다, 간신히 앞서다",
+       "note": "edge는 '가장자리, 조금씩 움직이다'. 큰 차이로 이길 때는 쓰지 않는다.",
+       "examples": [
+        {
+         "en": "Our team edged out theirs by one point.",
+         "ko": "우리 팀이 1점 차로 간신히 이겼어요.",
+         "hl": [
+          "edged out"
+         ]
+        },
+        {
+         "en": "She edged out two others for the job.",
+         "ko": "그녀는 두 명을 간발의 차로 제치고 그 자리를 얻었어요.",
+         "hl": [
+          "edged out"
+         ]
+        },
+        {
+         "en": "Coffee just edges out tea as my favorite drink.",
+         "ko": "저는 차보다 커피를 아주 조금 더 좋아해요.",
+         "hl": [
+          "edges out"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "up for grabs",
+       "meaning": "누구나 차지할 수 있는, 주인이 정해지지 않은",
+       "note": "먼저 잡는 사람이 임자라는 느낌. 자리·상·표·음식 등에 쓴다.",
+       "examples": [
+        {
+         "en": "There's one slice of pizza left, and it's up for grabs.",
+         "ko": "피자 한 조각 남았어요. 먼저 먹는 사람이 임자예요."
+        },
+        {
+         "en": "The manager job is up for grabs now that Jen has left.",
+         "ko": "젠이 떠나서 매니저 자리가 비어 있어요."
+        },
+        {
+         "en": "Two free tickets are still up for grabs.",
+         "ko": "무료 티켓 두 장이 아직 남아 있어요."
+        }
+       ]
+      },
+      {
+       "phrase": "be sold on",
+       "match": "sold on",
+       "meaning": "~에 마음이 끌리다, ~이 좋다고 확신하다",
+       "note": "파는 게 아니라 '설득되어 넘어갔다'는 뜻. 부정문 not sold on(썩 내키지 않는)으로 많이 쓴다.",
+       "examples": [
+        {
+         "en": "I'm not sold on the color. Do you have it in blue?",
+         "ko": "색이 썩 마음에 안 드네요. 파란색도 있나요?",
+         "hl": [
+          "sold on"
+         ]
+        },
+        {
+         "en": "My wife is completely sold on the new apartment.",
+         "ko": "아내는 그 새 아파트에 완전히 마음을 뺏겼어요.",
+         "hl": [
+          "sold on"
+         ]
+        },
+        {
+         "en": "He wasn't sold on camping until last summer.",
+         "ko": "그는 작년 여름 전까지는 캠핑을 별로 안 좋아했어요.",
+         "hl": [
+          "sold on"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "beg to differ",
+       "meaning": "(정중히) 생각이 다르다, 동의하지 않다",
+       "note": "I disagree보다 돌려 말하는 표현. 정중하면서도 살짝 장난스럽거나 단호하게 들린다.",
+       "examples": [
+        {
+         "en": "You think cats are boring? I beg to differ.",
+         "ko": "고양이가 지루하다고요? 제 생각은 다른데요."
+        },
+        {
+         "en": "He says he's a great cook, but his kids beg to differ.",
+         "ko": "그는 요리를 잘한다고 하지만 아이들 생각은 달라요."
+        },
+        {
+         "en": "Dad said the trip was cheap. Mom begged to differ.",
+         "ko": "아빠는 여행이 저렴했다고 했지만 엄마 생각은 달랐어요.",
+         "hl": [
+          "begged to differ"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "pack the house",
+       "meaning": "객석을 가득 채우다, 만원을 이루다",
+       "note": "house는 여기서 '집'이 아니라 '극장·객석'. 꽉 찬 상태는 a packed house, a full house.",
+       "examples": [
+        {
+         "en": "The school play packed the house two nights in a row.",
+         "ko": "학교 연극은 이틀 연속 만석이었어요.",
+         "hl": [
+          "packed the house"
+         ]
+        },
+        {
+         "en": "That band can pack the house anywhere they go.",
+         "ko": "그 밴드는 어디를 가든 객석을 꽉 채워요."
+        },
+        {
+         "en": "Free snacks always pack the house at our meetings.",
+         "ko": "간식이 공짜면 우리 모임은 늘 만원이에요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "'Avengers: Doomsday' Summons Record $75M in Previews, Besting 'Spider-Man: Brand New Day' (The Hollywood Reporter via Yahoo, Dec 18, 2026)",
+       "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/avengers-doomsday-summons-record-75m-162802069.html"
+      },
+      {
+       "title": "'Avengers: Doomsday' Tops 'Brand New Day' Box Office Preview Record With $75 Million (TheWrap via Yahoo, Dec 18, 2026)",
+       "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/avengers-doomsday-tops-brand-day-162705485.html"
+      },
+      {
+       "title": "Avengers: Doomsday Stays on Pace for Historic Opening Weekend After Setting Domestic Preview Record (Boxoffice Pro, Dec 18, 2026)",
+       "url": "https://www.boxofficepro.com/avengers-doomsday-stays-on-pace-for-historic-opening-weekend-after-setting-domestic-preview-record/"
+      },
+      {
+       "title": "Think 'Barbenheimer' was big? 'Dunesday' may produce the biggest moviegoing weekend ever (AP via OPB, Dec 15, 2026)",
+       "url": "https://www.opb.org/article/2026/12/15/think-barbenheimer-was-big-dunesday-may-produce-the-biggest-moviegoing-weekend-ever/"
+      }
+     ],
+     "video": "videos/2026-12-19-a.mp4",
+     "video_mb": 6.92,
+     "duration": 637.43,
+     "chapters": [
+      4.0,
+      74.47,
+      428.33,
+      488.77,
+      559.23
+     ],
+     "practice": [
+      77.07,
+      97.07,
+      140.33,
+      181.17,
+      208.17,
+      252.3,
+      275.8,
+      319.13,
+      354.83,
+      374.53,
+      395.03
+     ],
+     "exmarks": [
+      123.57,
+      164.83,
+      234.17,
+      302.0,
+      337.23,
+      411.83
+     ],
+     "audio": "videos/2026-12-19-a.m4a",
+     "audio_mb": 3.06
+    },
+    {
+     "id": "b",
+     "topic_ko": "반도체·증시 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Micron's Record Quarter Fails to Win Over Wall Street",
+     "headline_ko": "마이크론, 사상 최대 실적에도 주가 한때 10% 급락…'메모리 호황 정점' 우려",
+     "sentences": [
+      {
+       "en": "Micron has just posted the most lucrative quarter in its history, yet Wall Street is already eyeing the exits.",
+       "ko": "마이크론이 창사 이래 가장 많은 돈을 번 분기 실적을 내놨지만, 월가는 벌써 빠져나갈 때를 재고 있습니다.",
+       "hl": [
+        "eyeing the exits"
+       ],
+       "visual": {
+        "icons": [
+         "trophy",
+         "door"
+        ],
+        "label": "Record quarter, nervous market"
+       }
+      },
+      {
+       "en": "The Idaho chipmaker's revenue more than quadrupled to $63.6 billion, on the back of a frantic scramble for AI memory chips.",
+       "say": "The Idaho chipmaker's revenue more than quadrupled to sixty-three point six billion dollars, on the back of a frantic scramble for AI memory chips.",
+       "ko": "아이다호주에 본사를 둔 이 반도체 업체의 매출은 AI용 메모리 칩 확보 경쟁에 힘입어 4배 넘게 뛴 636억 달러를 기록했습니다.",
+       "hl": [
+        "on the back of",
+        "frantic scramble"
+       ],
+       "visual": {
+        "icons": [
+         "robot",
+         "chart-increasing"
+        ],
+        "from": "$13.6B",
+        "to": "$63.6B",
+        "label": "Revenue vs. a year ago"
+       }
+      },
+      {
+       "en": "Net profit rocketed to $47.2 billion, from $5.2 billion a year earlier, while gross margin held at a staggering 87%.",
+       "say": "Net profit rocketed to forty-seven point two billion dollars, from five point two billion dollars a year earlier, while gross margin held at a staggering eighty-seven percent.",
+       "ko": "순이익은 1년 전 52억 달러에서 472억 달러로 치솟았고, 매출총이익률은 87%라는 놀라운 수준을 유지했습니다.",
+       "hl": [
+        "staggering"
+       ],
+       "visual": {
+        "icons": [
+         "rocket",
+         "money-bag"
+        ],
+        "from": "$5.2B",
+        "to": "$47.2B",
+        "label": "Net profit vs. a year ago"
+       }
+      },
+      {
+       "en": "Even so, the shares sank more than 10% at one point on Friday, amid fears that this may be as good as it gets.",
+       "say": "Even so, the shares sank more than ten percent at one point on Friday, amid fears that this may be as good as it gets.",
+       "ko": "그런데도 금요일 주가는 한때 10% 넘게 급락했습니다. 지금이 정점일지 모른다는 우려 때문입니다.",
+       "hl": [
+        "as good as it gets"
+       ],
+       "visual": {
+        "icons": [
+         "chart-decreasing",
+         "anxious-face-with-sweat"
+        ],
+        "big": "Down 10%+",
+        "label": "Micron shares at one point"
+       }
+      },
+      {
+       "en": "Micron is forecasting another record this quarter, but quarterly growth is losing steam, slowing from 17% to roughly 7%.",
+       "say": "Micron is forecasting another record this quarter, but quarterly growth is losing steam, slowing from seventeen percent to roughly seven percent.",
+       "ko": "마이크론은 이번 분기에도 최고 실적을 예상하지만, 전 분기 대비 성장률은 17%에서 약 7%로 낮아지며 힘이 빠지는 모습입니다.",
+       "hl": [
+        "losing steam"
+       ],
+       "visual": {
+        "icons": [
+         "locomotive",
+         "chart-decreasing"
+        ],
+        "from": "17%",
+        "to": "7%",
+        "label": "Quarter-on-quarter growth"
+       }
+      },
+      {
+       "en": "It also warned that shipments of PCs and smartphones will shrink again next year, even as data centers clamor for more memory.",
+       "say": "It also warned that shipments of PCs and smartphones will shrink again next year, even as data centers clamor for more memory.",
+       "ko": "데이터센터들은 메모리를 더 달라고 아우성이지만, PC와 스마트폰 출하량은 내년에도 줄어들 것이라고 경고했습니다.",
+       "hl": [
+        "clamor for"
+       ],
+       "visual": {
+        "icons": [
+         "laptop",
+         "mobile-phone",
+         "chart-decreasing"
+        ],
+        "label": "PC and phone shipments shrink"
+       }
+      },
+      {
+       "en": "Chief executive Sanjay Mehrotra struck a more bullish note, saying demand will outstrip supply through 2028.",
+       "say": "Chief executive Sanjay Mehroetra struck a more bullish note, saying demand will outstrip supply through twenty twenty-eight.",
+       "ko": "산제이 메흐로트라 최고경영자는 2028년까지 수요가 공급을 웃돌 것이라며 한층 낙관적인 목소리를 냈습니다.",
+       "hl": [
+        "struck a more bullish note",
+        "outstrip"
+       ],
+       "visual": {
+        "icons": [
+         "man-office-worker",
+         "balance-scale"
+        ],
+        "big": "Through 2028",
+        "label": "Demand above supply"
+       }
+      },
+      {
+       "en": "Next year's output of its most advanced AI memory is already spoken for, at significantly higher prices.",
+       "say": "Next year's output of its most advanced AI memory is already spoken for, at significantly higher prices.",
+       "ko": "자사의 최첨단 AI 메모리는 내년 생산분이 이미 다 팔렸고, 가격도 크게 올랐다는 설명입니다.",
+       "hl": [
+        "spoken for"
+       ],
+       "visual": {
+        "icons": [
+         "package",
+         "handshake"
+        ],
+        "big": "Sold out",
+        "label": "2027 high-bandwidth memory"
+       }
+      },
+      {
+       "en": "That did little to calm nerves elsewhere, as the sell-off spilled over to rivals Sandisk and South Korea's SK Hynix.",
+       "say": "That did little to calm nerves elsewhere, as the sell-off spilled over to rivals Sandisk and South Korea's SK Hynix.",
+       "ko": "그래도 시장의 불안은 가라앉지 않았고, 매도세는 경쟁사인 샌디스크와 한국의 SK하이닉스로까지 번졌습니다.",
+       "hl": [
+        "did little to",
+        "spilled over to"
+       ],
+       "visual": {
+        "icons": [
+         "water-wave",
+         "globe-with-meridians"
+        ],
+        "label": "Sandisk and SK Hynix fall too"
+       }
+      },
+      {
+       "en": "For now the numbers speak for themselves, but in a boom-and-bust business, investors are loath to be last to leave the party.",
+       "ko": "당장은 실적이 모든 것을 말해 주지만, 호황과 불황이 되풀이되는 업종인 만큼 투자자들은 파티장을 마지막에 떠나는 사람이 되기를 꺼립니다.",
+       "hl": [
+        "boom-and-bust",
+        "loath to"
+       ],
+       "visual": {
+        "icons": [
+         "roller-coaster",
+         "party-popper"
+        ],
+        "label": "A boom-and-bust business"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "on the back of",
+       "meaning": "~에 힘입어, ~의 결과로",
+       "note": "'등 뒤'가 아니라 직전의 좋은(때로는 나쁜) 일이 발판이 됐다는 뜻. 금융·스포츠 기사체.",
+       "examples": [
+        {
+         "en": "She got promoted on the back of a great year in sales.",
+         "ko": "그녀는 올해 뛰어난 영업 실적에 힘입어 승진했어요."
+        },
+        {
+         "en": "Ticket sales jumped on the back of good reviews.",
+         "ko": "좋은 평 덕분에 표 판매가 껑충 뛰었어요."
+        },
+        {
+         "en": "The café opened a second shop on the back of its success.",
+         "ko": "그 카페는 성공을 발판으로 2호점을 냈어요."
+        }
+       ]
+      },
+      {
+       "phrase": "as good as it gets",
+       "meaning": "더 좋아질 수 없는 상태, 이게 최선",
+       "note": "감탄('최고다')으로도, 체념('여기까지가 한계다')으로도 쓴다. 이 기사는 후자인 '정점' 뉘앙스.",
+       "examples": [
+        {
+         "en": "Sunshine, a beach and no meetings. This is as good as it gets.",
+         "ko": "햇살에 바다, 회의도 없고. 이보다 더 좋을 순 없죠."
+        },
+        {
+         "en": "The room is small, but at this price it's as good as it gets.",
+         "ko": "방은 좁지만 이 가격에는 이게 최선이에요."
+        },
+        {
+         "en": "If this is as good as it gets, I'd rather look for a new job.",
+         "ko": "이게 한계라면 차라리 새 직장을 찾을래요."
+        }
+       ]
+      },
+      {
+       "phrase": "lose steam",
+       "match": "losing steam",
+       "meaning": "힘이 빠지다, 기세가 꺾이다",
+       "note": "증기기관의 증기압이 떨어지는 비유. 경기·랠리·캠페인 기사에 자주 쓰며 반대말은 gather steam.",
+       "examples": [
+        {
+         "en": "I usually lose steam around three in the afternoon.",
+         "ko": "저는 보통 오후 3시쯤 되면 기운이 빠져요."
+        },
+        {
+         "en": "The party lost steam after the music stopped.",
+         "ko": "음악이 멈추자 파티 분위기가 시들해졌어요.",
+         "hl": [
+          "lost steam"
+         ]
+        },
+        {
+         "en": "His diet started losing steam in the second week.",
+         "ko": "그의 다이어트는 2주 차부터 흐지부지되기 시작했어요.",
+         "hl": [
+          "losing steam"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "outstrip",
+       "meaning": "(양·속도에서) ~을 앞지르다, 웃돌다",
+       "note": "격식 있는 기사체. demand outstrips supply(수요가 공급을 웃돌다)가 대표적인 짝이다.",
+       "examples": [
+        {
+         "en": "Demand for the tickets far outstripped supply.",
+         "ko": "표를 구하려는 사람이 공급보다 훨씬 많았어요.",
+         "hl": [
+          "outstripped"
+         ]
+        },
+        {
+         "en": "Our costs are starting to outstrip our income.",
+         "ko": "지출이 수입을 넘어서기 시작했어요."
+        },
+        {
+         "en": "The kids' appetite soon outstripped my cooking speed.",
+         "ko": "아이들 먹는 속도가 제 요리 속도를 금세 앞질렀어요.",
+         "hl": [
+          "outstripped"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "spoken for",
+       "meaning": "이미 임자가 있는, 예약된",
+       "note": "be동사와 함께 쓴다. 물건·자리·돈은 물론 사람에게 쓰면 '애인이 있는'이라는 다소 예스러운 말.",
+       "examples": [
+        {
+         "en": "Sorry, that seat is already spoken for.",
+         "ko": "죄송하지만 그 자리는 이미 임자가 있어요."
+        },
+        {
+         "en": "My whole weekend is spoken for, so let's meet on Monday.",
+         "ko": "주말은 일정이 꽉 찼으니 월요일에 봐요."
+        },
+        {
+         "en": "Most of my paycheck is spoken for before it arrives.",
+         "ko": "제 월급은 들어오기도 전에 대부분 쓸 데가 정해져 있어요."
+        }
+       ]
+      },
+      {
+       "phrase": "loath to",
+       "meaning": "~하기를 몹시 꺼리는",
+       "note": "unwilling보다 강하고 격식 있는 형용사. 동사 loathe(혐오하다)와 철자·발음이 다르니 주의.",
+       "examples": [
+        {
+         "en": "He's loath to ask for help, even when he needs it.",
+         "ko": "그는 도움이 필요할 때조차 부탁하기를 몹시 꺼려요."
+        },
+        {
+         "en": "I'm loath to throw away my old letters.",
+         "ko": "오래된 편지들은 차마 못 버리겠어요."
+        },
+        {
+         "en": "She was loath to leave her warm bed on a snowy day.",
+         "ko": "눈 오는 날 그녀는 따뜻한 침대에서 나오기 싫었어요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 (Micron, Dec 17, 2026)",
+       "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+      },
+      {
+       "title": "Micron posts record revenue, topping its own guidance on AI memory demand (Quartz, Dec 17, 2026)",
+       "url": "https://qz.com/micron-record-revenue-guidance-ai-memory-demand-121726"
+      },
+      {
+       "title": "Micron's CEO Just Predicted 2 More Years of Memory Chip Shortages. Wall Street Is Already Looking for the Exit. (24/7 Wall St., Dec 18, 2026)",
+       "url": "https://247wallst.com/investing/2026/12/18/microns-ceo-just-predicted-2-more-years-of-memory-chip-shortages-wall-street-is-already-looking-for-the-exit/"
+      },
+      {
+       "title": "Micron Earnings Spark Memory Cycle Peak Concerns as MU, SKHY and SNDK Fall Over 5% (TradingKey via NewsBreak, Dec 18, 2026)",
+       "url": "https://www.newsbreak.com/tradingkey-331884976/5078000700128-micron-earnings-spark-memory-cycle-peak-concerns-as-mu-skhy-and-sndk-fall-over-5"
+      },
+      {
+       "title": "Micron's data-center SSD boom hides a possible slump in the rest of its flash business (CTOL Digital Solutions, Dec 18, 2026)",
+       "url": "https://www.ctol.digital/news/micron-earnings-consumer-demand-semiconductor-selloff-memory-cycle/"
+      }
+     ],
+     "video": "videos/2026-12-19-b.mp4",
+     "video_mb": 8.4,
+     "duration": 756.73,
+     "chapters": [
+      4.0,
+      91.33,
+      501.07,
+      574.63,
+      661.97
+     ],
+     "practice": [
+      93.93,
+      119.73,
+      172.43,
+      210.43,
+      257.97,
+      308.33,
+      338.13,
+      384.5,
+      429.33,
+      456.83
+     ],
+     "exmarks": [
+      153.13,
+      237.43,
+      290.37,
+      366.43,
+      410.7,
+      483.43
+     ],
+     "audio": "videos/2026-12-19-b.m4a",
+     "audio_mb": 3.83
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "weekday_ko": "금",
    "stories": [
