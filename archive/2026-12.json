@@ -2,6 +2,722 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-20",
+   "weekday_ko": "일",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "생활·음식",
+     "voice": "af_heart",
+     "speed": 1.0,
+     "headline_en": "Google Maps Out America's Trending Christmas Cookies",
+     "headline_ko": "구글이 공개한 미국 주별 인기 급상승 크리스마스 쿠키, 1위는 설탕 쿠키",
+     "sentences": [
+      {
+       "en": "Christmas baking is in full swing, and Google has revealed the top trending cookie in every state.",
+       "ko": "크리스마스 베이킹이 한창인 가운데, 구글이 미국 주마다 가장 뜨고 있는 쿠키를 공개했습니다.",
+       "hl": [
+        "in full swing"
+       ],
+       "visual": {
+        "icons": [
+         "christmas-tree",
+         "cookie"
+        ],
+        "label": "Top trending cookie by state"
+       }
+      },
+      {
+       "en": "The results are all over the map, with 28 different cookies claiming a top spot.",
+       "say": "The results are all over the map, with twenty-eight different cookies claiming a top spot.",
+       "ko": "결과는 그야말로 제각각이어서, 1위에 오른 쿠키가 28가지나 됩니다.",
+       "hl": [
+        "all over the map"
+       ],
+       "visual": {
+        "icons": [
+         "world-map",
+         "cookie"
+        ],
+        "big": "28 cookies",
+        "label": "Each a No. 1 somewhere"
+       }
+      },
+      {
+       "en": "Last December, peanut butter cookies led in 42 states, but this time they won just three.",
+       "say": "Last December, peanut butter cookies led in forty-two states, but this time they won just three.",
+       "ko": "작년 12월에는 땅콩버터 쿠키가 42개 주에서 1위였지만, 이번에는 단 3곳에서만 1위를 했습니다.",
+       "visual": {
+        "icons": [
+         "peanuts",
+         "chart-decreasing"
+        ],
+        "from": "42 states",
+        "to": "3 states",
+        "label": "Peanut butter cookies"
+       }
+      },
+      {
+       "en": "That's partly because Google changed its own recipe: last year it compared only three cookies, but now anything goes.",
+       "ko": "구글이 집계 방식을 바꾼 영향도 있습니다. 작년에는 세 가지 쿠키만 비교했지만, 이제는 어떤 쿠키든 후보가 됩니다.",
+       "hl": [
+        "anything goes"
+       ],
+       "visual": {
+        "icons": [
+         "scroll",
+         "bowl-with-spoon"
+        ],
+        "label": "A new way to count"
+       }
+      },
+      {
+       "en": "The big winner is the good old sugar cookie, which came out on top in 15 states.",
+       "say": "The big winner is the good old sugar cookie, which came out on top in fifteen states.",
+       "ko": "최대 승자는 15개 주에서 1위를 차지한, 언제나 정겨운 설탕 쿠키입니다.",
+       "hl": [
+        "good old",
+        "came out on top"
+       ],
+       "visual": {
+        "icons": [
+         "cookie",
+         "trophy"
+        ],
+        "big": "15 states",
+        "label": "Sugar cookies win"
+       }
+      },
+      {
+       "en": "New York went for peppermint, while Colorado and Wisconsin have a soft spot for cookies inspired by the Grinch.",
+       "ko": "뉴욕은 페퍼민트 쿠키를 골랐고, 콜로라도와 위스콘신은 그린치 캐릭터에서 따온 쿠키에 푹 빠졌습니다.",
+       "hl": [
+        "have a soft spot for"
+       ],
+       "visual": {
+        "icons": [
+         "candy",
+         "green-heart"
+        ],
+        "label": "Peppermint and Grinch cookies"
+       }
+      },
+      {
+       "en": "Some bakers are going all out: searches for \"cookie lasagna,\" a layered dessert, jumped more than 5,000%.",
+       "say": "Some bakers are going all out. Searches for cookie lasagna, a layered dessert, jumped more than five thousand percent.",
+       "ko": "제대로 솜씨를 부리는 사람들도 있습니다. 층층이 쌓아 만드는 디저트 '쿠키 라자냐' 검색은 5,000% 넘게 급증했습니다.",
+       "hl": [
+        "going all out"
+       ],
+       "visual": {
+        "icons": [
+         "shortcake",
+         "chart-increasing"
+        ],
+        "big": "+5,000%",
+        "label": "\"Cookie lasagna\" searches"
+       }
+      },
+      {
+       "en": "Take the map with a grain of salt, though, because it tracks what's trending, not what people actually bake.",
+       "ko": "다만 이 지도는 걸러서 봐야 합니다. 검색이 급증한 쿠키를 보여줄 뿐, 사람들이 실제로 무엇을 굽는지는 아니기 때문입니다.",
+       "hl": [
+        "with a grain of salt"
+       ],
+       "visual": {
+        "icons": [
+         "salt",
+         "world-map"
+        ],
+        "label": "Trending, not actual baking"
+       }
+      },
+      {
+       "en": "And if you haven't started baking yet, you're in good company.",
+       "ko": "아직 베이킹을 시작하지 않았더라도 걱정 마세요. 그런 사람이 많습니다.",
+       "hl": [
+        "in good company"
+       ],
+       "visual": {
+        "icons": [
+         "woman-cook",
+         "hourglass-not-done"
+        ],
+        "label": "Plenty of late bakers"
+       }
+      },
+      {
+       "en": "On December 20 last year, baking basics took up about eight times their usual share of orders on Instacart.",
+       "say": "On December twentieth last year, baking basics took up about eight times their usual share of orders on Instacart.",
+       "ko": "작년 12월 20일, 식료품 배달 앱 인스타카트에서는 베이킹 기본 재료의 주문 비중이 평소의 약 8배에 달했습니다.",
+       "visual": {
+        "icons": [
+         "shopping-cart",
+         "butter",
+         "egg"
+        ],
+        "big": "8x",
+        "label": "Baking basics on December 20"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "in full swing",
+       "meaning": "한창 진행 중인, 절정에 이른",
+       "note": "행사·시즌·작업이 가장 활기를 띠는 때를 말한다. be in full swing으로 쓴다.",
+       "examples": [
+        {
+         "en": "The party was in full swing when we got there.",
+         "ko": "우리가 도착했을 때 파티는 한창이었어요."
+        },
+        {
+         "en": "Exam season is in full swing, so the library is packed.",
+         "ko": "시험 기간이 한창이라 도서관이 꽉 찼어요."
+        },
+        {
+         "en": "Cherry blossom season is in full swing in Seoul.",
+         "ko": "서울은 벚꽃 시즌이 한창이에요."
+        }
+       ]
+      },
+      {
+       "phrase": "all over the map",
+       "meaning": "제각각인, 들쭉날쭉한, 중구난방인",
+       "note": "미국식 구어체. 의견·가격·결과가 한곳에 모이지 않고 흩어져 있다는 그림.",
+       "examples": [
+        {
+         "en": "Prices for the same phone are all over the map.",
+         "ko": "같은 휴대폰인데 가격이 천차만별이에요."
+        },
+        {
+         "en": "Our opinions on dinner were all over the map.",
+         "ko": "저녁 메뉴에 대한 의견이 제각각이었어요."
+        },
+        {
+         "en": "His test scores have been all over the map this year.",
+         "ko": "그의 시험 점수는 올해 들쭉날쭉했어요."
+        }
+       ]
+      },
+      {
+       "phrase": "anything goes",
+       "meaning": "뭐든 괜찮다, 정해진 규칙이 없다",
+       "note": "주어가 anything이라 늘 goes. 복장·분위기·규칙이 자유로울 때 쓴다.",
+       "examples": [
+        {
+         "en": "There's no dress code here. Anything goes.",
+         "ko": "여기는 복장 규정이 없어요. 뭘 입어도 돼요."
+        },
+        {
+         "en": "At Grandma's house, anything goes.",
+         "ko": "할머니 댁에서는 뭘 해도 괜찮아요."
+        },
+        {
+         "en": "It's karaoke night, so anything goes.",
+         "ko": "오늘은 노래방 가는 날이니 아무 노래나 불러도 돼요."
+        }
+       ]
+      },
+      {
+       "phrase": "have a soft spot for",
+       "meaning": "~에 유난히 약하다, 각별한 애정이 있다",
+       "note": "마음속 '말랑한 자리'라는 그림. 이유 없이 끌리고 봐주게 되는 대상에 쓴다.",
+       "examples": [
+        {
+         "en": "I have a soft spot for old movies.",
+         "ko": "저는 옛날 영화를 유난히 좋아해요."
+        },
+        {
+         "en": "My dad has a soft spot for stray cats.",
+         "ko": "아빠는 길고양이만 보면 마음이 약해지세요.",
+         "hl": [
+          "has a soft spot for"
+         ]
+        },
+        {
+         "en": "She's always had a soft spot for her youngest nephew.",
+         "ko": "그녀는 늘 막내 조카를 유독 예뻐했어요.",
+         "hl": [
+          "had a soft spot for"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "go all out",
+       "match": "going all out",
+       "meaning": "전력을 다하다, 아낌없이 공들이다",
+       "note": "돈이든 노력이든 아끼지 않는다는 느낌. 대상은 for나 on으로 잇는다.",
+       "examples": [
+        {
+         "en": "They went all out for their daughter's wedding.",
+         "ko": "그들은 딸 결혼식에 아낌없이 공을 들였어요.",
+         "hl": [
+          "went all out"
+         ]
+        },
+        {
+         "en": "You didn't have to go all out. Pizza would've been fine!",
+         "ko": "이렇게까지 안 해도 됐는데요. 피자면 충분했어요!"
+        },
+        {
+         "en": "We're going all out for Mom's birthday this year.",
+         "ko": "올해 엄마 생신은 제대로 챙기려고 해요.",
+         "hl": [
+          "going all out"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "take something with a grain of salt",
+       "match": "with a grain of salt",
+       "meaning": "걸러서 듣다, 곧이곧대로 믿지 않다",
+       "note": "소문·후기·통계를 다 믿지 말라는 말. 영국에서는 a pinch of salt.",
+       "examples": [
+        {
+         "en": "Take online reviews with a grain of salt.",
+         "ko": "온라인 후기는 걸러서 보세요."
+        },
+        {
+         "en": "I take his fishing stories with a grain of salt.",
+         "ko": "저는 그의 낚시 무용담을 반만 믿어요."
+        },
+        {
+         "en": "She's only guessing, so take it with a grain of salt.",
+         "ko": "그녀도 짐작일 뿐이니 적당히 걸러 들으세요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Google ranks popular Christmas cookies by state with a surprising twist (TheStreet, Dec 18, 2026)",
+       "url": "https://www.thestreet.com/retail/christmas-cookies-google-search-by-state-2026"
+      },
+      {
+       "title": "The Most Popular Christmas Cookie in Every State—See Which One Tops Yours (Martha Stewart via Yahoo, Dec 17, 2026)",
+       "url": "https://www.yahoo.com/lifestyle/food-drink/articles/most-popular-christmas-cookie-every-180638346.html"
+      },
+      {
+       "title": "Google shakes up recipe for its annual Christmas cookie rankings (EREADIT, Dec 18, 2026)",
+       "url": "https://www.ereadit.com/google-shakes-up-recipe-for-its-annual-christmas-cookie-rankings/"
+      }
+     ],
+     "video": "videos/2026-12-20-a.mp4",
+     "video_mb": 6.69,
+     "duration": 610.17,
+     "chapters": [
+      4.0,
+      70.0,
+      405.47,
+      470.57,
+      536.57
+     ],
+     "practice": [
+      72.6,
+      113.6,
+      150.3,
+      172.9,
+      216.13,
+      236.13,
+      278.57,
+      322.6,
+      364.17,
+      379.07
+     ],
+     "exmarks": [
+      95.7,
+      133.3,
+      200.1,
+      262.33,
+      306.17,
+      346.4
+     ],
+     "audio": "videos/2026-12-20-a.m4a",
+     "audio_mb": 2.93
+    },
+    {
+     "id": "b",
+     "topic_ko": "기업·증시 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Nike Shares Hit 13-Year Low as China Slump Deepens",
+     "headline_ko": "나이키 주가 13년 만에 최저…중국 매출 32% 급감에 더딘 부활",
+     "sentences": [
+      {
+       "en": "Nike's comeback is proving slower and more painful than investors bargained for, and Wall Street's patience is wearing thin.",
+       "ko": "나이키의 부활이 투자자들의 예상보다 더디고 고통스럽게 진행되면서, 월가의 인내심도 바닥을 드러내고 있습니다.",
+       "hl": [
+        "bargained for",
+        "wearing thin"
+       ],
+       "visual": {
+        "icons": [
+         "running-shoe",
+         "snail"
+        ],
+        "label": "A slow and painful comeback"
+       }
+      },
+      {
+       "en": "Revenue at the sportswear giant slid 11% last quarter to $11 billion, while net profit slumped 31% to $543 million.",
+       "say": "Revenue at the sportswear giant slid eleven percent last quarter to eleven billion dollars, while net profit slumped thirty-one percent to five hundred and forty-three million dollars.",
+       "ko": "이 스포츠웨어 대기업의 지난 분기 매출은 11% 줄어든 110억 달러, 순이익은 31% 급감한 5억 4,300만 달러였습니다.",
+       "hl": [
+        "slumped"
+       ],
+       "visual": {
+        "icons": [
+         "receipt",
+         "chart-decreasing"
+        ],
+        "from": "$792M",
+        "to": "$543M",
+        "label": "Net profit vs. a year ago"
+       }
+      },
+      {
+       "en": "The shares tumbled more than 6% on Friday to their lowest since 2013, and have nearly halved in value this year.",
+       "say": "The shares tumbled more than six percent on Friday to their lowest since twenty thirteen, and have nearly halved in value this year.",
+       "ko": "주가는 금요일 6% 넘게 떨어져 2013년 이후 최저치를 기록했고, 올해 들어서만 거의 반 토막이 났습니다.",
+       "hl": [
+        "nearly halved in value"
+       ],
+       "visual": {
+        "icons": [
+         "chart-decreasing",
+         "money-with-wings"
+        ],
+        "big": "Down 6%+",
+        "label": "Lowest since 2013"
+       }
+      },
+      {
+       "en": "China bore the brunt of the downturn, with sales there plunging 32%, excluding currency swings.",
+       "say": "China bore the brunt of the downturn, with sales there plunging thirty-two percent, excluding currency swings.",
+       "ko": "가장 큰 타격은 중국에서 나왔습니다. 환율 변동을 제외한 중국 매출은 32% 급감했습니다.",
+       "hl": [
+        "bore the brunt of"
+       ],
+       "visual": {
+        "icons": [
+         "globe-showing-asia-australia",
+         "chart-decreasing"
+        ],
+        "big": "-32%",
+        "label": "Greater China sales"
+       }
+      },
+      {
+       "en": "It was the tenth straight quarterly drop in a once-booming market, where rivals such as Adidas are making inroads.",
+       "ko": "한때 호황을 누리던 이 시장에서 10분기 연속 감소한 것으로, 그사이 아디다스 같은 경쟁사들이 파고들고 있습니다.",
+       "hl": [
+        "making inroads"
+       ],
+       "visual": {
+        "icons": [
+         "spiral-calendar",
+         "running-shoe"
+        ],
+        "big": "10 quarters",
+        "label": "Of falling sales in China"
+       }
+      },
+      {
+       "en": "Closer to home, North American sales fell 8% amid tariffs and shipping delays.",
+       "say": "Closer to home, North American sales fell eight percent amid tariffs and shipping delays.",
+       "ko": "안방인 북미에서도 관세와 배송 지연 속에 매출이 8% 줄었습니다.",
+       "hl": [
+        "Closer to home"
+       ],
+       "visual": {
+        "icons": [
+         "globe-showing-americas",
+         "ship"
+        ],
+        "big": "-8%",
+        "label": "North American sales"
+       }
+      },
+      {
+       "en": "Chief executive Elliott Hill, two years into the job, insists progress will take time to show up in the numbers.",
+       "ko": "취임 2년이 된 엘리엇 힐 최고경영자는 개선 효과가 실적에 나타나려면 시간이 걸린다고 강조합니다.",
+       "hl": [
+        "show up in the numbers"
+       ],
+       "visual": {
+        "icons": [
+         "man-office-worker",
+         "hourglass-not-done"
+        ],
+        "label": "CEO Elliott Hill"
+       }
+      },
+      {
+       "en": "His remedy includes weaning the brand off heavy discounts, even if that means axing more than 2,000 online outlets in China.",
+       "say": "His remedy includes weaning the brand off heavy discounts, even if that means axing more than two thousand online outlets in China.",
+       "ko": "그의 처방에는 중국 내 온라인 판매처 2,000여 곳을 없애서라도 과도한 할인에서 벗어나는 것이 포함됩니다.",
+       "hl": [
+        "weaning the brand off",
+        "axing"
+       ],
+       "visual": {
+        "icons": [
+         "label",
+         "scissors"
+        ],
+        "big": "2,000+",
+        "label": "Online outlets to be cut"
+       }
+      },
+      {
+       "en": "It's short-term pain for long-term gain, Nike hopes, with growth not expected to return until fiscal 2029.",
+       "say": "It's short-term pain for long-term gain, Nike hopes, with growth not expected to return until fiscal twenty twenty-nine.",
+       "ko": "나이키는 장기적 이익을 위한 단기적 고통이라고 기대하지만, 성장세 회복은 2029 회계연도에나 가능할 전망입니다.",
+       "hl": [
+        "short-term pain for long-term gain"
+       ],
+       "visual": {
+        "icons": [
+         "seedling",
+         "spiral-calendar"
+        ],
+        "big": "Fiscal 2029",
+        "label": "Target for a return to growth"
+       }
+      },
+      {
+       "en": "Costs are coming down, but one analyst says even a modest rebound in the stock remains a leap of faith.",
+       "ko": "비용은 줄고 있지만, 한 애널리스트는 주가의 소폭 반등마저도 여전히 '믿음의 영역'이라고 평가합니다.",
+       "hl": [
+        "a leap of faith"
+       ],
+       "visual": {
+        "icons": [
+         "parachute",
+         "folded-hands"
+        ],
+        "label": "Betting on a rebound"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "bargain for",
+       "match": "bargained for",
+       "meaning": "~을 예상하다, 각오하다",
+       "note": "than I bargained for, hadn't bargained for처럼 주로 비교·부정문에서 '예상 밖'을 뜻한다.",
+       "examples": [
+        {
+         "en": "The hike was a lot tougher than we bargained for.",
+         "ko": "등산은 우리가 생각했던 것보다 훨씬 힘들었어요.",
+         "hl": [
+          "bargained for"
+         ]
+        },
+        {
+         "en": "He got more than he bargained for with that puppy.",
+         "ko": "그는 그 강아지 때문에 예상 못 한 고생을 했어요.",
+         "hl": [
+          "bargained for"
+         ]
+        },
+        {
+         "en": "I hadn't bargained for this much paperwork.",
+         "ko": "서류 작업이 이렇게 많을 줄은 몰랐어요.",
+         "hl": [
+          "bargained for"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "wear thin",
+       "match": "wearing thin",
+       "meaning": "(인내심이) 바닥나다, (변명·농담이) 안 먹히다",
+       "note": "천이 닳아 얇아지는 그림. 주어는 patience, excuse, joke, charm이 대표적.",
+       "examples": [
+        {
+         "en": "My patience is wearing thin. Please clean your room!",
+         "ko": "슬슬 참기 힘들구나. 제발 방 좀 치워!",
+         "hl": [
+          "wearing thin"
+         ]
+        },
+        {
+         "en": "That excuse is starting to wear thin.",
+         "ko": "그 변명도 이제 슬슬 안 통해요."
+        },
+        {
+         "en": "The joke wore thin after the third time.",
+         "ko": "그 농담도 세 번 들으니 재미없어졌어요.",
+         "hl": [
+          "wore thin"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "bear the brunt of",
+       "match": "bore the brunt of",
+       "meaning": "~의 직격탄을 맞다, 가장 큰 피해를 떠안다",
+       "note": "brunt는 '충격의 주된 힘'. 재해·불황·비난을 다루는 격식 있는 기사체.",
+       "examples": [
+        {
+         "en": "Small shops bore the brunt of the rent hike.",
+         "ko": "임대료 인상의 직격탄은 작은 가게들이 맞았어요.",
+         "hl": [
+          "bore the brunt of"
+         ]
+        },
+        {
+         "en": "Our town bore the brunt of last night's storm.",
+         "ko": "어젯밤 폭풍의 피해는 우리 동네가 가장 컸어요.",
+         "hl": [
+          "bore the brunt of"
+         ]
+        },
+        {
+         "en": "As the oldest, I always bear the brunt of the blame.",
+         "ko": "맏이라서 늘 제가 제일 많이 혼나요."
+        }
+       ]
+      },
+      {
+       "phrase": "make inroads",
+       "match": "making inroads",
+       "meaning": "(시장·영역을) 파고들다, 조금씩 잠식하다",
+       "note": "원래 '습격'을 뜻하던 inroad에서 온 말. into나 in이 따라오는 기사체.",
+       "examples": [
+        {
+         "en": "Electric cars are making inroads into rural areas.",
+         "ko": "전기차가 시골 지역까지 파고들고 있어요.",
+         "hl": [
+          "making inroads"
+         ]
+        },
+        {
+         "en": "Korean snacks have made inroads in American stores.",
+         "ko": "한국 과자가 미국 매장에서 입지를 넓혔어요.",
+         "hl": [
+          "made inroads"
+         ]
+        },
+        {
+         "en": "The startup is struggling to make inroads overseas.",
+         "ko": "그 스타트업은 해외 시장을 뚫는 데 애를 먹고 있어요."
+        }
+       ]
+      },
+      {
+       "phrase": "wean someone off",
+       "match": "weaning the brand off",
+       "meaning": "~을 서서히 끊게 하다, 의존에서 벗어나게 하다",
+       "note": "젖을 떼는 wean에서 온 비유. 할인·보조금·카페인 등 '의존'을 끊을 때 쓴다.",
+       "examples": [
+        {
+         "en": "I'm trying to wean myself off coffee.",
+         "ko": "커피를 조금씩 끊어 보려고 해요.",
+         "hl": [
+          "wean myself off"
+         ]
+        },
+        {
+         "en": "We're slowly weaning the kids off their tablets.",
+         "ko": "아이들이 태블릿을 서서히 줄이게 하고 있어요.",
+         "hl": [
+          "weaning the kids off"
+         ]
+        },
+        {
+         "en": "It took months to wean our son off his pacifier.",
+         "ko": "아들이 공갈 젖꼭지를 떼는 데 몇 달 걸렸어요.",
+         "hl": [
+          "wean our son off"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "a leap of faith",
+       "meaning": "확신 없이 믿고 내딛는 과감한 결단",
+       "note": "보장이 없어도 믿고 뛰어든다는 비유. 여기서는 '근거가 약하다'는 회의적 뉘앙스.",
+       "examples": [
+        {
+         "en": "Quitting my job to open a café was a leap of faith.",
+         "ko": "직장을 그만두고 카페를 연 건 큰 모험이었어요."
+        },
+        {
+         "en": "Buying a house you've only seen online takes a leap of faith.",
+         "ko": "온라인으로만 본 집을 사려면 큰 용기가 필요해요."
+        },
+        {
+         "en": "They took a leap of faith and moved abroad.",
+         "ko": "그들은 큰맘 먹고 해외로 이주했어요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Nike misses sales estimates as China slump clouds CEO Hill's turnaround (Reuters via Lufkin Daily News, Dec 17, 2026)",
+       "url": "https://lufkindailynews.com/news_reuters/business/nike-misses-sales-estimates-as-china-slump-clouds-ceo-hills-turnaround/article_9fbfa2e6-1775-53a6-a22e-863724e4b162.html"
+      },
+      {
+       "title": "Analysis: Nike faces uphill battle in China to regain appeal in shifting sportswear market (Reuters via NewsBreak, Dec 18, 2026)",
+       "url": "https://www.newsbreak.com/reuters-555486/5077569390691-analysis-nike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market"
+      },
+      {
+       "title": "NIKE, Inc. Reports Fiscal 2027 Second Quarter Results (SEC filing, Dec 17, 2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0000320187/000032018726000222/q2fy27exhibit991er.htm"
+      },
+      {
+       "title": "Stock Market Today, Dec. 18: Nike Falls as Revenue and EPS Continue to Slide (Yahoo Finance, Dec 18, 2026)",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-220621306.html"
+      },
+      {
+       "title": "Nike's fiscal second quarter looks at each market and product line (Quartz, Dec 18, 2026)",
+       "url": "https://qz.com/takeaways-from-nikes-quarter"
+      }
+     ],
+     "video": "videos/2026-12-20-b.mp4",
+     "video_mb": 7.75,
+     "duration": 717.9,
+     "chapters": [
+      4.0,
+      85.83,
+      475.9,
+      546.73,
+      628.57
+     ],
+     "practice": [
+      88.43,
+      151.53,
+      190.53,
+      219.23,
+      263.03,
+      308.17,
+      329.87,
+      355.97,
+      403.7,
+      432.3
+     ],
+     "exmarks": [
+      116.43,
+      133.9,
+      244.93,
+      288.43,
+      386.67,
+      457.1
+     ],
+     "audio": "videos/2026-12-20-b.m4a",
+     "audio_mb": 3.59
+    }
+   ]
+  },
+  {
    "date": "2026-12-19",
    "weekday_ko": "토",
    "stories": [
