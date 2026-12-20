@@ -2,6 +2,758 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-21",
+   "weekday_ko": "월",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "날씨·여행",
+     "voice": "af_bella",
+     "speed": 1.0,
+     "headline_en": "Christmas Week Storm Threatens Holiday Travel",
+     "headline_ko": "크리스마스 주간 대형 폭풍…미국 35개 주 연휴 이동길 비상",
+     "sentences": [
+      {
+       "en": "A powerful storm is set to sweep across the country during one of the year's busiest travel weeks.",
+       "ko": "한 해 중 이동이 가장 많은 주간 가운데 하나인 이번 주, 강력한 폭풍이 미국 전역을 휩쓸 것으로 보입니다.",
+       "hl": [
+        "sweep across"
+       ],
+       "visual": {
+        "icons": [
+         "cloud-with-lightning-and-rain",
+         "globe-showing-americas"
+        ],
+        "label": "A storm for Christmas week"
+       }
+      },
+      {
+       "en": "Forecasters say more than 35 states could feel its effects, from heavy snow to severe thunderstorms.",
+       "say": "Forecasters say more than thirty-five states could feel its effects, from heavy snow to severe thunderstorms.",
+       "ko": "기상 예보관들은 폭설부터 강한 뇌우까지, 35개가 넘는 주가 영향을 받을 수 있다고 말합니다.",
+       "hl": [
+        "severe thunderstorms"
+       ],
+       "visual": {
+        "icons": [
+         "cloud-with-snow",
+         "cloud-with-lightning"
+        ],
+        "big": "35+ states",
+        "label": "Snow, storms and rain"
+       }
+      },
+      {
+       "en": "The trouble began Sunday in the Pacific Northwest, where up to 3 feet of snow could pile up in the mountains.",
+       "say": "The trouble began Sunday in the Pacific Northwest, where up to three feet of snow could pile up in the mountains.",
+       "ko": "시작은 일요일 미국 북서부 태평양 연안이었는데, 이곳 산간 지역에는 최대 3피트, 약 90센티미터의 눈이 쌓일 수 있습니다.",
+       "hl": [
+        "pile up"
+       ],
+       "visual": {
+        "icons": [
+         "snow-capped-mountain",
+         "snowflake"
+        ],
+        "big": "Up to 3 ft",
+        "label": "Snow in the Cascades"
+       }
+      },
+      {
+       "en": "By Tuesday, snow is likely across the Plains and Upper Midwest, with severe storms in Texas and Louisiana.",
+       "ko": "화요일에는 대평원과 중서부 북부에 눈이 내리고, 텍사스와 루이지애나에는 강한 폭풍우가 예상됩니다.",
+       "hl": [],
+       "visual": {
+        "icons": [
+         "cloud-with-snow",
+         "tornado"
+        ],
+        "label": "Tuesday: snow and storms"
+       }
+      },
+      {
+       "en": "The system takes aim at the South and East on Wednesday, the week's busiest travel day.",
+       "ko": "폭풍은 이번 주 이동이 가장 많은 수요일에 남부와 동부를 정조준합니다.",
+       "hl": [
+        "takes aim at"
+       ],
+       "visual": {
+        "icons": [
+         "bullseye",
+         "spiral-calendar"
+        ],
+        "big": "Wed., Dec. 23",
+        "label": "Busiest travel day"
+       }
+      },
+      {
+       "en": "The timing could hardly be worse, with the FAA expecting more than 305,000 flights over seven days.",
+       "say": "The timing could hardly be worse, with the F A A expecting more than three hundred and five thousand flights over seven days.",
+       "ko": "시기도 최악인데, 미국 연방항공청은 7일 동안 30만 5천 편이 넘는 항공편이 뜰 것으로 예상하고 있습니다.",
+       "hl": [
+        "could hardly be worse"
+       ],
+       "visual": {
+        "icons": [
+         "airplane-departure",
+         "airplane"
+        ],
+        "big": "305,000+ flights",
+        "label": "Over a seven-day period"
+       }
+      },
+      {
+       "en": "That would make it the busiest Christmas for air travel in 20 years.",
+       "say": "That would make it the busiest Christmas for air travel in twenty years.",
+       "ko": "그렇게 되면 지난 20년 사이 항공 이동이 가장 많은 크리스마스가 됩니다.",
+       "hl": [],
+       "visual": {
+        "icons": [
+         "airplane",
+         "christmas-tree"
+        ],
+        "big": "Busiest in 20 years",
+        "label": "Christmas air travel"
+       }
+      },
+      {
+       "en": "AAA expects about 121 million Americans to travel for the holidays, nearly 9 in 10 by car.",
+       "say": "Triple A expects about one hundred twenty-one million Americans to travel for the holidays, nearly nine in ten by car.",
+       "ko": "미국자동차협회(AAA)는 약 1억 2,100만 명이 연말연시 여행에 나서고, 10명 중 9명 가까이는 차로 이동할 것으로 내다봤습니다.",
+       "hl": [],
+       "visual": {
+        "icons": [
+         "automobile",
+         "motorway"
+        ],
+        "big": "121M travelers",
+        "label": "Nearly 9 in 10 by car"
+       }
+      },
+      {
+       "en": "On Christmas Eve, soaking rain and gusty winds could snarl traffic and flights from Washington, D.C., to Boston.",
+       "ko": "크리스마스이브에는 거센 비와 돌풍 때문에 워싱턴 D.C.에서 보스턴까지 도로와 하늘길이 꽉 막힐 수 있습니다.",
+       "hl": [
+        "snarl traffic"
+       ],
+       "visual": {
+        "icons": [
+         "umbrella-with-rain-drops",
+         "wind-face"
+        ],
+        "label": "Rain on the East Coast"
+       }
+      },
+      {
+       "en": "Experts advise checking flights before heading out and hitting the road early to beat the traffic.",
+       "ko": "전문가들은 집을 나서기 전에 항공편을 확인하고, 교통 체증을 피하려면 일찍 길을 나서라고 조언합니다.",
+       "hl": [
+        "hitting the road",
+        "beat the traffic"
+       ],
+       "visual": {
+        "icons": [
+         "mobile-phone",
+         "alarm-clock"
+        ],
+        "label": "Check flights, leave early"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "sweep across",
+       "meaning": "(폭풍·유행 등이) ~을 휩쓸다",
+       "note": "날씨나 유행, 변화가 넓은 지역에 빠르게 퍼질 때 쓰는 뉴스 단골 표현. sweep through도 비슷하다.",
+       "examples": [
+        {
+         "en": "A heat wave swept across Europe last summer.",
+         "ko": "지난여름 폭염이 유럽 전역을 휩쓸었어요.",
+         "hl": [
+          "swept across"
+         ]
+        },
+        {
+         "en": "A new dance challenge is sweeping across social media.",
+         "ko": "새로운 댄스 챌린지가 SNS를 휩쓸고 있어요.",
+         "hl": [
+          "sweeping across"
+         ]
+        },
+        {
+         "en": "Cheers swept across the stadium after the goal.",
+         "ko": "골이 터지자 경기장 전체에 환호가 퍼졌어요.",
+         "hl": [
+          "swept across"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "take aim at",
+       "match": "takes aim at",
+       "meaning": "~을 겨냥하다, 정조준하다",
+       "note": "원래 '총을 겨누다'라는 뜻. 폭풍이 특정 지역을 덮칠 때나, 비판·경쟁의 대상을 정할 때 쓴다.",
+       "examples": [
+        {
+         "en": "The new phone takes aim at the iPhone.",
+         "ko": "새 휴대폰은 아이폰을 정조준하고 있어요.",
+         "hl": [
+          "takes aim at"
+         ]
+        },
+        {
+         "en": "The comedian took aim at his own family in the show.",
+         "ko": "그 코미디언은 공연에서 자기 가족을 웃음거리로 삼았어요.",
+         "hl": [
+          "took aim at"
+         ]
+        },
+        {
+         "en": "The new rules take aim at hidden fees.",
+         "ko": "새 규정은 숨은 수수료를 겨냥하고 있어요."
+        }
+       ]
+      },
+      {
+       "phrase": "could hardly be worse",
+       "meaning": "더 나쁠 수가 없다, 최악이다",
+       "note": "hardly(거의 ~않다)로 '최악'을 강조한다. 반대로 could hardly be better는 '더할 나위 없이 좋다'.",
+       "examples": [
+        {
+         "en": "With rain all weekend, the timing could hardly be worse for our camping trip.",
+         "ko": "주말 내내 비라니, 캠핑 가기엔 타이밍이 최악이에요."
+        },
+        {
+         "en": "The traffic on Monday mornings could hardly be worse.",
+         "ko": "월요일 아침 교통 상황은 정말 최악이에요."
+        },
+        {
+         "en": "His first day at work could hardly have gone worse.",
+         "ko": "그의 출근 첫날은 그보다 더 엉망일 수 없었어요.",
+         "hl": [
+          "could hardly have gone worse"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "snarl traffic",
+       "meaning": "교통을 마비시키다, 꽉 막히게 하다",
+       "note": "폭설·사고·공사 등이 교통을 엉키게 할 때 뉴스에서 자주 쓴다. 명사로 traffic snarl(교통 체증)도 쓴다.",
+       "examples": [
+        {
+         "en": "A broken-down truck snarled traffic on the highway.",
+         "ko": "고장 난 트럭 때문에 고속도로가 꽉 막혔어요.",
+         "hl": [
+          "snarled traffic"
+         ]
+        },
+        {
+         "en": "Road work will snarl traffic downtown all week.",
+         "ko": "도로 공사로 이번 주 내내 시내 교통이 막힐 거예요."
+        },
+        {
+         "en": "The parade snarled traffic for hours.",
+         "ko": "퍼레이드 때문에 몇 시간 동안 교통이 마비됐어요.",
+         "hl": [
+          "snarled traffic"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "hit the road",
+       "match": "hitting the road",
+       "meaning": "길을 나서다, 출발하다",
+       "note": "여행이나 먼 길을 떠날 때, 또는 '이만 가 볼게요'라고 할 때 쓰는 구어 표현.",
+       "examples": [
+        {
+         "en": "We should hit the road before it gets dark.",
+         "ko": "어두워지기 전에 출발하는 게 좋겠어요."
+        },
+        {
+         "en": "It's getting late, so I'm going to hit the road.",
+         "ko": "늦었으니 저는 이만 가 볼게요."
+        },
+        {
+         "en": "They hit the road at dawn to avoid the crowds.",
+         "ko": "그들은 붐비는 걸 피하려고 새벽에 길을 나섰어요."
+        }
+       ]
+      },
+      {
+       "phrase": "beat the traffic",
+       "meaning": "교통 체증을 피하다(막히기 전에 움직이다)",
+       "note": "beat는 '이기다'가 아니라 '~보다 먼저 움직여 피하다'. beat the rush(혼잡을 피하다)도 같은 쓰임.",
+       "examples": [
+        {
+         "en": "Let's leave at six to beat the traffic.",
+         "ko": "차 막히기 전에 6시에 출발하자."
+        },
+        {
+         "en": "I work from home on Fridays to beat the traffic.",
+         "ko": "교통 체증을 피하려고 금요일엔 재택근무를 해요."
+        },
+        {
+         "en": "We left the concert early to beat the traffic.",
+         "ko": "차 막히는 걸 피하려고 콘서트장에서 일찍 나왔어요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Christmas week storm kicks off with feet of snow and a threat to holiday travel (FOX Weather, Dec 20, 2026)",
+       "url": "https://www.foxweather.com/weather-news/christmas-week-storm-west-feet-snow-states-brace-impacts"
+      },
+      {
+       "title": "Christmas week storm threatens travel across most of the U.S.: What to expect day by day (Yahoo News, Dec 20, 2026)",
+       "url": "https://www.yahoo.com/news/weather-news/article/christmas-week-storm-forecast-travel-delays-day-by-day-155449677.html"
+      },
+      {
+       "title": "Powerful Christmas week storm threatens to derail holiday travel for millions (FOX Weather, Dec 19, 2026)",
+       "url": "https://www.foxweather.com/weather-news/powerful-christmas-week-storm-threatens-travel-across-35-states"
+      },
+      {
+       "title": "Transportation Secretary Highlights Busiest Holiday Air Travel Season in 20 Years (FAA, Dec 18, 2026)",
+       "url": "https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-highlights-busiest-holiday-air-travel-season"
+      },
+      {
+       "title": "AAA projects nearly 121.5 million Americans will travel for year-end holidays (The Lane Report, Dec 10, 2026)",
+       "url": "https://lanereport.com/190962/2026/12/aaa-2026-year-end-holiday-travel-forecast/"
+      }
+     ],
+     "video": "videos/2026-12-21-a.mp4",
+     "video_mb": 7.02,
+     "duration": 638.8,
+     "chapters": [
+      4.0,
+      74.83,
+      427.07,
+      489.63,
+      560.47
+     ],
+     "practice": [
+      77.43,
+      118.4,
+      144.6,
+      169.6,
+      197.5,
+      234.23,
+      281.03,
+      297.63,
+      325.63,
+      372.1
+     ],
+     "exmarks": [
+      100.43,
+      218.1,
+      261.53,
+      354.93,
+      393.9,
+      410.5
+     ],
+     "audio": "videos/2026-12-21-a.m4a",
+     "audio_mb": 3.11
+    },
+    {
+     "id": "b",
+     "topic_ko": "기업·기술 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Amazon Turns to Rival Zipline for Drone Deliveries",
+     "headline_ko": "아마존, 경쟁사 집라인 드론에 손 내밀었다…2027년부터 30분 배송에 투입",
+     "sentences": [
+      {
+       "en": "After years of fits and starts with its own drones, Amazon is turning to a rival to get its fastest deliveries off the ground.",
+       "ko": "자체 드론 사업이 수년째 지지부진했던 아마존이, 가장 빠른 배송 서비스를 띄우기 위해 경쟁사에 손을 내밀었습니다.",
+       "hl": [
+        "fits and starts",
+        "off the ground"
+       ],
+       "visual": {
+        "icons": [
+         "helicopter",
+         "package"
+        ],
+        "label": "Amazon taps a drone rival"
+       }
+      },
+      {
+       "en": "The retail giant has struck a deal for Zipline to fly some orders from 2027, its first time relying on outside drones.",
+       "say": "The retail giant has struck a deal for Zipline to fly some orders from twenty twenty-seven, its first time relying on outside drones.",
+       "ko": "이 유통 공룡은 2027년부터 일부 주문을 집라인 드론으로 배송하기로 계약을 맺었는데, 외부 업체의 드론에 기대는 것은 이번이 처음입니다.",
+       "hl": [
+        "struck a deal"
+       ],
+       "visual": {
+        "icons": [
+         "handshake",
+         "helicopter"
+        ],
+        "big": "2027",
+        "label": "First outside drone partner"
+       }
+      },
+      {
+       "en": "They will mainly serve Amazon Now, its 30-minute service in over 300 U.S. cities and towns.",
+       "say": "They will mainly serve Amazon Now, its thirty-minute service in over three hundred U.S. cities and towns.",
+       "ko": "드론은 주로 미국 300여 개 도시와 마을에서 운영 중인 30분 배송 서비스 '아마존 나우'에 투입됩니다.",
+       "hl": [],
+       "visual": {
+        "icons": [
+         "stopwatch",
+         "shopping-bags"
+        ],
+        "big": "30 minutes",
+        "label": "Amazon Now, 300+ U.S. towns"
+       }
+      },
+      {
+       "en": "Rather than swooping low to drop a package, Zipline's aircraft hover 300 feet up and lower orders on a tether.",
+       "say": "Rather than swooping low to drop a package, Zipline's aircraft hover three hundred feet up and lower orders on a tether.",
+       "ko": "집라인 드론은 낮게 내려와 상자를 떨어뜨리는 대신, 300피트(약 90미터) 상공에 떠서 줄에 매단 주문품을 내려보냅니다.",
+       "hl": [
+        "swooping low",
+        "on a tether"
+       ],
+       "visual": {
+        "icons": [
+         "helicopter",
+         "parachute"
+        ],
+        "big": "300 ft up",
+        "label": "Lowered on a tether"
+       }
+      },
+      {
+       "en": "Amazon insists the partnership complements, rather than replaces, its in-house Prime Air program.",
+       "ko": "아마존은 이번 제휴가 자체 드론 사업인 '프라임 에어'를 대체하는 게 아니라 보완하는 것이라고 강조합니다.",
+       "hl": [
+        "in-house"
+       ],
+       "visual": {
+        "icons": [
+         "puzzle-piece",
+         "office-building"
+        ],
+        "label": "Complement, not replacement"
+       }
+      },
+      {
+       "en": "But Prime Air, first unveiled in 2013, has been bogged down by delays and technical setbacks.",
+       "say": "But Prime Air, first unveiled in twenty thirteen, has been bogged down by delays and technical setbacks.",
+       "ko": "하지만 2013년 처음 공개된 프라임 에어는 일정 지연과 기술적 차질에 발목이 잡혀 왔습니다.",
+       "hl": [
+        "bogged down"
+       ],
+       "visual": {
+        "icons": [
+         "snail",
+         "gear"
+        ],
+        "big": "Since 2013",
+        "label": "Delays and setbacks"
+       }
+      },
+      {
+       "en": "It now operates in 13 states, yet has drawn noise complaints and come under federal scrutiny after a crash near Detroit.",
+       "say": "It now operates in thirteen states, yet has drawn noise complaints and come under federal scrutiny after a crash near Detroit.",
+       "ko": "현재 13개 주에서 운영 중이지만, 소음 민원이 잇따랐고 디트로이트 인근 추락 사고 이후 연방 당국의 조사를 받고 있습니다.",
+       "hl": [
+        "drawn noise complaints",
+        "come under federal scrutiny"
+       ],
+       "visual": {
+        "icons": [
+         "speaker-high-volume",
+         "magnifying-glass-tilted-left"
+        ],
+        "big": "13 states",
+        "label": "Noise complaints, FAA probe"
+       }
+      },
+      {
+       "en": "Zipline, by contrast, cut its teeth flying blood to hospitals in Rwanda and now serves Walmart and Uber.",
+       "ko": "반면 집라인은 르완다의 병원에 혈액을 실어 나르며 경험을 쌓았고, 지금은 월마트와 우버의 배송도 맡고 있습니다.",
+       "hl": [
+        "cut its teeth"
+       ],
+       "visual": {
+        "icons": [
+         "drop-of-blood",
+         "hospital"
+        ],
+        "label": "Started with blood in Rwanda"
+       }
+      },
+      {
+       "en": "Investors have taken notice, pouring $1.5 billion into Zipline in November at a $21.5 billion valuation.",
+       "say": "Investors have taken notice, pouring one point five billion dollars into Zipline in November at a twenty-one point five billion dollar valuation.",
+       "ko": "투자자들도 주목하고 있는데, 지난 11월 집라인에 15억 달러를 쏟아부으며 기업가치를 215억 달러로 매겼습니다.",
+       "hl": [
+        "taken notice"
+       ],
+       "visual": {
+        "icons": [
+         "money-bag",
+         "chart-increasing"
+        ],
+        "big": "$21.5B",
+        "label": "Zipline's valuation"
+       }
+      },
+      {
+       "en": "The deal raises the stakes in the ultrafast delivery race, where Walmart and DoorDash already use drones.",
+       "ko": "이번 계약으로 초고속 배송 경쟁은 한층 뜨거워졌는데, 월마트와 도어대시는 이미 드론 배송을 활용하고 있습니다.",
+       "hl": [
+        "raises the stakes"
+       ],
+       "visual": {
+        "icons": [
+         "racing-car",
+         "delivery-truck"
+        ],
+        "label": "The ultrafast delivery race"
+       }
+      },
+      {
+       "en": "Financial terms weren't disclosed, and Amazon says it will name the first sites closer to launch.",
+       "ko": "계약 조건은 공개되지 않았으며, 아마존은 출시가 가까워지면 첫 서비스 지역을 발표하겠다고 밝혔습니다.",
+       "hl": [
+        "closer to launch"
+       ],
+       "visual": {
+        "icons": [
+         "locked",
+         "round-pushpin"
+        ],
+        "label": "Terms not disclosed"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "fits and starts",
+       "meaning": "멈췄다 섰다 하며, 지지부진하게",
+       "note": "진행이 꾸준하지 않고 멈춤과 재개를 반복할 때. 주로 in fits and starts로 쓰며 기사체·다소 격식.",
+       "examples": [
+        {
+         "en": "The peace talks have moved forward in fits and starts.",
+         "ko": "평화 협상은 진전과 정체를 반복하며 더디게 이어져 왔어요."
+        },
+        {
+         "en": "My Spanish has improved in fits and starts.",
+         "ko": "제 스페인어 실력은 꾸준하지 않고 들쭉날쭉하게 늘었어요."
+        },
+        {
+         "en": "After months of fits and starts, the project is finally moving.",
+         "ko": "몇 달간 지지부진하던 프로젝트가 드디어 굴러가기 시작했어요."
+        }
+       ]
+      },
+      {
+       "phrase": "get something off the ground",
+       "match": "off the ground",
+       "meaning": "(사업·계획을) 출범시키다, 본궤도에 올리다",
+       "note": "비행기 이륙에서 나온 비유로, 새 사업을 실제로 굴러가게 만들 때 쓴다. 여기서는 '드론을 띄우다'와 겹치는 말장난이기도 하다. 구어·기사체 모두 흔함.",
+       "examples": [
+        {
+         "en": "We need more funding to get this startup off the ground.",
+         "ko": "이 스타트업을 출범시키려면 자금이 더 필요해요.",
+         "hl": [
+          "off the ground"
+         ]
+        },
+        {
+         "en": "Her podcast never really got off the ground.",
+         "ko": "그녀의 팟캐스트는 끝내 제대로 자리를 잡지 못했어요.",
+         "hl": [
+          "got off the ground"
+         ]
+        },
+        {
+         "en": "The city is struggling to get its bike-share program off the ground.",
+         "ko": "시는 공공자전거 사업을 본궤도에 올리느라 애를 먹고 있어요.",
+         "hl": [
+          "off the ground"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "be bogged down",
+       "match": "bogged down",
+       "meaning": "(진창에 빠진 듯) 발목이 잡히다, 지지부진하다",
+       "note": "bog는 '늪'. 일·절차·문제에 묶여 앞으로 나아가지 못할 때 쓰며, 주로 bogged down in/by 형태. 기사체·구어 모두.",
+       "examples": [
+        {
+         "en": "The project got bogged down in paperwork.",
+         "ko": "그 프로젝트는 서류 작업에 발목이 잡혔어요.",
+         "hl": [
+          "bogged down"
+         ]
+        },
+        {
+         "en": "Don't get bogged down in the details.",
+         "ko": "세부 사항에 너무 매달리지 마세요.",
+         "hl": [
+          "bogged down"
+         ]
+        },
+        {
+         "en": "The meeting was bogged down by endless debate.",
+         "ko": "회의는 끝없는 논쟁으로 지지부진했어요.",
+         "hl": [
+          "bogged down"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "come under scrutiny",
+       "match": "come under federal scrutiny",
+       "meaning": "(당국·여론의) 정밀 조사나 감시를 받다",
+       "note": "기사체·격식. come under fire(비판을 받다), come under pressure(압박을 받다)와 같은 패턴. 앞에 federal, regulatory 같은 말이 붙기도 한다.",
+       "examples": [
+        {
+         "en": "The company came under scrutiny for its hiring practices.",
+         "ko": "그 회사는 채용 관행 때문에 조사를 받았어요.",
+         "hl": [
+          "came under scrutiny"
+         ]
+        },
+        {
+         "en": "Delivery apps have come under scrutiny over hidden fees.",
+         "ko": "배달 앱들이 숨은 수수료 문제로 따가운 감시를 받고 있어요.",
+         "hl": [
+          "come under scrutiny"
+         ]
+        },
+        {
+         "en": "Every word she says will now come under scrutiny.",
+         "ko": "이제 그녀가 하는 모든 말이 검증 대상이 될 거예요.",
+         "hl": [
+          "come under scrutiny"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "cut one's teeth",
+       "match": "cut its teeth",
+       "meaning": "(처음) 경험을 쌓다, 잔뼈가 굵다",
+       "note": "아기가 이가 나는 것에서 온 비유. cut one's teeth on/at ~는 '~에서 첫 경력을 쌓다'. 구어·기사체 모두 쓰인다.",
+       "examples": [
+        {
+         "en": "She cut her teeth as a reporter at a small local paper.",
+         "ko": "그녀는 작은 지역 신문 기자로 경력을 시작했어요.",
+         "hl": [
+          "cut her teeth"
+         ]
+        },
+        {
+         "en": "Many famous chefs cut their teeth in hotel kitchens.",
+         "ko": "유명 셰프 중 상당수가 호텔 주방에서 잔뼈가 굵었어요.",
+         "hl": [
+          "cut their teeth"
+         ]
+        },
+        {
+         "en": "He cut his teeth on small projects before leading big ones.",
+         "ko": "그는 큰 프로젝트를 이끌기 전에 작은 프로젝트로 경험을 쌓았어요.",
+         "hl": [
+          "cut his teeth"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "raise the stakes",
+       "match": "raises the stakes",
+       "meaning": "판을 키우다, 경쟁·위험의 수위를 높이다",
+       "note": "도박에서 판돈을 올리는 데서 나온 말. 경쟁이 치열해지거나 걸린 것이 커질 때 쓰는 기사체 표현.",
+       "examples": [
+        {
+         "en": "A new rival raises the stakes for everyone in the market.",
+         "ko": "새 경쟁자의 등장으로 시장 전체의 경쟁이 더 치열해졌어요.",
+         "hl": [
+          "raises the stakes"
+         ]
+        },
+        {
+         "en": "Losing last week raised the stakes for tonight's game.",
+         "ko": "지난주에 져서 오늘 밤 경기가 더 중요해졌어요.",
+         "hl": [
+          "raised the stakes"
+         ]
+        },
+        {
+         "en": "Inviting the CEO to our presentation really raised the stakes.",
+         "ko": "발표에 CEO를 초청하면서 부담이 확 커졌어요.",
+         "hl": [
+          "raised the stakes"
+         ]
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Exclusive: Amazon taps Zipline for its first drone delivery partnership (Axios, Dec 18, 2026)",
+       "url": "https://www.axios.com/2026/12/18/exclusive-amazon-zipline-first-drone-delivery-partnership"
+      },
+      {
+       "title": "Amazon taps Zipline to deliver some ultrafast orders by drone (GeekWire, Dec 18, 2026)",
+       "url": "https://www.geekwire.com/2026/amazon-taps-zipline-to-deliver-some-ultrafast-orders-by-drone/"
+      },
+      {
+       "title": "Amazon will use Zipline's drones for 30-minute deliveries from 2027 (The Next Web, Dec 18, 2026)",
+       "url": "https://thenextweb.com/news/amazon-zipline-drone-delivery-amazon-now-2027"
+      },
+      {
+       "title": "Amazon to support Amazon Now ultrafast delivery with Zipline drones (Chain Store Age, Dec 18, 2026)",
+       "url": "https://chainstoreage.com/amazon-support-amazon-now-ultrafast-delivery-zipline-drones"
+      }
+     ],
+     "video": "videos/2026-12-21-b.mp4",
+     "video_mb": 8.44,
+     "duration": 767.67,
+     "chapters": [
+      4.0,
+      92.1,
+      511.57,
+      583.7,
+      671.8
+     ],
+     "practice": [
+      94.7,
+      162.2,
+      193.5,
+      219.4,
+      246.7,
+      271.3,
+      313.33,
+      362.2,
+      408.63,
+      442.83,
+      488.97
+     ],
+     "exmarks": [
+      123.7,
+      142.77,
+      296.4,
+      342.93,
+      388.6,
+      468.63
+     ],
+     "audio": "videos/2026-12-21-b.m4a",
+     "audio_mb": 3.88
+    }
+   ]
+  },
+  {
    "date": "2026-12-20",
    "weekday_ko": "일",
    "stories": [
