@@ -2,6 +2,786 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-22",
+   "weekday_ko": "화",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "문화·음악",
+     "voice": "af_heart",
+     "speed": 1.0,
+     "headline_en": "Frankie Valli, Voice of the Four Seasons, Dies at 92",
+     "headline_ko": "'Can't Take My Eyes Off You'의 목소리…포 시즌스 프랭키 밸리, 92세로 별세",
+     "sentences": [
+      {
+       "en": "Frankie Valli, the lead singer of the Four Seasons, has died at 92.",
+       "say": "Frankie Valli, the lead singer of the Four Seasons, has died at ninety-two.",
+       "ko": "미국 그룹 포 시즌스의 리드 보컬 프랭키 밸리가 92세로 세상을 떠났습니다.",
+       "hl": [
+        "lead singer"
+       ],
+       "visual": {
+        "icons": [
+         "studio-microphone",
+         "musical-notes"
+        ],
+        "big": "92",
+        "label": "Four Seasons frontman"
+       }
+      },
+      {
+       "en": "His family said he passed away at home on Sunday, surrounded by loved ones.",
+       "ko": "가족들은 그가 일요일 자택에서 사랑하는 이들이 지켜보는 가운데 숨을 거뒀다고 밝혔습니다.",
+       "hl": [
+        "passed away",
+        "surrounded by loved ones"
+       ],
+       "visual": {
+        "icons": [
+         "house",
+         "bouquet"
+        ],
+        "label": "Died at home on Sunday"
+       }
+      },
+      {
+       "en": "Valli grew up in public housing in Newark, New Jersey, and became famous for his soaring falsetto.",
+       "ko": "밸리는 뉴저지주 뉴어크의 공공주택에서 자랐고, 하늘로 치솟는 듯한 가성으로 이름을 알렸습니다.",
+       "hl": [
+        "public housing",
+        "soaring falsetto"
+       ],
+       "visual": {
+        "icons": [
+         "cityscape",
+         "musical-note"
+        ],
+        "label": "Newark, New Jersey"
+       }
+      },
+      {
+       "en": "The band named itself after a bowling lounge that had turned down their audition.",
+       "ko": "밴드 이름은 자신들의 오디션에서 퇴짜를 놓았던 한 볼링장 라운지의 이름에서 따왔습니다.",
+       "hl": [
+        "named itself after",
+        "turned down"
+       ],
+       "visual": {
+        "icons": [
+         "bowling",
+         "microphone"
+        ],
+        "label": "Named after a bowling lounge"
+       }
+      },
+      {
+       "en": "Their first hit, \"Sherry,\" shot to number one in 1962, and many more soon followed.",
+       "say": "Their first hit, Sherry, shot to number one in nineteen sixty-two, and many more soon followed.",
+       "ko": "첫 히트곡 '셰리'는 1962년 단숨에 1위에 올랐고, 곧이어 히트곡이 줄줄이 나왔습니다.",
+       "hl": [
+        "shot to number one"
+       ],
+       "visual": {
+        "icons": [
+         "1st-place-medal",
+         "musical-note"
+        ],
+        "big": "No. 1 in 1962",
+        "label": "First hit: \"Sherry\""
+       }
+      },
+      {
+       "en": "The group sold more than 100 million records and entered the Rock and Roll Hall of Fame in 1990.",
+       "say": "The group sold more than one hundred million records and entered the Rock and Roll Hall of Fame in nineteen ninety.",
+       "ko": "그룹은 음반을 1억 장 넘게 팔았고, 1990년 로큰롤 명예의 전당에 이름을 올렸습니다.",
+       "hl": [
+        "Hall of Fame"
+       ],
+       "visual": {
+        "icons": [
+         "optical-disk",
+         "trophy"
+        ],
+        "big": "100M+ records",
+        "label": "Rock Hall of Fame, 1990"
+       }
+      },
+      {
+       "en": "On his own, Valli scored hits with \"Can't Take My Eyes Off You\" and the title song from \"Grease.\"",
+       "ko": "솔로로도 밸리는 'Can't Take My Eyes Off You'와 영화 '그리스'의 주제곡으로 히트를 쳤습니다.",
+       "hl": [
+        "On his own",
+        "scored hits"
+       ],
+       "visual": {
+        "icons": [
+         "headphone",
+         "movie-camera"
+        ],
+        "label": "Solo hits"
+       }
+      },
+      {
+       "en": "Decades later, the band's story hit Broadway as \"Jersey Boys,\" which won four Tony Awards.",
+       "ko": "수십 년 뒤 밴드의 이야기는 뮤지컬 '저지 보이스'로 브로드웨이 무대에 올라 토니상 4개를 받았습니다.",
+       "hl": [
+        "hit Broadway"
+       ],
+       "visual": {
+        "icons": [
+         "performing-arts",
+         "trophy"
+        ],
+        "big": "4 Tony Awards",
+        "label": "\"Jersey Boys\" on Broadway"
+       }
+      },
+      {
+       "en": "The show took in more than $1 billion worldwide and became a 2014 film.",
+       "say": "The show took in more than one billion dollars worldwide and became a twenty fourteen film.",
+       "ko": "이 뮤지컬은 전 세계에서 10억 달러가 넘는 수입을 올렸고, 2014년에는 영화로도 만들어졌습니다.",
+       "hl": [
+        "took in"
+       ],
+       "visual": {
+        "icons": [
+         "money-bag",
+         "clapper-board"
+        ],
+        "big": "$1B+",
+        "label": "Ticket sales worldwide"
+       }
+      },
+      {
+       "en": "Valli kept performing well into his 90s before health problems forced him off the road this year.",
+       "say": "Valli kept performing well into his nineties before health problems forced him off the road this year.",
+       "ko": "밸리는 90대에 들어서도 한참 무대에 섰지만, 올해 건강 문제로 결국 순회공연을 접었습니다.",
+       "hl": [
+        "well into his 90s",
+        "off the road"
+       ],
+       "visual": {
+        "icons": [
+         "microphone",
+         "hourglass-done"
+        ],
+        "big": "90s",
+        "label": "Still singing past 90"
+       }
+      },
+      {
+       "en": "Fans are paying tribute to a voice that helped shape American pop music.",
+       "ko": "팬들은 미국 팝 음악의 틀을 만드는 데 한몫한 그의 목소리를 기리고 있습니다.",
+       "hl": [
+        "paying tribute to",
+        "helped shape"
+       ],
+       "visual": {
+        "icons": [
+         "clapping-hands",
+         "musical-notes"
+        ],
+        "label": "Remembering a legend"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "shoot to number one",
+       "match": "shot to number one",
+       "meaning": "(순위가) 단숨에 1위로 치솟다",
+       "note": "급상승을 나타내는 뉴스 표현. shoot to fame은 '벼락스타가 되다'.",
+       "examples": [
+        {
+         "en": "Her new single shot to number one in just two days.",
+         "ko": "그녀의 새 싱글은 단 이틀 만에 1위로 치솟았어요.",
+         "hl": [
+          "shot to number one"
+         ]
+        },
+        {
+         "en": "The app shot to number one on the download charts.",
+         "ko": "그 앱은 다운로드 순위 1위로 단숨에 올라섰어요.",
+         "hl": [
+          "shot to number one"
+         ]
+        },
+        {
+         "en": "If this song shoots to number one, I'll buy everyone dinner.",
+         "ko": "이 노래가 1위에 오르면 내가 다 저녁 살게.",
+         "hl": [
+          "shoots to number one"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "score a hit",
+       "match": "scored hits",
+       "meaning": "히트를 치다, 크게 성공하다",
+       "note": "score '득점하다'→'성공을 거두다'. 노래·영화·상품의 흥행에 쓴다.",
+       "examples": [
+        {
+         "en": "The bakery scored a hit with its new strawberry cake.",
+         "ko": "그 빵집은 새로 낸 딸기 케이크로 대박을 쳤어요.",
+         "hl": [
+          "scored a hit"
+         ]
+        },
+        {
+         "en": "Netflix scored another hit with the Korean drama.",
+         "ko": "넷플릭스는 그 한국 드라마로 또 한 번 히트를 쳤어요.",
+         "hl": [
+          "scored another hit"
+         ]
+        },
+        {
+         "en": "Your homemade kimchi scored a hit with my coworkers.",
+         "ko": "네가 만든 김치, 우리 회사 동료들한테 인기 폭발이었어.",
+         "hl": [
+          "scored a hit"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "hit Broadway",
+       "meaning": "브로드웨이 무대에 오르다(진출하다)",
+       "note": "hit = '~에 등장하다'. hit theaters(극장 개봉)도 같은 쓰임.",
+       "examples": [
+        {
+         "en": "The musical will hit Broadway next spring.",
+         "ko": "그 뮤지컬은 내년 봄 브로드웨이 무대에 올라요."
+        },
+        {
+         "en": "After years in small theaters, the play finally hit Broadway.",
+         "ko": "작은 극장을 몇 년 돌고 나서 그 연극은 마침내 브로드웨이에 진출했어요."
+        },
+        {
+         "en": "Her life story is set to hit Broadway as a musical.",
+         "ko": "그녀의 인생 이야기가 뮤지컬로 브로드웨이 무대에 오를 예정이에요."
+        }
+       ]
+      },
+      {
+       "phrase": "take in",
+       "match": "took in",
+       "meaning": "(돈을) 벌어들이다, 수입을 올리다",
+       "note": "흥행 수입·매출을 말하는 구어 표현. '받아들이다'의 뜻과 구분.",
+       "examples": [
+        {
+         "en": "The food truck takes in about $2,000 on a busy Saturday.",
+         "say": "The food truck takes in about two thousand dollars on a busy Saturday.",
+         "ko": "그 푸드트럭은 바쁜 토요일엔 2천 달러쯤 벌어요.",
+         "hl": [
+          "takes in"
+         ]
+        },
+        {
+         "en": "The movie took in $50 million in its first weekend.",
+         "say": "The movie took in fifty million dollars in its first weekend.",
+         "ko": "그 영화는 개봉 첫 주말에 5천만 달러를 벌어들였어요.",
+         "hl": [
+          "took in"
+         ]
+        },
+        {
+         "en": "How much did the school fair take in this year?",
+         "ko": "올해 학교 바자회 수익이 얼마나 됐어요?"
+        }
+       ]
+      },
+      {
+       "phrase": "well into one's 90s",
+       "match": "well into his 90s",
+       "meaning": "90대에 들어서도 한참, 90대가 훌쩍 넘도록",
+       "note": "well into the night(밤늦도록)처럼 시간에도 쓴다.",
+       "examples": [
+        {
+         "en": "My grandmother kept gardening well into her 90s.",
+         "say": "My grandmother kept gardening well into her nineties.",
+         "ko": "우리 할머니는 90대가 훌쩍 넘도록 텃밭을 가꾸셨어요.",
+         "hl": [
+          "well into her 90s"
+         ]
+        },
+        {
+         "en": "We talked well into the night.",
+         "ko": "우리는 밤늦도록 이야기를 나눴어요.",
+         "hl": [
+          "well into the night"
+         ]
+        },
+        {
+         "en": "The repairs could last well into next year.",
+         "ko": "수리는 내년까지 한참 이어질 수도 있어요.",
+         "hl": [
+          "well into next year"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "pay tribute to",
+       "match": "paying tribute to",
+       "meaning": "~에게 경의를 표하다, ~을 기리다",
+       "note": "추모 기사 단골 표현. Tributes poured in은 '추모가 쏟아졌다'.",
+       "examples": [
+        {
+         "en": "The team paid tribute to its former coach before the game.",
+         "ko": "팀은 경기 전에 전 감독을 기리는 시간을 가졌어요.",
+         "hl": [
+          "paid tribute to"
+         ]
+        },
+        {
+         "en": "The concert paid tribute to the music of the 1980s.",
+         "say": "The concert paid tribute to the music of the nineteen eighties.",
+         "ko": "그 콘서트는 1980년대 음악에 바치는 헌정 무대였어요.",
+         "hl": [
+          "paid tribute to"
+         ]
+        },
+        {
+         "en": "In her speech, she paid tribute to her parents.",
+         "ko": "그녀는 연설에서 부모님께 감사와 존경을 표했어요.",
+         "hl": [
+          "paid tribute to"
+         ]
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Frankie Valli, Four Seasons frontman with enduring falsetto, dies at 92 (AP via PBS NewsHour, Dec 21, 2026)",
+       "url": "https://www.pbs.org/newshour/arts/frankie-valli-four-seasons-frontman-with-enduring-falsetto-dies-at-92"
+      },
+      {
+       "title": "Frankie Valli's Cause of Death Revealed (TheWrap, Dec 21, 2026)",
+       "url": "https://www.thewrap.com/creative-content/music/frankie-valli-cause-of-death-revealed/"
+      }
+     ],
+     "video": "videos/2026-12-22-a.mp4",
+     "video_mb": 6.51,
+     "duration": 605.83,
+     "chapters": [
+      4.0,
+      68.9,
+      409.93,
+      468.27,
+      533.17
+     ],
+     "practice": [
+      71.5,
+      89.7,
+      109.0,
+      132.1,
+      151.2,
+      190.83,
+      215.13,
+      255.07,
+      295.73,
+      335.4,
+      373.83
+     ],
+     "exmarks": [
+      173.1,
+      237.13,
+      277.47,
+      316.73,
+      358.1,
+      392.03
+     ],
+     "audio": "videos/2026-12-22-a.m4a",
+     "audio_mb": 2.87
+    },
+    {
+     "id": "b",
+     "topic_ko": "기업·AI · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Trane Bets $6.75 Billion on Cooling AI Data Centers",
+     "headline_ko": "트레인, AI 데이터센터 냉각에 67억 5천만 달러 베팅…볼티모어 에어코일 인수",
+     "sentences": [
+      {
+       "en": "Trane Technologies is doubling down on the AI boom, agreeing to buy cooling specialist Baltimore Aircoil for $6.75 billion.",
+       "say": "Trane Technologies is doubling down on the AI boom, agreeing to buy cooling specialist Baltimore Aircoil for six point seven five billion dollars.",
+       "ko": "트레인 테크놀로지스가 AI 붐에 한층 더 크게 베팅합니다. 냉각 전문업체 볼티모어 에어코일을 67억 5천만 달러에 인수하기로 했습니다.",
+       "hl": [
+        "doubling down on"
+       ],
+       "visual": {
+        "icons": [
+         "handshake",
+         "snowflake"
+        ],
+        "big": "$6.75B",
+        "label": "Trane buys Baltimore Aircoil"
+       }
+      },
+      {
+       "en": "The heating and cooling giant is snapping up the Maryland firm from employee-owned manufacturer Amsted Industries.",
+       "ko": "냉난방 대기업 트레인은 직원 소유 제조업체인 암스테드 인더스트리스로부터 이 메릴랜드 회사를 사들입니다.",
+       "hl": [
+        "snapping up",
+        "employee-owned"
+       ],
+       "visual": {
+        "icons": [
+         "factory",
+         "busts-in-silhouette"
+        ],
+        "label": "Seller: Amsted Industries"
+       }
+      },
+      {
+       "en": "Baltimore Aircoil makes cooling towers and dry coolers, and its customers include the tech giants building huge data centers.",
+       "ko": "볼티모어 에어코일은 냉각탑과 건식 냉각기를 만드는데, 초대형 데이터센터를 짓는 빅테크 기업들이 고객입니다.",
+       "hl": [
+        "tech giants"
+       ],
+       "visual": {
+        "icons": [
+         "building-construction",
+         "desktop-computer"
+        ],
+        "label": "Cooling for data centers"
+       }
+      },
+      {
+       "en": "Data centers are expected to account for 61% of its sales this fiscal year, as revenue jumps about 50% to $1.8 billion.",
+       "say": "Data centers are expected to account for sixty-one percent of its sales this fiscal year, as revenue jumps about fifty percent to one point eight billion dollars.",
+       "ko": "이번 회계연도에는 매출의 61%가 데이터센터에서 나올 전망이며, 전체 매출은 약 50% 급증한 18억 달러에 이를 것으로 보입니다.",
+       "hl": [
+        "account for"
+       ],
+       "visual": {
+        "icons": [
+         "chart-increasing",
+         "desktop-computer"
+        ],
+        "big": "61%",
+        "label": "Sales from data centers"
+       }
+      },
+      {
+       "en": "That growth does not come cheap: after tax benefits, the price works out to about 16 times the unit's expected core earnings.",
+       "say": "That growth does not come cheap: after tax benefits, the price works out to about sixteen times the unit's expected core earnings.",
+       "ko": "그런 성장에는 그만한 값이 따릅니다. 세금 혜택을 반영하면 인수가는 이 회사의 예상 핵심 이익의 약 16배에 해당합니다.",
+       "hl": [
+        "does not come cheap",
+        "works out to"
+       ],
+       "visual": {
+        "icons": [
+         "money-with-wings",
+         "receipt"
+        ],
+        "big": "16x",
+        "label": "Price vs. core earnings"
+       }
+      },
+      {
+       "en": "Trane will use cash and fresh borrowing, and expects the deal to lift earnings per share in the first full year after closing.",
+       "ko": "트레인은 보유 현금과 신규 차입으로 자금을 마련하며, 인수 완료 후 첫 1년 안에 주당순이익이 늘어날 것으로 기대합니다.",
+       "hl": [
+        "fresh borrowing",
+        "earnings per share"
+       ],
+       "visual": {
+        "icons": [
+         "bank",
+         "chart-increasing"
+        ],
+        "label": "Cash plus new debt"
+       }
+      },
+      {
+       "en": "It is the latest in a string of acquisitions for Trane this year, including liquid-cooling specialist LiquidStack.",
+       "ko": "이번 인수는 액체 냉각 전문업체 리퀴드스택을 비롯해 트레인이 올해 잇따라 단행한 인수 행보의 연장선입니다.",
+       "hl": [
+        "a string of"
+       ],
+       "visual": {
+        "icons": [
+         "link",
+         "droplet"
+        ],
+        "label": "Trane's 2026 buying spree"
+       }
+      },
+      {
+       "en": "Rivals are jostling for position too, with Eaton and Ecolab each spending billions on cooling businesses since last year.",
+       "ko": "경쟁사들도 자리다툼에 뛰어들어, 이튼과 에코랩이 작년부터 냉각 사업 인수에 각각 수십억 달러를 쏟아부었습니다.",
+       "hl": [
+        "jostling for position"
+       ],
+       "visual": {
+        "icons": [
+         "boxing-glove",
+         "chess-pawn"
+        ],
+        "label": "Eaton and Ecolab move in"
+       }
+      },
+      {
+       "en": "The logic is simple: the more powerful AI chips become, the more heat they throw off, and the more cooling they need.",
+       "ko": "논리는 간단합니다. AI 칩이 강력해질수록 열을 더 많이 내뿜고, 그만큼 냉각도 더 많이 필요합니다.",
+       "hl": [
+        "throw off"
+       ],
+       "visual": {
+        "icons": [
+         "fire",
+         "thermometer"
+        ],
+        "label": "More power, more heat"
+       }
+      },
+      {
+       "en": "Pending regulatory approval, the deal should close by mid-2027, as Trane races to keep pace with the data center building boom.",
+       "say": "Pending regulatory approval, the deal should close by mid twenty twenty-seven, as Trane races to keep pace with the data center building boom.",
+       "ko": "규제 당국의 승인을 거쳐 인수는 2027년 중반까지 마무리될 예정이며, 트레인은 데이터센터 건설 붐에 뒤처지지 않으려 속도를 내고 있습니다.",
+       "hl": [
+        "Pending regulatory approval",
+        "keep pace with"
+       ],
+       "visual": {
+        "icons": [
+         "spiral-calendar",
+         "rocket"
+        ],
+        "big": "Mid-2027",
+        "label": "Expected closing"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "double down on",
+       "match": "doubling down on",
+       "meaning": "~에 (위험을 무릅쓰고) 더 크게 걸다, 더 밀어붙이다",
+       "note": "블랙잭에서 온 말. 기존 전략·주장을 한층 강화하는 뉘앙스.",
+       "examples": [
+        {
+         "en": "Despite the criticism, the company doubled down on its new strategy.",
+         "ko": "비판에도 불구하고 회사는 새 전략을 더 밀어붙였어요.",
+         "hl": [
+          "doubled down on"
+         ]
+        },
+        {
+         "en": "Instead of apologizing, he doubled down on his comments.",
+         "ko": "그는 사과하기는커녕 자기 발언을 더 강하게 고수했어요.",
+         "hl": [
+          "doubled down on"
+         ]
+        },
+        {
+         "en": "The coach is doubling down on young players this season.",
+         "ko": "감독은 이번 시즌 젊은 선수들에게 더 힘을 싣고 있어요.",
+         "hl": [
+          "doubling down on"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "snap up",
+       "match": "snapping up",
+       "meaning": "(기회를 놓치지 않고) 잽싸게 사들이다, 낚아채다",
+       "note": "구어적·기사체. 수동태 be snapped up은 '순식간에 동나다'.",
+       "examples": [
+        {
+         "en": "Shoppers snapped up the discounted TVs within an hour.",
+         "ko": "쇼핑객들이 할인 TV를 한 시간 만에 싹쓸이했어요.",
+         "hl": [
+          "snapped up"
+         ]
+        },
+        {
+         "en": "Big tech firms are snapping up AI startups.",
+         "ko": "빅테크 기업들이 AI 스타트업을 잇달아 사들이고 있어요.",
+         "hl": [
+          "snapping up"
+         ]
+        },
+        {
+         "en": "Tickets for the concert were snapped up in minutes.",
+         "ko": "콘서트 표가 몇 분 만에 동났어요.",
+         "hl": [
+          "snapped up"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "not come cheap",
+       "match": "does not come cheap",
+       "meaning": "싸게 얻을 수 없다, 큰 비용(대가)이 따르다",
+       "note": "기사체. '비싸다, 큰 대가가 따르다'를 에둘러 말하는 표현.",
+       "examples": [
+        {
+         "en": "A good lawyer doesn't come cheap.",
+         "ko": "실력 있는 변호사는 비싸요.",
+         "hl": [
+          "doesn't come cheap"
+         ]
+        },
+        {
+         "en": "Living in the city center does not come cheap.",
+         "ko": "도심에 사는 데는 만만치 않은 돈이 들어요.",
+         "hl": [
+          "does not come cheap"
+         ]
+        },
+        {
+         "en": "Her success didn't come cheap; she worked nights for years.",
+         "ko": "그녀의 성공은 거저 얻은 게 아니에요. 몇 년을 밤낮없이 일했죠.",
+         "hl": [
+          "didn't come cheap"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "work out to",
+       "match": "works out to",
+       "meaning": "(계산해 보면) ~이 되다, ~에 해당하다",
+       "note": "구어·기사체. 계산 결과를 말할 때. 영국에서는 work out at.",
+       "examples": [
+        {
+         "en": "The rent works out to about $40 a day.",
+         "say": "The rent works out to about forty dollars a day.",
+         "ko": "월세를 하루로 치면 약 40달러인 셈이에요.",
+         "hl": [
+          "works out to"
+         ]
+        },
+        {
+         "en": "If we split the bill four ways, it works out to $25 each.",
+         "say": "If we split the bill four ways, it works out to twenty-five dollars each.",
+         "ko": "계산서를 넷이 나누면 한 사람당 25달러예요.",
+         "hl": [
+          "works out to"
+         ]
+        },
+        {
+         "en": "His new salary works out to a 15% raise.",
+         "say": "His new salary works out to a fifteen percent raise.",
+         "ko": "그의 새 연봉은 15% 인상에 해당해요.",
+         "hl": [
+          "works out to"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "jostle for position",
+       "match": "jostling for position",
+       "meaning": "(유리한 자리를 차지하려고) 각축을 벌이다, 자리다툼하다",
+       "note": "기사체·비유적. 원래 '틈에서 밀치다'. 치열한 경쟁 묘사.",
+       "examples": [
+        {
+         "en": "Streaming services are jostling for position ahead of the holidays.",
+         "ko": "스트리밍 업체들이 연휴를 앞두고 치열한 자리다툼을 벌이고 있어요.",
+         "hl": [
+          "jostling for position"
+         ]
+        },
+        {
+         "en": "Photographers jostled for position near the red carpet.",
+         "ko": "사진기자들이 레드카펫 근처에서 좋은 자리를 잡으려고 밀치락달치락했어요.",
+         "hl": [
+          "jostled for position"
+         ]
+        },
+        {
+         "en": "Several executives are jostling for position to replace the retiring CEO.",
+         "ko": "여러 임원이 은퇴하는 CEO의 후임 자리를 놓고 각축을 벌이고 있어요.",
+         "hl": [
+          "jostling for position"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "throw off",
+       "meaning": "(열·빛·냄새 등을) 내뿜다, 발산하다",
+       "note": "give off보다 구어적. throw someone off(헷갈리게 하다)와 구분.",
+       "examples": [
+        {
+         "en": "This old heater throws off a lot of heat.",
+         "ko": "이 오래된 난로는 열을 엄청 내뿜어요.",
+         "hl": [
+          "throws off"
+         ]
+        },
+        {
+         "en": "The engine was throwing off a strange smell.",
+         "ko": "엔진에서 이상한 냄새가 나고 있었어요.",
+         "hl": [
+          "throwing off"
+         ]
+        },
+        {
+         "en": "A gaming laptop can throw off enough heat to warm your lap.",
+         "ko": "게임용 노트북은 무릎이 따뜻해질 만큼 열을 낼 수 있어요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Trane Technologies to Acquire Baltimore Aircoil Company (Trane press release and investor presentation, SEC Form 8-K, Dec 21, 2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      },
+      {
+       "title": "Trane Technologies agrees to acquire Baltimore Aircoil for $6.75 billion (Quartz, Dec 21, 2026)",
+       "url": "https://qz.com/trane-technologies-acquire-baltimore-aircoil-cooling-deal-122126"
+      },
+      {
+       "title": "Trane Tech's $6.75 Billion Acquisition Deal Targets Data Center Cooling Demand (Benzinga via Yahoo Finance, Dec 21, 2026)",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/trane-techs-6-75-billion-135505283.html"
+      }
+     ],
+     "video": "videos/2026-12-22-b.mp4",
+     "video_mb": 8.52,
+     "duration": 771.0,
+     "chapters": [
+      4.0,
+      92.73,
+      510.87,
+      586.0,
+      674.73
+     ],
+     "practice": [
+      95.33,
+      150.2,
+      196.13,
+      226.13,
+      262.23,
+      329.17,
+      357.27,
+      383.57,
+      434.07,
+      478.87
+     ],
+     "exmarks": [
+      130.03,
+      177.6,
+      292.23,
+      309.6,
+      411.97,
+      460.57
+     ],
+     "audio": "videos/2026-12-22-b.m4a",
+     "audio_mb": 3.93
+    }
+   ]
+  },
+  {
    "date": "2026-12-21",
    "weekday_ko": "월",
    "stories": [
