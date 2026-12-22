@@ -2,6 +2,727 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-23",
+   "weekday_ko": "수",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "과학·우주",
+     "voice": "af_bella",
+     "speed": 1.0,
+     "headline_en": "SpaceX Catches Both Halves of Starship for the First Time",
+     "headline_ko": "스페이스X, 스타십 '더블 캐치' 첫 성공…부스터·우주선 모두 회수",
+     "sentences": [
+      {
+       "en": "SpaceX has pulled off a first in spaceflight, catching both parts of its giant Starship rocket on one mission.",
+       "ko": "스페이스X가 우주 비행 역사상 처음 있는 일을 해냈습니다. 거대 로켓 스타십의 두 부분을 한 번의 비행에서 모두 붙잡아 회수한 것입니다.",
+       "hl": [
+        "pulled off"
+       ],
+       "visual": {
+        "icons": [
+         "rocket",
+         "check-mark-button"
+        ],
+        "label": "First-ever double catch"
+       }
+      },
+      {
+       "en": "The 16th test flight lifted off on Monday from the company's Starbase site in South Texas.",
+       "say": "The sixteenth test flight lifted off on Monday from the company's Starbase site in South Texas.",
+       "ko": "16번째 시험 비행은 월요일, 텍사스 남부에 있는 회사의 스타베이스 기지에서 이륙했습니다.",
+       "hl": [
+        "lifted off"
+       ],
+       "visual": {
+        "icons": [
+         "rocket",
+         "spiral-calendar"
+        ],
+        "big": "Flight 16",
+        "label": "Starbase, Texas · Monday"
+       }
+      },
+      {
+       "en": "Minutes later, the Super Heavy booster flew back and was grabbed by the launch tower's mechanical arms.",
+       "ko": "몇 분 뒤 1단 추진체인 슈퍼헤비 부스터가 되돌아왔고, 발사탑의 기계 팔이 이를 붙잡았습니다.",
+       "hl": [
+        "flew back",
+        "mechanical arms"
+       ],
+       "visual": {
+        "icons": [
+         "rocket",
+         "mechanical-arm"
+        ],
+        "label": "Booster caught by the tower"
+       }
+      },
+      {
+       "en": "The upper stage, called the ship, kept going and dropped off 24 new Starlink internet satellites.",
+       "say": "The upper stage, called the ship, kept going and dropped off twenty-four new Starlink internet satellites.",
+       "ko": "'십(ship)'이라고 부르는 2단 우주선은 비행을 이어가며 새 스타링크 인터넷 위성 24기를 궤도에 내려놓았습니다.",
+       "hl": [
+        "upper stage",
+        "dropped off"
+       ],
+       "visual": {
+        "icons": [
+         "satellite"
+        ],
+        "big": "24",
+        "label": "Starlink satellites deployed"
+       }
+      },
+      {
+       "en": "After more than 22 hours in orbit, it returned on Tuesday and was caught by the same tower.",
+       "say": "After more than twenty-two hours in orbit, it returned on Tuesday and was caught by the same tower.",
+       "ko": "우주선은 22시간 넘게 궤도를 돈 뒤 화요일에 돌아와 같은 발사탑에 붙잡혔습니다.",
+       "hl": [
+        "in orbit"
+       ],
+       "visual": {
+        "icons": [
+         "hourglass-done",
+         "globe-showing-americas"
+        ],
+        "big": "22+ hours",
+        "label": "Ship caught on Tuesday"
+       }
+      },
+      {
+       "en": "On the previous flight, SpaceX caught the ship but lost the booster in the Gulf of Mexico.",
+       "ko": "직전 비행에서 스페이스X는 우주선은 붙잡았지만 부스터는 멕시코만에서 잃었습니다.",
+       "hl": [
+        "the previous flight"
+       ],
+       "visual": {
+        "icons": [
+         "rocket",
+         "water-wave"
+        ],
+        "label": "Last time: booster lost at sea"
+       }
+      },
+      {
+       "en": "This time, both stages came home in one piece.",
+       "ko": "이번에는 두 단 모두 멀쩡하게 돌아왔습니다.",
+       "hl": [
+        "in one piece"
+       ],
+       "visual": {
+        "icons": [
+         "rocket",
+         "sparkles"
+        ],
+        "label": "Both stages recovered"
+       }
+      },
+      {
+       "en": "Elon Musk said both are in good shape and will fly again.",
+       "ko": "일론 머스크는 부스터와 우주선 모두 상태가 좋으며 다시 비행할 것이라고 말했습니다.",
+       "hl": [
+        "in good shape"
+       ],
+       "visual": {
+        "icons": [
+         "man-technologist",
+         "repeat-button"
+        ],
+        "label": "Ready to fly again"
+       }
+      },
+      {
+       "en": "Reusing rockets could slash launch costs, paving the way for flights that run more like airline service.",
+       "ko": "로켓을 재사용하면 발사 비용을 크게 줄일 수 있어, 항공편처럼 운영되는 우주 비행의 길이 열릴 수 있습니다.",
+       "hl": [
+        "slash launch costs",
+        "paving the way for"
+       ],
+       "visual": {
+        "icons": [
+         "money-with-wings",
+         "airplane"
+        ],
+        "label": "Cheaper, airline-style flights"
+       }
+      },
+      {
+       "en": "NASA is banking on Starship to help land astronauts on the moon, possibly as soon as 2028.",
+       "say": "NASA is banking on Starship to help land astronauts on the moon, possibly as soon as twenty twenty-eight.",
+       "ko": "NASA는 빠르면 2028년 우주비행사를 달에 착륙시키는 데 스타십이 힘을 보태 주기를 기대하고 있습니다.",
+       "hl": [
+        "banking on",
+        "as soon as"
+       ],
+       "visual": {
+        "icons": [
+         "full-moon",
+         "astronaut"
+        ],
+        "big": "2028",
+        "label": "Crewed moon landing goal"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "pull off",
+       "match": "pulled off",
+       "meaning": "(어려운 일을) 해내다, 성공시키다",
+       "note": "어렵거나 대담한 일을 성공시킬 때. pull it off 형태도 자주 씀.",
+       "examples": [
+        {
+         "en": "We pulled off a surprise party for Mom.",
+         "ko": "우리는 엄마를 위한 깜짝 파티를 성공적으로 해냈어요.",
+         "hl": [
+          "pulled off"
+         ]
+        },
+        {
+         "en": "I can't believe you pulled that off!",
+         "ko": "네가 그걸 해내다니 믿을 수가 없어!",
+         "hl": [
+          "pulled that off"
+         ]
+        },
+        {
+         "en": "Few teams can pull off a comeback like that.",
+         "ko": "그런 역전승을 해낼 수 있는 팀은 많지 않아요."
+        }
+       ]
+      },
+      {
+       "phrase": "drop off",
+       "match": "dropped off",
+       "meaning": "(사람·물건을) 내려주다, 갖다 놓다",
+       "note": "목적어가 대명사면 drop me off처럼 가운데에 넣음.",
+       "examples": [
+        {
+         "en": "Can you drop me off at the station?",
+         "ko": "역에 좀 내려줄 수 있어?",
+         "hl": [
+          "drop me off"
+         ]
+        },
+        {
+         "en": "I'll drop off the package on my way to work.",
+         "ko": "출근길에 소포를 맡기고 갈게요.",
+         "hl": [
+          "drop off"
+         ]
+        },
+        {
+         "en": "She drops the kids off at school every morning.",
+         "ko": "그녀는 매일 아침 아이들을 학교에 내려줘요.",
+         "hl": [
+          "drops the kids off"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "in one piece",
+       "meaning": "무사히, 멀쩡하게, 부서지지 않고",
+       "note": "다치거나 망가지지 않고 '무사히'. 구어에서 아주 흔함.",
+       "examples": [
+        {
+         "en": "The vase arrived in one piece, thank goodness.",
+         "ko": "다행히 꽃병이 깨지지 않고 도착했어요."
+        },
+        {
+         "en": "Text me when you get home in one piece.",
+         "ko": "무사히 집에 도착하면 문자 줘."
+        },
+        {
+         "en": "After that bumpy flight, I'm glad we landed in one piece.",
+         "ko": "그렇게 흔들린 비행 끝에 무사히 착륙해서 다행이에요."
+        }
+       ]
+      },
+      {
+       "phrase": "in good shape",
+       "meaning": "상태가 좋은, 건강한, 탄탄한",
+       "note": "사람(건강), 물건(상태), 회사(재무)에 두루 씀.",
+       "examples": [
+        {
+         "en": "My old car is still in good shape.",
+         "ko": "내 오래된 차는 아직 상태가 좋아요."
+        },
+        {
+         "en": "He jogs every day to stay in good shape.",
+         "ko": "그는 좋은 몸 상태를 유지하려고 매일 조깅해요."
+        },
+        {
+         "en": "The company is in good shape heading into next year.",
+         "ko": "그 회사는 내년을 앞두고 탄탄한 상태예요."
+        }
+       ]
+      },
+      {
+       "phrase": "pave the way for",
+       "match": "paving the way for",
+       "meaning": "~의 길을 열다, ~을 가능하게 하다",
+       "note": "뉴스 단골 표현. 뒤에 명사나 동명사(-ing)가 옴.",
+       "examples": [
+        {
+         "en": "The new law could pave the way for cheaper housing.",
+         "ko": "새 법은 더 저렴한 주택 공급의 길을 열 수 있어요."
+        },
+        {
+         "en": "Her success paved the way for other women in tech.",
+         "ko": "그녀의 성공은 IT 업계 다른 여성들에게 길을 터 주었어요.",
+         "hl": [
+          "paved the way for"
+         ]
+        },
+        {
+         "en": "This deal paves the way for a bigger partnership.",
+         "ko": "이번 거래는 더 큰 협력으로 가는 길을 열어 줘요.",
+         "hl": [
+          "paves the way for"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "bank on",
+       "match": "banking on",
+       "meaning": "~에 기대를 걸다, ~을 믿고 의지하다",
+       "note": "count on과 비슷하지만 '그것에 걸고 있다'는 뉘앙스가 강함.",
+       "examples": [
+        {
+         "en": "Don't bank on the weather staying nice.",
+         "ko": "날씨가 계속 좋을 거라고 믿지 마세요."
+        },
+        {
+         "en": "We're banking on a big holiday crowd this year.",
+         "ko": "올해는 연말 대목 손님이 많을 거라고 기대하고 있어요.",
+         "hl": [
+          "banking on"
+         ]
+        },
+        {
+         "en": "You can bank on her to finish on time.",
+         "ko": "그녀는 제시간에 끝낼 거라고 믿어도 돼요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability (AP via Scripps News, Dec 22, 2026)",
+       "url": "https://www.scrippsnews.com/science-and-tech/space/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability"
+      },
+      {
+       "title": "SpaceX makes history with first-ever double catch of Starship and Super Heavy booster (FOX Weather, Dec 22, 2026)",
+       "url": "https://www.foxweather.com/earth-space/spacex-makes-history-first-ever-double-catch-starship-super-heavy-booster"
+      },
+      {
+       "title": "SpaceX completes first-ever double catch of Starship and Booster (Teslarati, Dec 22, 2026)",
+       "url": "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/"
+      }
+     ],
+     "video": "videos/2026-12-23-a.mp4",
+     "video_mb": 6.38,
+     "duration": 584.67,
+     "chapters": [
+      4.0,
+      67.6,
+      392.27,
+      449.97,
+      513.57
+     ],
+     "practice": [
+      70.2,
+      111.33,
+      134.33,
+      159.03,
+      199.1,
+      222.8,
+      244.2,
+      276.33,
+      309.17,
+      351.1
+     ],
+     "exmarks": [
+      96.0,
+      183.43,
+      258.8,
+      292.73,
+      333.77,
+      376.5
+     ],
+     "audio": "videos/2026-12-23-a.m4a",
+     "audio_mb": 2.77
+    },
+    {
+     "id": "b",
+     "topic_ko": "반도체·증시 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Chip Stocks Slide as Congress Tightens China Export Curbs",
+     "headline_ko": "美 의회, 대중국 AI 칩 수출 통제 법안 만장일치 통과…반도체주 급락",
+     "sentences": [
+      {
+       "en": "Chip stocks took a beating on Tuesday after sweeping curbs on technology exports to China sailed through Congress.",
+       "ko": "대중국 기술 수출을 폭넓게 제한하는 새 법안이 의회를 순조롭게 통과하자, 화요일 반도체주가 큰 타격을 입었습니다.",
+       "hl": [
+        "took a beating",
+        "sailed through"
+       ],
+       "visual": {
+        "icons": [
+         "chart-decreasing",
+         "classical-building"
+        ],
+        "label": "Chip stocks slide"
+       }
+      },
+      {
+       "en": "The House passed the package 331 to 0 on Monday, a day after the Senate cleared it unanimously.",
+       "say": "The House passed the package three hundred thirty-one to nothing on Monday, a day after the Senate cleared it unanimously.",
+       "ko": "하원은 월요일 이 법안 패키지를 찬성 331표, 반대 0표로 통과시켰습니다. 상원이 만장일치로 처리한 지 하루 만입니다.",
+       "hl": [
+        "cleared it unanimously"
+       ],
+       "visual": {
+        "icons": [
+         "classical-building",
+         "ballot-box-with-ballot"
+        ],
+        "big": "331-0",
+        "label": "House vote on Monday"
+       }
+      },
+      {
+       "en": "The bill, now headed to President Trump's desk, would let lawmakers review and block licenses for advanced AI chips bound for China.",
+       "ko": "이제 트럼프 대통령의 서명만 남은 이 법안은, 중국으로 향하는 첨단 AI 칩의 수출 허가를 의회가 심사하고 막을 수 있게 합니다.",
+       "hl": [
+        "headed to President Trump's desk",
+        "bound for"
+       ],
+       "visual": {
+        "icons": [
+         "scroll",
+         "locked"
+        ],
+        "label": "Congress can block licenses"
+       }
+      },
+      {
+       "en": "It would also require chips to carry location tracking to deter smuggling, and press allies to curb chipmaking equipment sales to China.",
+       "ko": "또 밀수를 막기 위해 칩에 위치 추적 기능을 넣도록 하고, 동맹국들에도 대중국 반도체 장비 판매를 제한하라고 압박합니다.",
+       "hl": [
+        "deter smuggling",
+        "press allies"
+       ],
+       "visual": {
+        "icons": [
+         "satellite-antenna",
+         "globe-showing-asia-australia"
+        ],
+        "label": "Chip tracking + allied curbs"
+       }
+      },
+      {
+       "en": "The prospect of tighter rules spooked investors, sending the Philadelphia Semiconductor Index down as much as 6% at one point.",
+       "say": "The prospect of tighter rules spooked investors, sending the Philadelphia Semiconductor Index down as much as six percent at one point.",
+       "ko": "규제가 강화될 것이라는 전망에 투자자들이 불안에 휩싸이면서, 필라델피아 반도체 지수는 한때 6%까지 떨어졌습니다.",
+       "hl": [
+        "spooked investors",
+        "at one point"
+       ],
+       "visual": {
+        "icons": [
+         "chart-decreasing"
+        ],
+        "big": "-6%",
+        "label": "Chip index at its low"
+       }
+      },
+      {
+       "en": "AMD lost more than 6% and Nvidia about 4%, putting the tech-heavy Nasdaq on course to snap a four-day winning streak.",
+       "say": "A M D lost more than six percent and Nvidia about four percent, putting the tech-heavy Nasdaq on course to snap a four-day winning streak.",
+       "ko": "AMD는 6% 넘게, 엔비디아는 4% 안팎 떨어졌고, 기술주 중심의 나스닥은 4거래일 연속 상승 행진을 멈출 기세였습니다.",
+       "hl": [
+        "tech-heavy",
+        "snap a four-day winning streak"
+       ],
+       "visual": {
+        "icons": [
+         "chart-decreasing",
+         "desktop-computer"
+        ],
+        "big": "AMD -6%",
+        "label": "Nvidia down about 4%"
+       }
+      },
+      {
+       "en": "One analyst warned the rules could shrink the market for America's pick-and-shovel suppliers, which sell the tools behind the AI boom.",
+       "ko": "한 애널리스트는 이번 규제가 AI 붐을 떠받치는 장비를 파는 미국의 이른바 '곡괭이와 삽' 공급업체들의 시장을 줄일 수 있다고 경고했습니다.",
+       "hl": [
+        "pick-and-shovel"
+       ],
+       "visual": {
+        "icons": [
+         "hammer-and-pick",
+         "money-bag"
+        ],
+        "label": "Pick-and-shovel suppliers"
+       }
+      },
+      {
+       "en": "The jitters had already rippled across Asia, where heavyweights like SK Hynix dragged down South Korea's Kospi.",
+       "ko": "불안감은 이미 아시아로 번져, SK하이닉스 같은 대형주들이 한국 코스피를 끌어내렸습니다.",
+       "hl": [
+        "rippled across",
+        "dragged down"
+       ],
+       "visual": {
+        "icons": [
+         "globe-showing-asia-australia",
+         "chart-decreasing"
+        ],
+        "label": "Kospi pulled lower"
+       }
+      },
+      {
+       "en": "Beijing, for its part, has vowed countermeasures, raising the risk of a fresh round of tit-for-tat trade moves.",
+       "ko": "중국은 중국대로 대응 조치를 예고해, 보복이 보복을 부르는 새로운 무역 공방이 벌어질 위험이 커졌습니다.",
+       "hl": [
+        "for its part",
+        "tit-for-tat"
+       ],
+       "visual": {
+        "icons": [
+         "crossed-swords",
+         "vs-button"
+        ],
+        "label": "China vows countermeasures"
+       }
+      },
+      {
+       "en": "Investors are bracing for more turbulence, and one Wells Fargo strategist expects regulatory pressure to weigh on the sector through early next year.",
+       "ko": "투자자들은 추가 변동성에 대비하고 있으며, 웰스파고의 한 전략가는 규제 압박이 내년 초까지 업종을 짓누를 것으로 내다봤습니다.",
+       "hl": [
+        "bracing for",
+        "weigh on"
+       ],
+       "visual": {
+        "icons": [
+         "warning",
+         "spiral-calendar"
+        ],
+        "label": "Pressure into the new year"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "take a beating",
+       "match": "took a beating",
+       "meaning": "큰 타격을 입다, 호되게 당하다",
+       "note": "구어적·비유적. 주가·평판·물건이 크게 상할 때.",
+       "examples": [
+        {
+         "en": "My phone took a beating when I dropped it.",
+         "ko": "떨어뜨렸더니 내 폰이 많이 망가졌어요.",
+         "hl": [
+          "took a beating"
+         ]
+        },
+        {
+         "en": "Travel stocks took a beating after the storm.",
+         "ko": "폭풍 이후 여행주가 크게 얻어맞았어요.",
+         "hl": [
+          "took a beating"
+         ]
+        },
+        {
+         "en": "Our team took a beating in last night's game.",
+         "ko": "우리 팀은 어젯밤 경기에서 완패했어요.",
+         "hl": [
+          "took a beating"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "sail through",
+       "match": "sailed through",
+       "meaning": "(시험·심사·표결 등을) 거침없이 통과하다",
+       "note": "구어적·비유적. 순풍에 돛 단 듯 막힘없이 통과하는 느낌.",
+       "examples": [
+        {
+         "en": "She sailed through her driving test.",
+         "ko": "그녀는 운전면허 시험을 가뿐히 통과했어요.",
+         "hl": [
+          "sailed through"
+         ]
+        },
+        {
+         "en": "The proposal sailed through the board meeting.",
+         "ko": "그 제안은 이사회를 순조롭게 통과했어요.",
+         "hl": [
+          "sailed through"
+         ]
+        },
+        {
+         "en": "Don't worry, you'll sail through the interview.",
+         "ko": "걱정 마, 면접은 무난히 통과할 거야."
+        }
+       ]
+      },
+      {
+       "phrase": "spook",
+       "match": "spooked",
+       "meaning": "겁먹게 하다, 불안하게 만들다",
+       "note": "시장 기사 단골. spooked investors/markets 형태로 자주 씀.",
+       "examples": [
+        {
+         "en": "The loud noise spooked the horses.",
+         "ko": "큰 소리에 말들이 놀랐어요.",
+         "hl": [
+          "spooked"
+         ]
+        },
+        {
+         "en": "Weak job numbers spooked the market.",
+         "ko": "부진한 고용 지표가 시장을 불안하게 했어요.",
+         "hl": [
+          "spooked"
+         ]
+        },
+        {
+         "en": "Don't let one bad review spook you.",
+         "ko": "나쁜 리뷰 하나에 겁먹지 마."
+        }
+       ]
+      },
+      {
+       "phrase": "snap a winning streak",
+       "match": "snap a four-day winning streak",
+       "meaning": "연승(연속 상승) 행진을 끊다",
+       "note": "기사체. snap=뚝 끊다. 반대는 extend a streak.",
+       "examples": [
+        {
+         "en": "The loss snapped their 10-game winning streak.",
+         "say": "The loss snapped their ten-game winning streak.",
+         "ko": "그 패배로 그들의 10연승 행진이 끊겼어요.",
+         "hl": [
+          "snapped their 10-game winning streak"
+         ]
+        },
+        {
+         "en": "Stocks snapped a three-day winning streak on Friday.",
+         "ko": "주식시장은 금요일 3거래일 연속 상승을 멈췄어요.",
+         "hl": [
+          "snapped a three-day winning streak"
+         ]
+        },
+        {
+         "en": "We can't let them snap our winning streak.",
+         "ko": "우리 연승 행진이 끊기게 둘 순 없어.",
+         "hl": [
+          "snap our winning streak"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "pick-and-shovel",
+       "meaning": "(붐 속에서) 장비·인프라를 대는, '곡괭이와 삽' 격인",
+       "note": "골드러시 때 금보다 도구 판 사람이 벌었다는 비유. 투자 용어.",
+       "examples": [
+        {
+         "en": "Chipmakers are the pick-and-shovel play of the AI boom.",
+         "ko": "반도체 업체들은 AI 붐의 '곡괭이와 삽' 투자처예요."
+        },
+        {
+         "en": "He prefers pick-and-shovel stocks to flashy startups.",
+         "ko": "그는 화려한 스타트업보다 '곡괭이와 삽' 종목을 선호해요."
+        },
+        {
+         "en": "In a gold rush, pick-and-shovel sellers often win.",
+         "ko": "골드러시에선 곡괭이와 삽을 파는 쪽이 이기는 경우가 많아요."
+        }
+       ]
+      },
+      {
+       "phrase": "tit-for-tat",
+       "meaning": "맞대응의, 보복을 주고받는",
+       "note": "명사·형용사로 씀. tit-for-tat tariffs(맞불 관세) 등.",
+       "examples": [
+        {
+         "en": "The two countries are locked in a tit-for-tat tariff war.",
+         "ko": "두 나라는 맞불 관세 전쟁에 휘말려 있어요."
+        },
+        {
+         "en": "Their tit-for-tat insults went on for weeks.",
+         "ko": "그들이 주고받은 막말은 몇 주나 이어졌어요."
+        },
+        {
+         "en": "Let's stop this tit-for-tat and just talk.",
+         "ko": "이런 맞대응은 그만하고 그냥 대화하자."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Chip stocks sink 5.6% as export bill nears Trump; AMD and Lam drop 7% (MLQ.ai, Dec 22, 2026)",
+       "url": "https://mlq.ai/news/chip-stocks-sink-56-as-export-bill-nears-trump-amd-and-lam-drop-7/"
+      },
+      {
+       "title": "Nasdaq Composite retreats on chip stock sell-off amid US export control legislation (Dimsum Daily, Dec 22, 2026)",
+       "url": "https://www.dimsumdaily.hk/nasdaq-composite-retreats-on-chip-stock-sell-off-amid-us-export-control-legislation/"
+      },
+      {
+       "title": "S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters (Reuters via Investing.com, Dec 22, 2026)",
+       "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-futures-slip-as-chip-exportcontrol-bill-rekindles-ai-jitters-5099842"
+      },
+      {
+       "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations (AP via WPXI, Dec 20, 2026)",
+       "url": "https://www.wpxi.com/news/business/congress-rushes/CMQKKBOUDA2GRDY3FDPW526X6Y/"
+      }
+     ],
+     "video": "videos/2026-12-23-b.mp4",
+     "video_mb": 8.08,
+     "duration": 740.23,
+     "chapters": [
+      4.0,
+      90.03,
+      488.17,
+      560.63,
+      646.67
+     ],
+     "practice": [
+      92.63,
+      152.77,
+      178.57,
+      209.87,
+      241.07,
+      286.9,
+      335.93,
+      385.13,
+      411.63,
+      455.27
+     ],
+     "exmarks": [
+      119.23,
+      136.43,
+      270.97,
+      318.6,
+      365.83,
+      437.23
+     ],
+     "audio": "videos/2026-12-23-b.m4a",
+     "audio_mb": 3.73
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "weekday_ko": "화",
    "stories": [
