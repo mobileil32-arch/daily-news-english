@@ -2,6 +2,749 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-24",
+   "weekday_ko": "목",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "문화·크리스마스",
+     "voice": "af_heart",
+     "speed": 1.0,
+     "headline_en": "NORAD Gears Up to Track Santa for the 71st Year",
+     "headline_ko": "NORAD, 올해로 71년째 '산타 추적' 나선다",
+     "sentences": [
+      {
+       "en": "For the 71st year, a joint U.S.-Canadian military command is gearing up to track Santa Claus on Christmas Eve.",
+       "say": "For the seventy-first year, a joint U.S. Canadian military command is gearing up to track Santa Claus on Christmas Eve.",
+       "ko": "미국과 캐나다의 연합 군사령부가 올해로 71년째, 크리스마스이브에 산타클로스를 추적할 채비에 나섰습니다.",
+       "hl": [
+        "gearing up"
+       ],
+       "visual": {
+        "icons": [
+         "santa-claus",
+         "satellite-antenna"
+        ],
+        "big": "71st year",
+        "label": "Tracking Santa, Christmas Eve"
+       }
+      },
+      {
+       "en": "NORAD normally keeps watch over North American skies, scanning for missiles and enemy aircraft.",
+       "ko": "북미항공우주방위사령부(NORAD)는 평소 북미 하늘을 지키며 미사일과 적 항공기를 감시합니다.",
+       "hl": [
+        "keeps watch over"
+       ],
+       "visual": {
+        "icons": [
+         "shield",
+         "airplane"
+        ],
+        "label": "Guarding North American skies"
+       }
+      },
+      {
+       "en": "But every December 24, it also follows Santa's sleigh as he makes his way around the globe.",
+       "say": "But every December twenty-fourth, it also follows Santa's sleigh as he makes his way around the globe.",
+       "ko": "하지만 매년 12월 24일에는 산타의 썰매가 전 세계를 도는 여정도 함께 따라갑니다.",
+       "hl": [
+        "makes his way"
+       ],
+       "visual": {
+        "icons": [
+         "sled",
+         "globe-showing-americas"
+        ],
+        "big": "Dec. 24",
+        "label": "Following Santa's sleigh"
+       }
+      },
+      {
+       "en": "The tradition dates back to 1955, when a child misdialed a number from a newspaper ad, hoping to reach Santa.",
+       "say": "The tradition dates back to nineteen fifty-five, when a child misdialed a number from a newspaper ad, hoping to reach Santa.",
+       "ko": "이 전통은 1955년으로 거슬러 올라갑니다. 한 아이가 산타와 통화하고 싶어 신문 광고에 실린 번호로 전화를 걸다가 번호를 잘못 눌렀습니다.",
+       "hl": [
+        "dates back to",
+        "misdialed"
+       ],
+       "visual": {
+        "icons": [
+         "newspaper",
+         "telephone"
+        ],
+        "big": "1955",
+        "label": "A wrong number started it all"
+       }
+      },
+      {
+       "en": "The call went to a military command center instead, and the colonel on duty decided to play along.",
+       "ko": "전화는 엉뚱하게도 군 지휘 센터로 연결됐고, 당직 중이던 대령은 아이에게 장단을 맞춰 주기로 했습니다.",
+       "hl": [
+        "on duty",
+        "play along"
+       ],
+       "visual": {
+        "icons": [
+         "military-medal",
+         "telephone-receiver"
+        ],
+        "label": "The colonel played along"
+       }
+      },
+      {
+       "en": "Today, more than 1,000 volunteers take calls from kids at Peterson Space Force Base in Colorado.",
+       "say": "Today, more than one thousand volunteers take calls from kids at Peterson Space Force Base in Colorado.",
+       "ko": "오늘날에는 1,000명이 넘는 자원봉사자들이 콜로라도주 피터슨 우주군 기지에서 아이들의 전화를 받습니다.",
+       "hl": [
+        "take calls"
+       ],
+       "visual": {
+        "icons": [
+         "telephone-receiver",
+         "raising-hands"
+        ],
+        "big": "1,000+",
+        "label": "Volunteers in Colorado"
+       }
+      },
+      {
+       "en": "Last year, they fielded nearly 440,000 calls, and the tracking website racked up about 20 million views.",
+       "say": "Last year, they fielded nearly four hundred forty thousand calls, and the tracking website racked up about twenty million views.",
+       "ko": "지난해 이들은 44만 통 가까운 전화를 받았고, 추적 웹사이트는 약 2,000만 회의 조회 수를 기록했습니다.",
+       "hl": [
+        "fielded",
+        "racked up"
+       ],
+       "visual": {
+        "icons": [
+         "telephone",
+         "laptop"
+        ],
+        "big": "440,000 calls",
+        "label": "Plus 20 million web views"
+       }
+      },
+      {
+       "en": "NORAD says, with a wink, its satellites can pick up the heat from Rudolph's glowing red nose.",
+       "ko": "NORAD는 짐짓 진지한 척, 자신들의 위성이 루돌프의 빛나는 빨간 코에서 나오는 열을 잡아낼 수 있다고 말합니다.",
+       "hl": [
+        "with a wink",
+        "pick up"
+       ],
+       "visual": {
+        "icons": [
+         "deer",
+         "satellite"
+        ],
+        "label": "Tracking Rudolph's red nose"
+       }
+      },
+      {
+       "en": "Fighter jets even fly up to greet Santa once he enters North American airspace.",
+       "ko": "산타가 북미 영공에 들어서면 전투기들이 날아올라 맞이하기까지 합니다.",
+       "hl": [
+        "airspace"
+       ],
+       "visual": {
+        "icons": [
+         "airplane",
+         "santa-claus"
+        ],
+        "label": "Fighter jets say hello"
+       }
+      },
+      {
+       "en": "Families can keep tabs on his trip through the website, available in nine languages, or the NORAD app.",
+       "ko": "가족들은 9개 언어로 제공되는 웹사이트나 NORAD 앱으로 산타의 여정을 계속 지켜볼 수 있습니다.",
+       "hl": [
+        "keep tabs on"
+       ],
+       "visual": {
+        "icons": [
+         "mobile-phone",
+         "world-map"
+        ],
+        "big": "9 languages",
+        "label": "Website and app"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "gear up",
+       "match": "gearing up",
+       "meaning": "채비하다, 준비를 갖추다",
+       "note": "행사·시즌·경쟁을 앞두고 '채비하다'. gear up for + 명사 형태로 자주 씀.",
+       "examples": [
+        {
+         "en": "Stores are gearing up for the holiday rush.",
+         "ko": "상점들이 연말 대목을 앞두고 채비를 하고 있어요.",
+         "hl": [
+          "gearing up"
+         ]
+        },
+        {
+         "en": "We're gearing up for our son's first school play.",
+         "ko": "우리는 아들의 첫 학예회를 준비하고 있어요.",
+         "hl": [
+          "gearing up"
+         ]
+        },
+        {
+         "en": "Time to gear up — the game starts in an hour.",
+         "ko": "준비하자, 경기가 한 시간 뒤에 시작해."
+        }
+       ]
+      },
+      {
+       "phrase": "keep watch over",
+       "match": "keeps watch over",
+       "meaning": "~을 지켜보다, 지키다, 감시하다",
+       "note": "보호·경계의 뜻으로 '지켜보다'. keep an eye on보다 조금 더 격식 있는 느낌.",
+       "examples": [
+        {
+         "en": "A lifeguard keeps watch over the pool all day.",
+         "ko": "안전요원이 하루 종일 수영장을 지켜봐요.",
+         "hl": [
+          "keeps watch over"
+         ]
+        },
+        {
+         "en": "Could you keep watch over my bag for a minute?",
+         "ko": "잠깐만 제 가방 좀 봐 주실래요?"
+        },
+        {
+         "en": "Grandma kept watch over the kids while we cooked.",
+         "ko": "우리가 요리하는 동안 할머니가 아이들을 봐 주셨어요.",
+         "hl": [
+          "kept watch over"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "play along",
+       "meaning": "(농담·장난·계획에) 장단을 맞춰 주다",
+       "note": "상대의 농담이나 연기에 일부러 맞춰 줄 때. play along with + 사람/것.",
+       "examples": [
+        {
+         "en": "He knew it was a joke, but he played along.",
+         "ko": "그는 그게 농담인 줄 알았지만 장단을 맞춰 줬어요.",
+         "hl": [
+          "played along"
+         ]
+        },
+        {
+         "en": "Just play along — it's a surprise for Dad.",
+         "ko": "그냥 맞춰 줘, 아빠를 위한 깜짝 이벤트야."
+        },
+        {
+         "en": "The kids loved it when the teacher played along with their game.",
+         "ko": "선생님이 놀이에 장단을 맞춰 주자 아이들이 무척 좋아했어요.",
+         "hl": [
+          "played along with"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "rack up",
+       "match": "racked up",
+       "meaning": "(점수·수치·비용 등을) 쌓다, 기록하다",
+       "note": "숫자가 차곡차곡 쌓일 때. 조회 수·점수·승리·요금 등에 두루 쓰는 구어적 표현.",
+       "examples": [
+        {
+         "en": "Her video racked up a million views in a week.",
+         "ko": "그녀의 영상은 일주일 만에 조회 수 100만 회를 기록했어요.",
+         "hl": [
+          "racked up"
+         ]
+        },
+        {
+         "en": "We racked up a huge phone bill on vacation.",
+         "ko": "휴가 중에 전화 요금이 엄청나게 나왔어요.",
+         "hl": [
+          "racked up"
+         ]
+        },
+        {
+         "en": "The team has racked up five wins in a row.",
+         "ko": "그 팀은 5연승을 쌓았어요.",
+         "hl": [
+          "racked up"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "with a wink",
+       "meaning": "장난스럽게, 농담조로",
+       "note": "진지한 척하지만 농담임을 슬쩍 알릴 때. tongue-in-cheek과 비슷한 느낌.",
+       "examples": [
+        {
+         "en": "\"I never eat dessert,\" she said with a wink.",
+         "ko": "\"난 디저트 절대 안 먹어.\" 그녀가 장난스럽게 말했어요."
+        },
+        {
+         "en": "The ad promises, with a wink, that this coffee can cure Mondays.",
+         "ko": "그 광고는 이 커피가 월요병도 고쳐 준다고 장난스럽게 약속해요."
+        },
+        {
+         "en": "He told the kids, with a wink, that the cookies were for Santa only.",
+         "ko": "그는 아이들에게 쿠키는 산타만 먹는 거라고 장난스럽게 말했어요."
+        }
+       ]
+      },
+      {
+       "phrase": "keep tabs on",
+       "meaning": "~을 계속 지켜보다, 동향을 놓치지 않다",
+       "note": "구어적. 사람·상황·물건의 위치나 변화를 꾸준히 확인할 때.",
+       "examples": [
+        {
+         "en": "I use an app to keep tabs on my spending.",
+         "ko": "저는 지출을 꾸준히 확인하려고 앱을 써요."
+        },
+        {
+         "en": "Parents like to keep tabs on where their kids are.",
+         "ko": "부모들은 아이들이 어디 있는지 늘 확인하고 싶어 해요."
+        },
+        {
+         "en": "She keeps tabs on the weather before every golf round.",
+         "ko": "그녀는 골프 라운드 전마다 날씨를 꼼꼼히 챙겨 봐요.",
+         "hl": [
+          "keeps tabs on"
+         ]
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Where in the world is Jolly Saint Nick? A joint military operation in Colorado can tell you (AP via Colorado Public Radio, Dec 22, 2026)",
+       "url": "https://www.cpr.org/2026/12/22/where-is-santa-norad-tracker/"
+      },
+      {
+       "title": "NORAD continues decades-long tradition of tracking Santa's trip around the world (6abc Philadelphia, Dec 23, 2026)",
+       "url": "https://6abc.com/post/norad-continues-decades-long-tradition-tracking-santas-trip-around-world/20161546/"
+      },
+      {
+       "title": "NORAD is ready to track Santa's Christmas Eve journey for 71st year (Stars and Stripes, Dec 1, 2026)",
+       "url": "https://www.stripes.com/branches/air_force/2026-12-01/norad-tracks-santa-journey-website-23632046.html"
+      }
+     ],
+     "video": "videos/2026-12-24-a.mp4",
+     "video_mb": 7.01,
+     "duration": 639.43,
+     "chapters": [
+      4.0,
+      75.1,
+      426.27,
+      489.77,
+      560.87
+     ],
+     "practice": [
+      77.7,
+      122.77,
+      162.47,
+      185.27,
+      213.47,
+      252.8,
+      279.3,
+      322.53,
+      364.2,
+      385.2
+     ],
+     "exmarks": [
+      106.6,
+      145.87,
+      235.77,
+      306.2,
+      345.03,
+      409.4
+     ],
+     "audio": "videos/2026-12-24-a.m4a",
+     "audio_mb": 3.11
+    },
+    {
+     "id": "b",
+     "topic_ko": "경제·물가 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Core Inflation Hits 3-Year High, Fueling Fed Hike Bets",
+     "headline_ko": "美 근원 PCE 물가 3.4%로 3년 만에 최고…연준 추가 인상 베팅 커져",
+     "sentences": [
+      {
+       "en": "The Federal Reserve's favorite inflation gauge ran a touch hotter than expected on Wednesday, firming up bets on further rate hikes in the new year.",
+       "ko": "연준이 가장 중시하는 물가 지표가 수요일 예상보다 약간 더 뜨겁게 나오면서, 새해 추가 금리 인상 베팅에 더욱 힘이 실렸습니다.",
+       "hl": [
+        "ran a touch hotter",
+        "firming up bets"
+       ],
+       "visual": {
+        "icons": [
+         "thermometer",
+         "classical-building"
+        ],
+        "label": "Fed's inflation gauge runs hot"
+       }
+      },
+      {
+       "en": "Prices rose 3.8% from a year earlier in November, a hair below October's pace but a far cry from the Fed's 2% target.",
+       "say": "Prices rose three point eight percent from a year earlier in November, a hair below October's pace but a far cry from the Fed's two percent target.",
+       "ko": "11월 물가는 1년 전보다 3.8% 올라 10월보다 아주 조금 낮았지만, 연준의 목표치 2%와는 거리가 한참 멉니다.",
+       "hl": [
+        "a hair below",
+        "a far cry from"
+       ],
+       "visual": {
+        "icons": [
+         "chart-increasing",
+         "bullseye"
+        ],
+        "big": "3.8%",
+        "label": "vs. the Fed's 2% target"
+       }
+      },
+      {
+       "en": "Stripping out volatile food and energy, core prices climbed 3.4%, the steepest annual rise in three years.",
+       "say": "Stripping out volatile food and energy, core prices climbed three point four percent, the steepest annual rise in three years.",
+       "ko": "변동성이 큰 식품과 에너지를 빼고 본 근원 물가는 3.4% 올라, 3년 만에 가장 가파른 연간 상승률을 기록했습니다.",
+       "hl": [
+        "Stripping out",
+        "core prices"
+       ],
+       "visual": {
+        "icons": [
+         "shopping-cart",
+         "chart-increasing"
+        ],
+        "big": "3.4%",
+        "label": "Core inflation, a 3-year high"
+       }
+      },
+      {
+       "en": "Only a sharp drop in gasoline prices held the monthly increase to a modest 0.1%.",
+       "say": "Only a sharp drop in gasoline prices held the monthly increase to a modest zero point one percent.",
+       "ko": "휘발유 가격이 급락한 덕분에 그나마 월간 상승률이 0.1%로 억제됐습니다.",
+       "hl": [
+        "a sharp drop"
+       ],
+       "visual": {
+        "icons": [
+         "fuel-pump",
+         "chart-decreasing"
+        ],
+        "big": "+0.1%",
+        "label": "Cheaper gas tamed the month"
+       }
+      },
+      {
+       "en": "Yet consumers showed little sign of pulling back, lifting their spending 0.4% even as income growth cooled.",
+       "say": "Yet consumers showed little sign of pulling back, lifting their spending zero point four percent even as income growth cooled.",
+       "ko": "그런데도 소비자들은 지갑을 닫을 기미를 거의 보이지 않았습니다. 소득 증가세가 식었는데도 지출을 0.4% 늘렸습니다.",
+       "hl": [
+        "showed little sign of",
+        "pulling back"
+       ],
+       "visual": {
+        "icons": [
+         "shopping-bags",
+         "money-with-wings"
+        ],
+        "big": "+0.4%",
+        "label": "Consumer spending, November"
+       }
+      },
+      {
+       "en": "Separate figures confirmed the economy grew at a blistering 4.3% pace in the third quarter, powered by an AI-fueled investment boom.",
+       "say": "Separate figures confirmed the economy grew at a blistering four point three percent pace in the third quarter, powered by an AI-fueled investment boom.",
+       "ko": "별도로 나온 지표에서는 3분기 미국 경제가 AI발 투자 붐에 힘입어 연율 4.3%라는 맹렬한 속도로 성장한 것이 확인됐습니다.",
+       "hl": [
+        "blistering",
+        "powered by"
+       ],
+       "visual": {
+        "icons": [
+         "rocket",
+         "robot"
+        ],
+        "big": "4.3%",
+        "label": "Q3 GDP growth, annualized"
+       }
+      },
+      {
+       "en": "That mix of red-hot growth and sticky prices leaves the Fed little room to ease up after two hikes this year.",
+       "ko": "이처럼 과열된 성장과 잘 떨어지지 않는 물가가 겹치면서, 올해 이미 두 차례 금리를 올린 연준이 고삐를 늦출 여지는 거의 없습니다.",
+       "hl": [
+        "sticky prices",
+        "little room to ease up"
+       ],
+       "visual": {
+        "icons": [
+         "classical-building",
+         "fire"
+        ],
+        "big": "2 hikes",
+        "label": "Fed rate increases this year"
+       }
+      },
+      {
+       "en": "Traders now see an 85% chance of another increase in January, while the 10-year Treasury yield is hovering above 5%.",
+       "say": "Traders now see an eighty-five percent chance of another increase in January, while the ten-year Treasury yield is hovering above five percent.",
+       "ko": "트레이더들은 이제 1월 추가 인상 가능성을 85%로 보고 있고, 10년 만기 미 국채 금리는 5% 위에서 맴돌고 있습니다.",
+       "hl": [
+        "hovering above"
+       ],
+       "visual": {
+        "icons": [
+         "bar-chart",
+         "spiral-calendar"
+        ],
+        "big": "85%",
+        "label": "Odds of a January hike"
+       }
+      },
+      {
+       "en": "One investment chief warned that inflation is not improving yet, so policymakers are likely to stay the course.",
+       "ko": "한 투자책임자는 물가가 아직 나아지지 않고 있어, 정책 당국자들이 지금의 긴축 노선을 고수할 가능성이 크다고 경고했습니다.",
+       "hl": [
+        "stay the course"
+       ],
+       "visual": {
+        "icons": [
+         "man-office-worker",
+         "warning"
+        ],
+        "label": "Fed likely to stay the course"
+       }
+      },
+      {
+       "en": "Wall Street largely shrugged off the data, with battered chipmakers clawing back some of Tuesday's losses in afternoon trading.",
+       "ko": "그래도 월가는 이번 지표를 대체로 대수롭지 않게 넘겼고, 오후 거래에서는 두들겨 맞았던 반도체주가 화요일 낙폭을 일부 되찾았습니다.",
+       "hl": [
+        "shrugged off",
+        "clawing back"
+       ],
+       "visual": {
+        "icons": [
+         "chart-increasing",
+         "laptop"
+        ],
+        "label": "Chip stocks bounce back"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "run hot",
+       "match": "ran a touch hotter",
+       "meaning": "(물가·경제·시장이) 과열되다, 뜨겁게 달아오르다",
+       "note": "기사체·비유적. inflation runs hot = 물가가 예상보다 높다. a touch는 '약간'이라는 뜻.",
+       "examples": [
+        {
+         "en": "Inflation has run hot for most of the year.",
+         "ko": "물가는 올해 대부분 기간 뜨겁게 달아올랐어요.",
+         "hl": [
+          "run hot"
+         ]
+        },
+        {
+         "en": "If the job market keeps running hot, rates could rise again.",
+         "ko": "고용 시장이 계속 과열되면 금리가 또 오를 수 있어요.",
+         "hl": [
+          "running hot"
+         ]
+        },
+        {
+         "en": "Tempers ran hot at the neighborhood meeting.",
+         "ko": "동네 주민 회의에서 분위기가 꽤 격앙됐어요.",
+         "hl": [
+          "ran hot"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "a far cry from",
+       "meaning": "~와는 거리가 먼, ~와는 딴판인",
+       "note": "기사체·구어 모두. 기대치나 과거 모습과 크게 다를 때. 다소 문어적인 비유.",
+       "examples": [
+        {
+         "en": "This tiny apartment is a far cry from our old house.",
+         "ko": "이 작은 아파트는 예전 우리 집과는 완전히 딴판이에요."
+        },
+        {
+         "en": "Ten dollars an hour is a far cry from a living wage.",
+         "ko": "시간당 10달러는 생활임금과는 거리가 멀어요."
+        },
+        {
+         "en": "The final score was a far cry from what fans had hoped for.",
+         "ko": "최종 점수는 팬들이 바랐던 것과는 한참 거리가 멀었어요."
+        }
+       ]
+      },
+      {
+       "phrase": "show little sign of",
+       "match": "showed little sign of",
+       "meaning": "~할 기미를 거의 보이지 않다",
+       "note": "기사체. 뒤에 명사나 -ing. show no sign of는 '전혀 ~할 기미가 없다'로 더 강함.",
+       "examples": [
+        {
+         "en": "The rain showed little sign of letting up.",
+         "ko": "비는 그칠 기미가 거의 보이지 않았어요.",
+         "hl": [
+          "showed little sign of"
+         ]
+        },
+        {
+         "en": "Home prices show little sign of cooling.",
+         "ko": "집값은 식을 기미가 거의 없어요."
+        },
+        {
+         "en": "The kids showed little sign of getting tired.",
+         "ko": "아이들은 지칠 기미가 거의 없었어요.",
+         "hl": [
+          "showed little sign of"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "stay the course",
+       "meaning": "기존 노선을 고수하다, 흔들림 없이 밀고 나가다",
+       "note": "기사체·정책 용어. 어려움이 있어도 방침을 바꾸지 않을 때. 원래 경주에서 '코스를 끝까지 달리다'.",
+       "examples": [
+        {
+         "en": "The coach urged his players to stay the course.",
+         "ko": "감독은 선수들에게 흔들리지 말고 끝까지 하라고 당부했어요."
+        },
+        {
+         "en": "Long-term investors are usually better off staying the course.",
+         "ko": "장기 투자자는 대개 원래 계획을 고수하는 편이 나아요.",
+         "hl": [
+          "staying the course"
+         ]
+        },
+        {
+         "en": "Learning a language is slow, but she stayed the course for three years.",
+         "ko": "외국어 공부는 더디지만, 그녀는 3년 동안 꾸준히 밀고 나갔어요.",
+         "hl": [
+          "stayed the course"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "shrug off",
+       "match": "shrugged off",
+       "meaning": "대수롭지 않게 넘기다, 털어 버리다",
+       "note": "시장 기사 단골. markets shrugged off the news = 악재에도 시장이 꿈쩍하지 않았다. 구어적·비유적.",
+       "examples": [
+        {
+         "en": "She shrugged off the criticism and kept working.",
+         "ko": "그녀는 비판을 대수롭지 않게 넘기고 계속 일했어요.",
+         "hl": [
+          "shrugged off"
+         ]
+        },
+        {
+         "en": "He shrugged off a minor injury to finish the race.",
+         "ko": "그는 가벼운 부상을 털어 내고 경주를 끝까지 마쳤어요.",
+         "hl": [
+          "shrugged off"
+         ]
+        },
+        {
+         "en": "Don't shrug off that warning light on your dashboard.",
+         "ko": "계기판 경고등을 대수롭지 않게 넘기지 마세요."
+        }
+       ]
+      },
+      {
+       "phrase": "claw back",
+       "match": "clawing back",
+       "meaning": "(잃은 것을) 힘겹게 되찾다, 만회하다",
+       "note": "구어적·비유적. 주가·점유율·점수를 조금씩 되찾을 때. claw는 '발톱으로 긁어 당기다'.",
+       "examples": [
+        {
+         "en": "The team clawed back from 10 points down to win.",
+         "ko": "그 팀은 10점 차를 따라잡아 역전승했어요.",
+         "hl": [
+          "clawed back"
+         ]
+        },
+        {
+         "en": "Stocks clawed back most of their early losses.",
+         "ko": "주가는 장 초반 낙폭을 대부분 만회했어요.",
+         "hl": [
+          "clawed back"
+         ]
+        },
+        {
+         "en": "The company is trying to claw back market share from its rivals.",
+         "ko": "그 회사는 경쟁사들에게서 시장 점유율을 되찾으려 애쓰고 있어요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target (AP via The Mount Airy News, Dec 23, 2026)",
+       "url": "https://www.mtairynews.com/ap/business/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-central-banks-target/article_d810a101-7cc0-5713-ad37-a3bb942c4f54.html"
+      },
+      {
+       "title": "US PCE inflation eases from 3.9% to 3.8% in November as core rate climbs to 3.4%, highest since 2023 (StockAnalysis, Dec 23, 2026)",
+       "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
+      },
+      {
+       "title": "Core PCE Inflation Accelerates to Three-Year High (NAHB Eye on Housing, Dec 23, 2026)",
+       "url": "https://eyeonhousing.org/2026/12/core-pce-inflation-accelerates-to-three-year-high/"
+      },
+      {
+       "title": "Wall Street drifts higher in its last full day of trading this week (AP via BNN Bloomberg, Dec 23, 2026)",
+       "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week/"
+      },
+      {
+       "title": "Stock Market Midday, Dec. 23: Markets Edge Higher, Disney Sets New 52-Week High (The Motley Fool, Dec 23, 2026)",
+       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-midday-dec-23-markets-edge-higher-disney-sets-new-52-week-high/"
+      }
+     ],
+     "video": "videos/2026-12-24-b.mp4",
+     "video_mb": 8.35,
+     "duration": 756.13,
+     "chapters": [
+      4.0,
+      90.93,
+      499.93,
+      574.7,
+      661.63
+     ],
+     "practice": [
+      93.53,
+      144.8,
+      197.23,
+      226.13,
+      251.93,
+      297.3,
+      330.2,
+      356.2,
+      388.2,
+      434.47
+     ],
+     "exmarks": [
+      126.23,
+      177.1,
+      280.13,
+      415.1,
+      462.97,
+      481.27
+     ],
+     "audio": "videos/2026-12-24-b.m4a",
+     "audio_mb": 3.83
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "weekday_ko": "수",
    "stories": [
