@@ -2,6 +2,731 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-25",
+   "weekday_ko": "금",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "과학·천문",
+     "voice": "af_heart",
+     "speed": 1.0,
+     "headline_en": "Holiday Supermoon Is the Closest Full Moon Since 2018",
+     "headline_ko": "크리스마스 '콜드 슈퍼문'…2018년 이후 지구에 가장 가까운 보름달",
+     "sentences": [
+      {
+       "en": "Skywatchers across the U.S. got an early Christmas gift this week: the year's biggest, brightest full moon.",
+       "ko": "이번 주 미국 전역의 밤하늘 관측객들은 한발 앞선 크리스마스 선물을 받았습니다. 바로 올해 가장 크고 밝은 보름달입니다.",
+       "hl": [
+        "an early Christmas gift"
+       ],
+       "visual": {
+        "icons": [
+         "full-moon",
+         "wrapped-gift"
+        ],
+        "label": "The year's biggest full moon"
+       }
+      },
+      {
+       "en": "The so-called Cold Moon turned full at 8:28 p.m. Eastern time on Wednesday, December 23.",
+       "say": "The so-called Cold Moon turned full at eight twenty-eight p.m. Eastern time on Wednesday, December twenty-third.",
+       "ko": "이른바 '콜드 문(Cold Moon)'은 미국 동부 시간으로 12월 23일 수요일 오후 8시 28분에 꽉 찬 보름달이 됐습니다.",
+       "hl": [
+        "so-called",
+        "turned full"
+       ],
+       "visual": {
+        "icons": [
+         "full-moon-face",
+         "spiral-calendar"
+        ],
+        "big": "8:28 p.m.",
+        "label": "Full moon, Dec. 23 (ET)"
+       }
+      },
+      {
+       "en": "It was also a supermoon, which happens when a full moon coincides with the moon's closest approach to Earth.",
+       "ko": "이번 보름달은 슈퍼문이기도 했습니다. 슈퍼문은 보름달이 뜨는 때와 달이 지구에 가장 가까이 다가오는 때가 겹칠 때 나타납니다.",
+       "hl": [
+        "coincides with",
+        "closest approach"
+       ],
+       "visual": {
+        "icons": [
+         "globe-showing-americas",
+         "full-moon"
+        ],
+        "label": "Full moon + closest approach"
+       }
+      },
+      {
+       "en": "This time it was about 221,700 miles away, the closest full moon since January 2018.",
+       "say": "This time it was about two hundred twenty-one thousand, seven hundred miles away, the closest full moon since January twenty eighteen.",
+       "ko": "이번에 달까지의 거리는 약 22만 1,700마일(약 35만 7천 km)로, 2018년 1월 이후 지구에 가장 가까운 보름달이었습니다.",
+       "hl": [
+        "the closest full moon since"
+       ],
+       "visual": {
+        "icons": [
+         "straight-ruler",
+         "full-moon"
+        ],
+        "big": "221,700 mi",
+        "label": "Closest since Jan. 2018"
+       }
+      },
+      {
+       "en": "NASA says a supermoon can look up to 14% bigger and 30% brighter than one at its farthest point.",
+       "say": "NASA says a supermoon can look up to fourteen percent bigger and thirty percent brighter than one at its farthest point.",
+       "ko": "NASA에 따르면 슈퍼문은 달이 가장 멀리 있을 때 뜨는 보름달보다 최대 14% 더 크고 30% 더 밝게 보일 수 있습니다.",
+       "hl": [
+        "at its farthest point"
+       ],
+       "visual": {
+        "icons": [
+         "telescope",
+         "glowing-star"
+        ],
+        "big": "14% bigger",
+        "label": "...and up to 30% brighter"
+       }
+      },
+      {
+       "en": "The name Cold Moon comes from bitter early-winter nights, when the ground is often frozen solid.",
+       "ko": "'콜드 문'이라는 이름은 땅이 꽁꽁 얼어붙곤 하는 초겨울의 매서운 밤에서 유래했습니다.",
+       "hl": [
+        "bitter",
+        "frozen solid"
+       ],
+       "visual": {
+        "icons": [
+         "snowflake",
+         "cold-face"
+        ],
+        "label": "Named for bitter cold"
+       }
+      },
+      {
+       "en": "Winter full moons ride high in the northern sky, so this one stays up most of the night.",
+       "ko": "북반구의 겨울 보름달은 하늘 높이 떠오르기 때문에, 이번 보름달도 밤새 대부분 하늘에 떠 있습니다.",
+       "hl": [
+        "ride high",
+        "stays up"
+       ],
+       "visual": {
+        "icons": [
+         "night-with-stars",
+         "full-moon"
+        ],
+        "label": "High in the winter sky"
+       }
+      },
+      {
+       "en": "To catch a glimpse, experts say, simply look east around sunset; no telescope is needed.",
+       "ko": "전문가들은 슈퍼문을 보려면 해 질 무렵 동쪽 하늘을 바라보기만 하면 되고, 망원경은 필요 없다고 말합니다.",
+       "hl": [
+        "catch a glimpse",
+        "no telescope is needed"
+       ],
+       "visual": {
+        "icons": [
+         "sunset",
+         "eyes"
+        ],
+        "label": "Look east at sunset"
+       }
+      },
+      {
+       "en": "Rising behind trees or city buildings, the giant moon makes for a stunning photo.",
+       "ko": "나무나 도시 건물 뒤로 떠오르는 거대한 달은 멋진 사진을 찍기에 그만입니다.",
+       "hl": [
+        "makes for"
+       ],
+       "visual": {
+        "icons": [
+         "camera-with-flash",
+         "cityscape-at-dusk"
+        ],
+        "label": "A perfect photo moment"
+       }
+      },
+      {
+       "en": "If clouds got in the way, there is still time: the moon will look nearly full on Christmas night.",
+       "ko": "혹시 구름에 가려 못 봤더라도 아직 늦지 않았습니다. 크리스마스 밤에도 달은 거의 보름달처럼 보일 테니까요.",
+       "hl": [
+        "got in the way",
+        "there is still time"
+       ],
+       "visual": {
+        "icons": [
+         "cloud",
+         "christmas-tree"
+        ],
+        "label": "Second chance: Christmas night"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "so-called",
+       "meaning": "이른바, 소위 ~라고 불리는",
+       "note": "널리 쓰이는 이름·용어를 소개할 때. 말투에 따라 '자칭 ~라는'처럼 비꼬는 뉘앙스도 가능.",
+       "examples": [
+        {
+         "en": "The so-called rush hour lasts almost three hours here.",
+         "ko": "여기선 이른바 출퇴근 시간이 거의 세 시간이나 이어져요."
+        },
+        {
+         "en": "She finally met her so-called online best friend in person.",
+         "ko": "그녀는 소위 온라인 절친을 드디어 직접 만났어요."
+        },
+        {
+         "en": "This so-called shortcut added twenty minutes to our trip.",
+         "ko": "이 이른바 지름길 때문에 오히려 20분이 더 걸렸어요."
+        }
+       ]
+      },
+      {
+       "phrase": "coincide with",
+       "match": "coincides with",
+       "meaning": "~와 (시기가) 겹치다, 동시에 일어나다",
+       "note": "두 사건이 같은 때에 일어날 때. 뉴스·설명문에서 자주 쓰이는 다소 격식 있는 표현.",
+       "examples": [
+        {
+         "en": "My birthday coincides with Thanksgiving this year.",
+         "ko": "올해는 제 생일이 추수감사절과 겹쳐요.",
+         "hl": [
+          "coincides with"
+         ]
+        },
+        {
+         "en": "The sale was timed to coincide with the holiday weekend.",
+         "ko": "세일은 연휴 주말에 맞춰 열리도록 시기를 잡았어요."
+        },
+        {
+         "en": "His visit happened to coincide with the first snow.",
+         "ko": "그가 방문한 날이 마침 첫눈 오는 날과 겹쳤어요."
+        }
+       ]
+      },
+      {
+       "phrase": "ride high",
+       "meaning": "(하늘에) 높이 뜨다; (비유) 잘나가다, 승승장구하다",
+       "note": "달·해가 하늘 높이 떠 있을 때. be riding high는 '한창 잘나가다'라는 비유로 자주 쓰임.",
+       "examples": [
+        {
+         "en": "The moon was riding high above the lake.",
+         "ko": "달이 호수 위 하늘 높이 떠 있었어요.",
+         "hl": [
+          "riding high"
+         ]
+        },
+        {
+         "en": "The team is riding high after five straight wins.",
+         "ko": "그 팀은 5연승을 거두고 한창 잘나가고 있어요.",
+         "hl": [
+          "riding high"
+         ]
+        },
+        {
+         "en": "Tech stocks rode high for most of the year.",
+         "ko": "기술주는 올해 대부분 기간 승승장구했어요.",
+         "hl": [
+          "rode high"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "catch a glimpse",
+       "meaning": "언뜻 보다, 잠깐 보다",
+       "note": "보통 catch a glimpse of + 대상. 보기 힘든 것을 잠깐이라도 볼 때.",
+       "examples": [
+        {
+         "en": "Fans waited hours to catch a glimpse of the singer.",
+         "ko": "팬들은 그 가수를 잠깐이라도 보려고 몇 시간을 기다렸어요."
+        },
+        {
+         "en": "I caught a glimpse of a deer in the backyard.",
+         "ko": "뒷마당에서 사슴 한 마리를 언뜻 봤어요.",
+         "hl": [
+          "caught a glimpse"
+         ]
+        },
+        {
+         "en": "We only caught a glimpse of the ocean from the train.",
+         "ko": "기차에서 바다를 잠깐 볼 수 있었을 뿐이에요.",
+         "hl": [
+          "caught a glimpse"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "make for",
+       "match": "makes for",
+       "meaning": "~을 만들어 내다, ~이 되다(결과적으로 ~하게 하다)",
+       "note": "구어·기사 모두. make for a great photo/a long day처럼 '결과적으로 ~이 되다'.",
+       "examples": [
+        {
+         "en": "Clear skies make for great stargazing.",
+         "ko": "맑은 하늘은 별 보기에 딱 좋아요."
+        },
+        {
+         "en": "Two flight delays made for a very long day.",
+         "ko": "비행기가 두 번이나 지연되는 바람에 정말 긴 하루가 됐어요.",
+         "hl": [
+          "made for"
+         ]
+        },
+        {
+         "en": "A good playlist makes for a fun road trip.",
+         "ko": "좋은 플레이리스트가 있으면 로드트립이 즐거워져요.",
+         "hl": [
+          "makes for"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "get in the way",
+       "match": "got in the way",
+       "meaning": "방해가 되다, 가로막다",
+       "note": "구어적. get in the way of + 명사 = ~에 방해가 되다.",
+       "examples": [
+        {
+         "en": "Don't let one bad day get in the way of your plans.",
+         "ko": "하루 안 좋았다고 계획을 망치지 마세요."
+        },
+        {
+         "en": "Rain got in the way of our picnic.",
+         "ko": "비 때문에 소풍을 망쳤어요.",
+         "hl": [
+          "got in the way"
+         ]
+        },
+        {
+         "en": "My phone keeps getting in the way when I study.",
+         "ko": "공부할 때 휴대폰이 자꾸 방해가 돼요.",
+         "hl": [
+          "getting in the way"
+         ]
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "The Biggest Full Moon in Nearly 9 Years Rises Just Before Christmas (Farmers' Almanac, Dec. 2026)",
+       "url": "https://farmersalmanac.com/december-2026-cold-supermoon"
+      },
+      {
+       "title": "Meet December Full Moon 2026: The Last Supermoon of 2026 (Star Walk, Dec. 2026)",
+       "url": "https://starwalk.space/en/news/full-moon-december-cold-moon"
+      },
+      {
+       "title": "Christmas Eve Cold Supermoon is the biggest, brightest full Moon of the year (BBC Sky at Night Magazine, Dec. 2026)",
+       "url": "https://skyatnightmagazine.com/news/news/biggest-brightest-supermoon-2026"
+      }
+     ],
+     "video": "videos/2026-12-25-a.mp4",
+     "video_mb": 6.72,
+     "duration": 624.53,
+     "chapters": [
+      4.0,
+      73.1,
+      418.87,
+      478.87,
+      547.97
+     ],
+     "practice": [
+      75.7,
+      101.2,
+      147.17,
+      189.7,
+      219.3,
+      245.4,
+      268.1,
+      305.5,
+      344.47,
+      380.83
+     ],
+     "exmarks": [
+      128.2,
+      171.57,
+      289.0,
+      327.7,
+      364.67,
+      402.63
+     ],
+     "audio": "videos/2026-12-25-a.m4a",
+     "audio_mb": 3.02
+    },
+    {
+     "id": "b",
+     "topic_ko": "무역·증시 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Trade Truce Extension Lifts Stocks on Christmas Eve",
+     "headline_ko": "미·중 무역 휴전 6개월 연장…크리스마스이브 뉴욕증시 '훈풍'",
+     "sentences": [
+      {
+       "en": "Wall Street closed out Christmas Eve on a high note after Washington and Beijing extended their fragile trade truce by six months.",
+       "ko": "미국과 중국이 위태로운 무역 휴전을 6개월 연장하면서, 월가는 크리스마스이브 장을 기분 좋은 상승세로 마무리했습니다.",
+       "hl": [
+        "closed out",
+        "on a high note"
+       ],
+       "visual": {
+        "icons": [
+         "handshake",
+         "chart-increasing"
+        ],
+        "big": "6 months",
+        "label": "Trade truce extended"
+       }
+      },
+      {
+       "en": "The Dow jumped 433 points to 50,539, its best close since early December, while the S&P 500 rose 0.7%.",
+       "say": "The Dow jumped four hundred thirty-three points to fifty thousand, five hundred thirty-nine, its best close since early December, while the S and P five hundred rose zero point seven percent.",
+       "ko": "다우지수는 433포인트 뛴 50,539로 마감해 12월 초 이후 가장 높은 종가를 기록했고, S&P 500 지수도 0.7% 올랐습니다.",
+       "hl": [
+        "best close since"
+       ],
+       "visual": {
+        "icons": [
+         "chart-increasing",
+         "classical-building"
+        ],
+        "big": "+433",
+        "label": "Dow closes at 50,539"
+       }
+      },
+      {
+       "en": "Treasury Secretary Scott Bessent unveiled the deal on Wednesday, pushing the truce's deadline back from January 10 to July 10.",
+       "say": "Treasury Secretary Scott Bessent unveiled the deal on Wednesday, pushing the truce's deadline back from January tenth to July tenth.",
+       "ko": "스콧 베선트 재무장관은 수요일 이번 합의를 공개하며, 휴전 시한을 1월 10일에서 7월 10일로 미뤘습니다.",
+       "hl": [
+        "unveiled the deal",
+        "pushing the truce's deadline back"
+       ],
+       "visual": {
+        "icons": [
+         "spiral-calendar",
+         "hourglass-done"
+        ],
+        "from": "Jan. 10",
+        "to": "July 10",
+        "label": "New truce deadline (2027)"
+       }
+      },
+      {
+       "en": "The pact, first struck in South Korea last year, keeps a lid on U.S. tariffs that once soared to 145%.",
+       "say": "The pact, first struck in South Korea last year, keeps a lid on U.S. tariffs that once soared to one hundred forty-five percent.",
+       "ko": "지난해 한국에서 처음 맺어진 이 협정은 한때 145%까지 치솟았던 미국의 대중 관세를 억제하는 역할을 합니다.",
+       "hl": [
+        "first struck",
+        "keeps a lid on"
+       ],
+       "visual": {
+        "icons": [
+         "ship",
+         "dollar-banknote"
+        ],
+        "big": "145%",
+        "label": "Peak U.S. tariff, 2025"
+       }
+      },
+      {
+       "en": "In return, Beijing holds off on curbing rare earth exports, vital for everything from smartphones to fighter jets, and keeps buying U.S. soybeans.",
+       "ko": "그 대가로 중국은 스마트폰부터 전투기까지 온갖 제품에 필수적인 희토류의 수출 제한을 보류하고, 미국산 대두를 계속 사들입니다.",
+       "hl": [
+        "holds off on",
+        "everything from smartphones to fighter jets"
+       ],
+       "visual": {
+        "icons": [
+         "rock",
+         "mobile-phone",
+         "beans"
+        ],
+        "label": "Rare earths and soybeans"
+       }
+      },
+      {
+       "en": "Officials said the extension would spare the economy needless disruption while America rebuilds critical industries.",
+       "ko": "미국 당국자들은 이번 연장이 미국이 핵심 산업을 재건하는 동안 경제가 불필요한 혼란을 겪지 않게 해 줄 것이라고 밝혔습니다.",
+       "hl": [
+        "spare the economy needless disruption"
+       ],
+       "visual": {
+        "icons": [
+         "factory",
+         "classical-building"
+        ],
+        "label": "Rebuilding critical industries"
+       }
+      },
+      {
+       "en": "Beijing struck an upbeat tone, saying the move would bring greater certainty to ties between the two economic superpowers.",
+       "ko": "중국 측도 낙관적인 목소리를 내며, 이번 조치가 두 경제 초강대국 간 관계에 더 큰 확실성을 가져다줄 것이라고 밝혔습니다.",
+       "hl": [
+        "struck an upbeat tone"
+       ],
+       "visual": {
+        "icons": [
+         "globe-showing-asia-australia",
+         "dove"
+        ],
+        "label": "Beijing welcomes the deal"
+       }
+      },
+      {
+       "en": "For investors, the six-month runway takes a tariff flare-up off the table, at least through mid-2027.",
+       "say": "For investors, the six-month runway takes a tariff flare-up off the table, at least through mid twenty twenty-seven.",
+       "ko": "투자자 입장에서는 6개월의 시간을 벌면서, 적어도 2027년 중반까지는 관세 갈등이 다시 불붙을 우려를 덜게 됐습니다.",
+       "hl": [
+        "six-month runway",
+        "off the table"
+       ],
+       "visual": {
+        "icons": [
+         "money-bag",
+         "shield"
+        ],
+        "big": "mid-2027",
+        "label": "Tariff risk off the table"
+       }
+      },
+      {
+       "en": "Still, the thaw has its limits: the president plans to sign a bill banning top AI chip sales to China, and Beijing has vowed to hit back.",
+       "ko": "다만 해빙 무드에도 한계는 있습니다. 대통령이 최첨단 AI 칩의 대중국 판매를 금지하는 법안에 서명할 계획이고, 중국은 보복을 예고했습니다.",
+       "hl": [
+        "has its limits",
+        "hit back"
+       ],
+       "visual": {
+        "icons": [
+         "robot",
+         "warning"
+        ],
+        "label": "AI chip ban still looms"
+       }
+      },
+      {
+       "en": "Markets are shut for Christmas, but traders hope a Santa Claus rally will carry stocks into the new year.",
+       "ko": "미국 증시는 크리스마스 휴장에 들어갔지만, 트레이더들은 연말연시 '산타 랠리'가 새해까지 주가를 끌어올려 주길 기대하고 있습니다.",
+       "hl": [
+        "Santa Claus rally",
+        "carry stocks into the new year"
+       ],
+       "visual": {
+        "icons": [
+         "santa-claus",
+         "chart-increasing"
+        ],
+        "label": "Hopes for a Santa rally"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "on a high note",
+       "meaning": "좋은 분위기로, 기분 좋게 (마무리하다)",
+       "note": "end/finish/close on a high note 형태로 자주 씀. 기사체·구어 모두. 반대는 on a sour note.",
+       "examples": [
+        {
+         "en": "The concert ended on a high note with a surprise encore.",
+         "ko": "콘서트는 깜짝 앙코르로 멋지게 막을 내렸어요."
+        },
+        {
+         "en": "Let's finish the meeting on a high note.",
+         "ko": "회의는 좋은 분위기로 마무리합시다."
+        },
+        {
+         "en": "She left the company on a high note after a record year.",
+         "ko": "그녀는 사상 최고의 한 해를 보낸 뒤 박수 받으며 회사를 떠났어요."
+        }
+       ]
+      },
+      {
+       "phrase": "keep a lid on",
+       "match": "keeps a lid on",
+       "meaning": "~을 억제하다, 통제하다; (비밀 등을) 숨기다",
+       "note": "구어적·비유적(냄비 뚜껑을 덮어 두다). 물가·비용·감정 등을 억누를 때 기사에서도 자주 쓰임.",
+       "examples": [
+        {
+         "en": "The company is trying to keep a lid on costs.",
+         "ko": "그 회사는 비용을 억제하려고 애쓰고 있어요."
+        },
+        {
+         "en": "Cheaper gas helped keep a lid on inflation.",
+         "ko": "휘발유값이 내려 물가를 잡는 데 도움이 됐어요."
+        },
+        {
+         "en": "Can you keep a lid on the news until Friday?",
+         "ko": "금요일까지 그 소식은 비밀로 해 줄 수 있어요?"
+        }
+       ]
+      },
+      {
+       "phrase": "hold off on",
+       "match": "holds off on",
+       "meaning": "~을 미루다, 보류하다",
+       "note": "결정·행동을 잠시 늦출 때. 뒤에 명사나 -ing. 기사체·구어 모두 자연스러움.",
+       "examples": [
+        {
+         "en": "We're holding off on buying a house until rates come down.",
+         "ko": "금리가 내릴 때까지 집 사는 건 미루고 있어요.",
+         "hl": [
+          "holding off on"
+         ]
+        },
+        {
+         "en": "Let's hold off on the decision until Monday.",
+         "ko": "결정은 월요일까지 보류합시다."
+        },
+        {
+         "en": "Many firms held off on hiring this quarter.",
+         "ko": "많은 기업이 이번 분기에 채용을 미뤘어요.",
+         "hl": [
+          "held off on"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "strike an upbeat tone",
+       "match": "struck an upbeat tone",
+       "meaning": "낙관적인 어조를 보이다, 긍정적인 입장을 내놓다",
+       "note": "기사체·다소 격식. strike a cautious/defiant/conciliatory tone처럼 형용사를 바꿔 씀.",
+       "examples": [
+        {
+         "en": "The CEO struck an upbeat tone on the earnings call.",
+         "ko": "CEO는 실적 발표 통화에서 낙관적인 어조를 보였어요.",
+         "hl": [
+          "struck an upbeat tone"
+         ]
+        },
+        {
+         "en": "The coach struck a cautious tone before the final.",
+         "ko": "감독은 결승전을 앞두고 신중한 태도를 보였어요.",
+         "hl": [
+          "struck a cautious tone"
+         ]
+        },
+        {
+         "en": "Her speech struck an upbeat tone despite the bad news.",
+         "ko": "나쁜 소식에도 그녀의 연설은 긍정적인 분위기였어요.",
+         "hl": [
+          "struck an upbeat tone"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "take something off the table",
+       "match": "off the table",
+       "meaning": "~을 논외로 하다, (위험·선택지를) 없애다",
+       "note": "협상·정책 기사에 자주 나오는 비유. be off the table = 고려 대상에서 빠지다. 반대는 on the table.",
+       "examples": [
+        {
+         "en": "The strong jobs report took a rate cut off the table.",
+         "ko": "탄탄한 고용 지표로 금리 인하 가능성은 사라졌어요.",
+         "hl": [
+          "took a rate cut off the table"
+         ]
+        },
+        {
+         "en": "Moving abroad is off the table for now.",
+         "ko": "해외 이주는 당분간 고려 대상이 아니에요.",
+         "hl": [
+          "off the table"
+         ]
+        },
+        {
+         "en": "The union refused to take a strike off the table.",
+         "ko": "노조는 파업 카드를 접지 않았어요.",
+         "hl": [
+          "take a strike off the table"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "hit back",
+       "meaning": "반격하다, 맞받아치다",
+       "note": "기사체에서 비판·제재에 대한 대응을 말할 때 자주 씀. hit back at + 대상.",
+       "examples": [
+        {
+         "en": "The senator hit back at his critics on Monday.",
+         "ko": "그 상원의원은 월요일 비판자들에게 반격했어요."
+        },
+        {
+         "en": "Europe vowed to hit back with tariffs of its own.",
+         "ko": "유럽은 자체 관세로 맞대응하겠다고 공언했어요."
+        },
+        {
+         "en": "The champion hit back in the second round.",
+         "ko": "챔피언은 2라운드에서 반격에 나섰어요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "US and China extend trade truce by 6 months, Trump administration says (Al Jazeera, Dec. 24, 2026)",
+       "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+      },
+      {
+       "title": "U.S. and China agree to six-month trade truce extension, Bessent says (Investing.com, Dec. 23, 2026)",
+       "url": "https://www.investing.com/news/economy-news/us-and-china-agree-to-sixmonth-trade-truce-extension-bessent-says-5102947"
+      },
+      {
+       "title": "Wall Street Ends Higher in Shortened Christmas Eve Session as Dow Gains 432.69 Points to 50,539.15 (GSM Global News, Dec. 24, 2026)",
+       "url": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"
+      },
+      {
+       "title": "Stock Market Today Live, December 24, 2026 (Stock Titan, Dec. 24, 2026)",
+       "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+      }
+     ],
+     "video": "videos/2026-12-25-b.mp4",
+     "video_mb": 8.48,
+     "duration": 770.23,
+     "chapters": [
+      4.0,
+      93.23,
+      507.63,
+      584.23,
+      673.47
+     ],
+     "practice": [
+      95.83,
+      145.07,
+      185.37,
+      215.57,
+      262.77,
+      315.67,
+      343.17,
+      390.17,
+      435.0,
+      483.53
+     ],
+     "exmarks": [
+      126.33,
+      244.97,
+      297.07,
+      370.97,
+      416.07,
+      466.0
+     ],
+     "audio": "videos/2026-12-25-b.m4a",
+     "audio_mb": 3.91
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "weekday_ko": "목",
    "stories": [
