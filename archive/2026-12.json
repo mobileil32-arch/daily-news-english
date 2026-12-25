@@ -2,6 +2,755 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-26",
+   "weekday_ko": "토",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "과학·우주",
+     "voice": "af_heart",
+     "speed": 1.0,
+     "headline_en": "Stuck Part Stalls Christmas Eve Space Station Repair",
+     "headline_ko": "크리스마스이브 우주유영…부품이 꽉 끼어 ISS 냉각장치 수리 '절반의 성공'",
+     "sentences": [
+      {
+       "en": "Two astronauts spent Christmas Eve outside the International Space Station, racing to fix a broken cooling system.",
+       "ko": "우주비행사 두 명이 크리스마스이브를 국제우주정거장(ISS) 바깥에서 보내며, 고장 난 냉각 장치를 고치느라 시간과 싸웠습니다.",
+       "hl": [
+        "racing to fix"
+       ],
+       "visual": {
+        "icons": [
+         "astronaut",
+         "satellite"
+        ],
+        "big": "Dec. 24",
+        "label": "Christmas Eve spacewalk"
+       }
+      },
+      {
+       "en": "On Monday, a pump in one of the station's two cooling loops suddenly shut down.",
+       "ko": "지난 월요일, 정거장의 냉각 루프 두 개 중 하나에서 펌프가 갑자기 멈춰 섰습니다.",
+       "hl": [
+        "cooling loops"
+       ],
+       "visual": {
+        "icons": [
+         "snowflake",
+         "warning"
+        ],
+        "big": "1 of 2",
+        "label": "Cooling loops down"
+       }
+      },
+      {
+       "en": "The crew is safe, but controllers had to switch off nonessential equipment to keep things from overheating.",
+       "ko": "승무원들은 안전하지만, 관제팀은 과열을 막기 위해 꼭 필요하지 않은 장비의 전원을 꺼야 했습니다.",
+       "hl": [
+        "switch off",
+        "keep things from overheating"
+       ],
+       "visual": {
+        "icons": [
+         "thermometer",
+         "light-bulb"
+        ],
+        "label": "Nonessential gear powered down"
+       }
+      },
+      {
+       "en": "NASA's Anil Menon and Canada's Joshua Kutryk worked outside for about 6 hours and 20 minutes.",
+       "say": "NASA's Anil Menon and Canada's Joshua Kootrick worked outside for about six hours and twenty minutes.",
+       "ko": "NASA의 아닐 메논과 캐나다의 조슈아 쿠트릭은 약 6시간 20분 동안 정거장 밖에서 작업했습니다.",
+       "hl": [
+        "worked outside"
+       ],
+       "visual": {
+        "icons": [
+         "man-astronaut",
+         "stopwatch"
+        ],
+        "big": "6h 20m",
+        "label": "Time spent outside"
+       }
+      },
+      {
+       "en": "Their job was to unhook the failed pump, a 780-pound box, so it can be swapped for a spare.",
+       "say": "Their job was to unhook the failed pump, a seven-hundred-eighty-pound box, so it can be swapped for a spare.",
+       "ko": "이들의 임무는 무게가 약 354킬로그램(780파운드)에 이르는 고장 난 펌프 상자를 떼어 내, 예비품으로 교체할 수 있게 하는 것이었습니다.",
+       "hl": [
+        "unhook",
+        "swapped for a spare"
+       ],
+       "visual": {
+        "icons": [
+         "package",
+         "wrench"
+        ],
+        "big": "780 lb",
+        "label": "The failed pump module"
+       }
+      },
+      {
+       "en": "They managed to disconnect two of its four fluid lines and three of its five power cables.",
+       "ko": "두 사람은 펌프에 연결된 냉각액 배관 4개 중 2개, 전력 케이블 5개 중 3개를 분리하는 데 성공했습니다.",
+       "hl": [
+        "managed to disconnect"
+       ],
+       "visual": {
+        "icons": [
+         "electric-plug",
+         "hammer-and-wrench"
+        ],
+        "big": "2 of 4",
+        "label": "Fluid lines unhooked"
+       }
+      },
+      {
+       "en": "But one connector refused to budge, even when the astronauts pried at it with a crowbar.",
+       "ko": "하지만 연결부 하나는 우주비행사들이 쇠지렛대로 비집어 봐도 꿈쩍도 하지 않았습니다.",
+       "hl": [
+        "refused to budge",
+        "pried at it"
+       ],
+       "visual": {
+        "icons": [
+         "locked",
+         "warning"
+        ],
+        "label": "One connector stuck"
+       }
+      },
+      {
+       "en": "Engineers are now working out how to free it, using photos the spacewalkers took.",
+       "ko": "엔지니어들은 현재 우주비행사들이 찍어 온 사진을 바탕으로 이 부품을 풀어낼 방법을 궁리하고 있습니다.",
+       "hl": [
+        "working out how to"
+       ],
+       "visual": {
+        "icons": [
+         "camera-with-flash",
+         "man-technologist"
+        ],
+        "label": "Planning the next fix"
+       }
+      },
+      {
+       "en": "A second spacewalk is set for no earlier than Sunday, when the pair hope to finish the swap.",
+       "ko": "두 번째 우주유영은 빨라야 일요일에 진행되며, 두 사람은 이때 교체 작업을 마무리하길 기대하고 있습니다.",
+       "hl": [
+        "no earlier than",
+        "finish the swap"
+       ],
+       "visual": {
+        "icons": [
+         "spiral-calendar",
+         "astronaut"
+        ],
+        "big": "Dec. 27",
+        "label": "Next spacewalk (U.S. date)"
+       }
+      },
+      {
+       "en": "Until then, the station is running on a single loop, with no backup to fall back on.",
+       "ko": "그때까지 정거장은 냉각 루프 하나로만 버텨야 하며, 기댈 수 있는 예비 장치가 없는 상태입니다.",
+       "hl": [
+        "running on a single loop",
+        "fall back on"
+       ],
+       "visual": {
+        "icons": [
+         "shield",
+         "satellite"
+        ],
+        "big": "1 loop",
+        "label": "No backup for now"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "race to",
+       "match": "racing to",
+       "meaning": "서둘러 ~하려고 애쓰다, ~하느라 시간과 싸우다",
+       "note": "race to + 동사원형. 뉴스에서 '긴박하게 ~하다'는 뉘앙스로 아주 자주 씀.",
+       "examples": [
+        {
+         "en": "Firefighters raced to put out the fire before the wind picked up.",
+         "ko": "소방관들은 바람이 거세지기 전에 불을 끄려고 서둘렀어요.",
+         "hl": [
+          "raced to"
+         ]
+        },
+        {
+         "en": "Stores are racing to restock their shelves before the weekend.",
+         "ko": "가게들은 주말 전에 진열대를 다시 채우느라 분주해요.",
+         "hl": [
+          "racing to"
+         ]
+        },
+        {
+         "en": "I raced to finish the report before my boss arrived.",
+         "ko": "상사가 도착하기 전에 보고서를 끝내려고 정신없이 서둘렀어요.",
+         "hl": [
+          "raced to"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "swap A for B",
+       "match": "swapped for",
+       "meaning": "A를 B로 바꾸다, 교체하다",
+       "note": "exchange보다 가볍고 일상적인 말. 수동태 be swapped for도 흔함.",
+       "examples": [
+        {
+         "en": "I swapped my old phone for a new one last week.",
+         "ko": "지난주에 예전 휴대폰을 새것으로 바꿨어요.",
+         "hl": [
+          "swapped"
+         ]
+        },
+        {
+         "en": "Try swapping butter for olive oil to make it healthier.",
+         "ko": "더 건강하게 만들려면 버터 대신 올리브유를 써 보세요.",
+         "hl": [
+          "swapping"
+         ]
+        },
+        {
+         "en": "Can I swap this shirt for a bigger size?",
+         "ko": "이 셔츠를 더 큰 사이즈로 바꿀 수 있을까요?",
+         "hl": [
+          "swap"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "refuse to budge",
+       "match": "refused to budge",
+       "meaning": "꿈쩍도 하지 않다; (입장을) 조금도 굽히지 않다",
+       "note": "물건이 안 움직일 때와 사람이 고집을 꺾지 않을 때 모두 씀. won't budge도 흔함.",
+       "examples": [
+        {
+         "en": "The jar lid refused to budge, so I ran it under hot water.",
+         "ko": "병뚜껑이 꿈쩍도 안 해서 뜨거운 물에 대 봤어요.",
+         "hl": [
+          "refused to budge"
+         ]
+        },
+        {
+         "en": "My son refused to budge from the couch all afternoon.",
+         "ko": "아들이 오후 내내 소파에서 꼼짝도 안 했어요.",
+         "hl": [
+          "refused to budge"
+         ]
+        },
+        {
+         "en": "The seller refused to budge on the price.",
+         "ko": "판매자는 가격을 한 푼도 깎아 주지 않았어요.",
+         "hl": [
+          "refused to budge"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "work out how to",
+       "match": "working out how to",
+       "meaning": "~하는 방법을 알아내다, 궁리해 내다",
+       "note": "figure out과 비슷. 뒤에 how/what/why가 오면 '운동하다'가 아니라 '알아내다'라는 뜻.",
+       "examples": [
+        {
+         "en": "We need to work out how to get there before dark.",
+         "ko": "어두워지기 전에 거기 갈 방법을 찾아야 해요.",
+         "hl": [
+          "work out how to"
+         ]
+        },
+        {
+         "en": "I'm still working out how to use this new app.",
+         "ko": "이 새 앱 쓰는 법을 아직 알아가는 중이에요.",
+         "hl": [
+          "working out how to"
+         ]
+        },
+        {
+         "en": "Did you work out how much we owe?",
+         "ko": "우리가 얼마를 내야 하는지 계산해 봤어요?",
+         "hl": [
+          "work out"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "no earlier than",
+       "meaning": "빨라야 ~, 아무리 일러도 ~ 이후에",
+       "note": "일정 발표에서 자주 씀(우주 발사 일정의 NET). 그 날짜보다 앞당겨지지는 않는다는 뜻.",
+       "examples": [
+        {
+         "en": "The package will arrive no earlier than Friday.",
+         "ko": "택배는 빨라야 금요일에 도착해요."
+        },
+        {
+         "en": "The new park will open no earlier than next spring.",
+         "ko": "새 공원은 빨라야 내년 봄에 문을 열어요."
+        },
+        {
+         "en": "Test results will be posted no earlier than noon.",
+         "ko": "시험 결과는 빨라야 정오에 올라와요."
+        }
+       ]
+      },
+      {
+       "phrase": "fall back on",
+       "meaning": "(어려울 때) 의지하다, 기대다",
+       "note": "something to fall back on = 여차할 때 기댈 언덕, 비상 대책.",
+       "examples": [
+        {
+         "en": "It's good to have some savings to fall back on.",
+         "ko": "기댈 수 있는 비상금이 좀 있으면 좋아요."
+        },
+        {
+         "en": "When the GPS died, we fell back on a paper map.",
+         "ko": "내비게이션이 꺼지자 우리는 종이 지도에 의지했어요.",
+         "hl": [
+          "fell back on"
+         ]
+        },
+        {
+         "en": "If the plan fails, what can we fall back on?",
+         "ko": "계획이 틀어지면 우리가 기댈 수 있는 건 뭐죠?"
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Stuck coolant line connector throws wrench into spacewalk timeline (Spaceflight Now, Dec. 24, 2026)",
+       "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/"
+      },
+      {
+       "title": "NASA Updates Spacewalk Dates to Replace Space Station Pump Module (NASA, Dec. 24, 2026)",
+       "url": "https://www.nasa.gov/blogs/general-blog/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
+      },
+      {
+       "title": "Space station cooling failure sends astronauts outside on Christmas Eve spacewalk (The National News Desk, Dec. 24, 2026)",
+       "url": "https://kutv.com/news/nation-world/space-station-cooling-failure-sends-astronauts-outside-on-christmas-eve-spacewalk"
+      }
+     ],
+     "video": "videos/2026-12-26-a.mp4",
+     "video_mb": 6.41,
+     "duration": 588.97,
+     "chapters": [
+      4.0,
+      66.97,
+      395.9,
+      455.53,
+      518.5
+     ],
+     "practice": [
+      69.57,
+      115.33,
+      134.43,
+      158.73,
+      184.33,
+      226.27,
+      246.67,
+      284.83,
+      320.13,
+      358.0
+     ],
+     "exmarks": [
+      95.87,
+      209.33,
+      266.97,
+      304.63,
+      340.63,
+      378.8
+     ],
+     "audio": "videos/2026-12-26-a.m4a",
+     "audio_mb": 2.8
+    },
+    {
+     "id": "b",
+     "topic_ko": "기업·에너지 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Ares Buyout Nearly Doubles Battered XPLR's Stock",
+     "headline_ko": "'대체투자 큰손' 아레스, 친환경 발전사 XPLR 인수…주가 하루 새 2배 가까이",
+     "sentences": [
+      {
+       "en": "XPLR Infrastructure's stock nearly doubled on Christmas Eve after Ares Management agreed to snap up the beleaguered clean-energy firm for $11 a unit.",
+       "say": "X P L R Infrastructure's stock nearly doubled on Christmas Eve after Ares Management agreed to snap up the beleaguered clean-energy firm for eleven dollars a unit.",
+       "ko": "대체투자 운용사 아레스 매니지먼트가 고전하던 친환경 에너지 기업 XPLR 인프라스트럭처를 1유닛당 11달러에 사들이기로 하자, 크리스마스이브에 XPLR 주가가 두 배 가까이 뛰었습니다.",
+       "hl": [
+        "nearly doubled",
+        "snap up"
+       ],
+       "visual": {
+        "icons": [
+         "chart-increasing",
+         "money-bag"
+        ],
+        "big": "+96%",
+        "label": "XPLR's Christmas Eve jump"
+       }
+      },
+      {
+       "en": "The offer is roughly twice Wednesday's closing price of $5.51, an eye-popping premium by any standard.",
+       "say": "The offer is roughly twice Wednesday's closing price of five dollars and fifty-one cents, an eye-popping premium by any standard.",
+       "ko": "인수가는 수요일 종가 5.51달러의 약 두 배로, 어떤 기준으로 봐도 눈이 휘둥그레질 만한 프리미엄입니다.",
+       "hl": [
+        "eye-popping premium",
+        "by any standard"
+       ],
+       "visual": {
+        "icons": [
+         "dollar-banknote",
+         "eyes"
+        ],
+        "from": "$5.51",
+        "to": "$11.00",
+        "label": "Wednesday close vs. offer"
+       }
+      },
+      {
+       "en": "Formerly NextEra Energy Partners, XPLR owns stakes in about 10 gigawatts of wind, solar and battery projects in 28 states.",
+       "say": "Formerly NextEra Energy Partners, X P L R owns stakes in about ten gigawatts of wind, solar and battery projects in twenty-eight states.",
+       "ko": "옛 이름이 넥스트에라 에너지 파트너스인 XPLR은 미국 28개 주에 걸쳐 약 10기가와트 규모의 풍력·태양광·배터리 저장 사업 지분을 갖고 있습니다.",
+       "hl": [
+        "owns stakes in"
+       ],
+       "visual": {
+        "icons": [
+         "sun",
+         "wind-face",
+         "battery"
+        ],
+        "big": "10 GW",
+        "label": "Projects in 28 states"
+       }
+      },
+      {
+       "en": "Once a darling of income investors, it bore the brunt of rising interest rates, which drove up its financing costs.",
+       "ko": "한때 배당 투자자들의 총애를 받던 이 회사는 금리 상승의 직격탄을 맞아 자금 조달 비용이 치솟았습니다.",
+       "hl": [
+        "a darling of income investors",
+        "bore the brunt of"
+       ],
+       "visual": {
+        "icons": [
+         "chart-decreasing",
+         "bank"
+        ],
+        "label": "Hit hard by higher rates"
+       }
+      },
+      {
+       "en": "In early 2025, it pulled the plug on its payouts altogether, and the stock plunged as much as 29% in a day.",
+       "say": "In early twenty twenty-five, it pulled the plug on its payouts altogether, and the stock plunged as much as twenty-nine percent in a day.",
+       "ko": "2025년 초 회사가 분배금 지급을 아예 중단하자, 주가는 하루 만에 최대 29%나 곤두박질쳤습니다.",
+       "hl": [
+        "pulled the plug on",
+        "as much as 29%"
+       ],
+       "visual": {
+        "icons": [
+         "chart-decreasing",
+         "warning"
+        ],
+        "big": "-29%",
+        "label": "Payouts scrapped, Jan. 2025"
+       }
+      },
+      {
+       "en": "An Ares fund will take a 70% stake in the operating business, while NextEra keeps 30% and goes on running the plants.",
+       "say": "An Ares fund will take a seventy percent stake in the operating business, while NextEra keeps thirty percent and goes on running the plants.",
+       "ko": "아레스 펀드는 운영 법인 지분 70%를 갖게 되고, 넥스트에라는 나머지 30%를 보유하며 발전소 운영을 계속 맡습니다.",
+       "hl": [
+        "take a 70% stake",
+        "goes on running"
+       ],
+       "visual": {
+        "icons": [
+         "handshake",
+         "high-voltage"
+        ],
+        "big": "70% / 30%",
+        "label": "Ares / NextEra split"
+       }
+      },
+      {
+       "en": "Ares will also inject about $1.5 billion to shore up XPLR's finances, helping pay off some $3.3 billion in costly obligations.",
+       "say": "Ares will also inject about one point five billion dollars to shore up X P L R's finances, helping pay off some three point three billion dollars in costly obligations.",
+       "ko": "아레스는 약 15억 달러를 추가로 투입해 XPLR의 재무 구조를 떠받치고, 약 33억 달러에 이르는 고비용 금융 부담을 갚는 데 보탤 계획입니다.",
+       "hl": [
+        "shore up",
+        "costly obligations"
+       ],
+       "visual": {
+        "icons": [
+         "money-bag",
+         "classical-building"
+        ],
+        "big": "$1.5B",
+        "label": "Fresh capital from Ares"
+       }
+      },
+      {
+       "en": "The buyout throws long-suffering investors a lifeline, though $11 is a far cry from where the stock traded a few years ago.",
+       "say": "The buyout throws long-suffering investors a lifeline, though eleven dollars is a far cry from where the stock traded a few years ago.",
+       "ko": "이번 인수는 오랫동안 속을 끓여 온 투자자들에게 구명줄이 되겠지만, 11달러는 몇 년 전 주가와 비교하면 턱없이 낮은 수준입니다.",
+       "hl": [
+        "throws long-suffering investors a lifeline",
+        "a far cry from"
+       ],
+       "visual": {
+        "icons": [
+         "ring-buoy",
+         "chart-decreasing"
+        ],
+        "big": "$11",
+        "label": "A lifeline, at a price"
+       }
+      },
+      {
+       "en": "XPLR has 45 days to court rival offers, and the deal should close by mid-2027, pending approvals.",
+       "say": "X P L R has forty-five days to court rival offers, and the deal should close by mid twenty twenty-seven, pending approvals.",
+       "ko": "XPLR은 45일 동안 더 나은 경쟁 인수 제안을 물색할 수 있으며, 이번 거래는 승인 절차를 거쳐 2027년 중반까지 마무리될 전망입니다.",
+       "hl": [
+        "court rival offers",
+        "pending approvals"
+       ],
+       "visual": {
+        "icons": [
+         "hourglass-done",
+         "spiral-calendar"
+        ],
+        "big": "45 days",
+        "label": "Window for rival bids"
+       }
+      },
+      {
+       "en": "Until then, payouts stay on hold, and the stock will be delisted after the takeover.",
+       "ko": "그때까지 분배금 지급은 계속 보류되며, 인수가 마무리되면 XPLR 주식은 뉴욕증권거래소에서 상장 폐지됩니다.",
+       "hl": [
+        "stay on hold",
+        "be delisted"
+       ],
+       "visual": {
+        "icons": [
+         "classical-building",
+         "door"
+        ],
+        "big": "NYSE",
+        "label": "Delisting after the deal"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "snap up",
+       "meaning": "(놓칠세라) 잽싸게 사들이다, 낚아채듯 인수하다",
+       "note": "기사체·구어 모두. buy보다 '재빨리, 탐내듯' 산다는 뉘앙스. 인수합병·쇼핑·티켓 기사에 자주 등장.",
+       "examples": [
+        {
+         "en": "Shoppers snapped up the discounted TVs within an hour.",
+         "ko": "쇼핑객들이 할인 TV를 한 시간도 안 돼 싹쓸이했어요.",
+         "hl": [
+          "snapped up"
+         ]
+        },
+        {
+         "en": "Tickets for the reunion tour were snapped up in minutes.",
+         "ko": "재결합 투어 티켓이 몇 분 만에 동났어요.",
+         "hl": [
+          "snapped up"
+         ]
+        },
+        {
+         "en": "A rival studio is trying to snap up the film rights.",
+         "ko": "경쟁 스튜디오가 영화 판권을 먼저 손에 넣으려 하고 있어요."
+        }
+       ]
+      },
+      {
+       "phrase": "bear the brunt of",
+       "match": "bore the brunt of",
+       "meaning": "(피해·타격을) 정면으로 받다, 가장 크게 떠안다",
+       "note": "기사체·다소 격식. brunt는 충격의 가장 센 부분. 재해·불황·정책 비용을 누가 가장 크게 떠안는지 말할 때.",
+       "examples": [
+        {
+         "en": "Coastal towns bore the brunt of the storm.",
+         "ko": "해안 마을들이 폭풍의 직격탄을 맞았어요.",
+         "hl": [
+          "bore the brunt of"
+         ]
+        },
+        {
+         "en": "Small businesses often bear the brunt of new regulations.",
+         "ko": "새 규제의 부담은 흔히 소상공인이 가장 크게 떠안아요."
+        },
+        {
+         "en": "As the eldest, she bore the brunt of her parents' expectations.",
+         "ko": "맏이인 그녀가 부모님의 기대를 가장 무겁게 짊어졌어요.",
+         "hl": [
+          "bore the brunt of"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "pull the plug on",
+       "match": "pulled the plug on",
+       "meaning": "(사업·지원·계획을) 중단하다, 접다",
+       "note": "구어적·비유적(전원 플러그를 뽑다). 기사에서 프로젝트·자금 지원·배당 등을 갑자기 끊을 때 자주 씀.",
+       "examples": [
+        {
+         "en": "The network pulled the plug on the show after one season.",
+         "ko": "방송사는 그 드라마를 한 시즌 만에 폐지했어요.",
+         "hl": [
+          "pulled the plug on"
+         ]
+        },
+        {
+         "en": "Investors pulled the plug on the startup's funding.",
+         "ko": "투자자들이 그 스타트업에 대한 자금 지원을 끊었어요.",
+         "hl": [
+          "pulled the plug on"
+         ]
+        },
+        {
+         "en": "We may have to pull the plug on our trip if it keeps raining.",
+         "ko": "비가 계속 오면 여행을 접어야 할지도 몰라요."
+        }
+       ]
+      },
+      {
+       "phrase": "shore up",
+       "meaning": "(약해진 것을) 떠받치다, 보강하다",
+       "note": "기사체. 원래 무너지지 않게 버팀목을 대다는 뜻. 재무구조·지지율·수비진 등을 강화할 때.",
+       "examples": [
+        {
+         "en": "The bank raised fresh capital to shore up its balance sheet.",
+         "ko": "그 은행은 재무구조를 보강하려고 신규 자본을 조달했어요."
+        },
+        {
+         "en": "The coach signed two veterans to shore up the defense.",
+         "ko": "감독은 수비를 보강하려고 베테랑 두 명을 영입했어요."
+        },
+        {
+         "en": "Workers piled sandbags to shore up the riverbank.",
+         "ko": "인부들은 강둑을 보강하려고 모래주머니를 쌓았어요."
+        }
+       ]
+      },
+      {
+       "phrase": "throw someone a lifeline",
+       "match": "throws long-suffering investors a lifeline",
+       "meaning": "(곤경에 처한 쪽에) 구명줄을 던지다, 살길을 열어 주다",
+       "note": "비유적·기사체. 위기의 기업·가계를 돕는 조치를 말할 때. a lifeline for ~ 형태도 흔함.",
+       "examples": [
+        {
+         "en": "The emergency loan threw the family farm a lifeline.",
+         "ko": "긴급 대출이 가족 농장에 숨통을 틔워 줬어요.",
+         "hl": [
+          "threw the family farm a lifeline"
+         ]
+        },
+        {
+         "en": "A last-minute investor threw the struggling airline a lifeline.",
+         "ko": "막판에 나타난 투자자가 위기의 항공사를 살려 냈어요.",
+         "hl": [
+          "threw the struggling airline a lifeline"
+         ]
+        },
+        {
+         "en": "Free school meals are a lifeline for many parents.",
+         "ko": "무상 급식은 많은 부모들에게 생명줄 같은 존재예요.",
+         "hl": [
+          "a lifeline"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "a far cry from",
+       "meaning": "~와는 거리가 먼, ~와 딴판인",
+       "note": "구어·기사체 모두. 과거나 기대 수준과 비교해 크게 못 미치거나 전혀 다를 때.",
+       "examples": [
+        {
+         "en": "This tiny apartment is a far cry from our old house.",
+         "ko": "이 좁은 아파트는 예전 우리 집과는 딴판이에요."
+        },
+        {
+         "en": "His latest album is a far cry from his early work.",
+         "ko": "그의 최신 앨범은 초기작과는 완전히 달라요."
+        },
+        {
+         "en": "Today's crowd was a far cry from last year's sellout.",
+         "ko": "오늘 관중은 매진됐던 작년과는 비교도 안 될 만큼 적었어요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash (XPLR Infrastructure, Dec. 24, 2026)",
+       "url": "https://www.investor.xplrinfrastructure.com/news-and-events/news-releases/2026/12-24-2026-123036446"
+      },
+      {
+       "title": "XPLR Infrastructure stock soars on Ares acquisition deal at $11 per unit (Investing.com via Yahoo Finance, Dec. 24, 2026)",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/xplr-infrastructure-stock-soars-ares-141122050.html"
+      },
+      {
+       "title": "Stock Market Today, December 24, 2026: US Stocks Close Higher on Christmas Eve (StockTitan, Dec. 24, 2026)",
+       "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+      },
+      {
+       "title": "XPLR Infrastructure Shares Dive on Distribution Suspension Amid Overhaul (Dow Jones via Tiger Brokers, Jan. 29, 2025)",
+       "url": "https://itiger.com/news/2507420145"
+      }
+     ],
+     "video": "videos/2026-12-26-b.mp4",
+     "video_mb": 8.99,
+     "duration": 804.13,
+     "chapters": [
+      4.0,
+      97.03,
+      527.9,
+      610.63,
+      703.67
+     ],
+     "practice": [
+      99.63,
+      157.83,
+      187.13,
+      220.53,
+      266.67,
+      315.63,
+      347.13,
+      406.23,
+      476.5,
+      506.8
+     ],
+     "exmarks": [
+      138.83,
+      247.13,
+      296.67,
+      387.53,
+      436.53,
+      456.77
+     ],
+     "audio": "videos/2026-12-26-b.m4a",
+     "audio_mb": 4.13
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "weekday_ko": "금",
    "stories": [
