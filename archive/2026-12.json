@@ -2,6 +2,782 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-27",
+   "weekday_ko": "일",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "문화·영화",
+     "voice": "af_heart",
+     "speed": 1.0,
+     "headline_en": "Jumanji Sets a Christmas Day Box Office Record",
+     "headline_ko": "'쥬만지' 크리스마스 개봉작 역대 최고 흥행…'어벤져스: 둠스데이'는 성탄절 역대 2위",
+     "sentences": [
+      {
+       "en": "Americans flocked to movie theaters on Christmas Day, and one new film made box office history.",
+       "ko": "크리스마스 당일 미국인들이 극장으로 몰려들었고, 한 신작 영화는 박스오피스 역사를 새로 썼습니다.",
+       "hl": [
+        "flocked to",
+        "made box office history"
+       ],
+       "visual": {
+        "icons": [
+         "cinema",
+         "christmas-tree"
+        ],
+        "big": "Dec. 25",
+        "label": "Christmas Day at the movies"
+       }
+      },
+      {
+       "en": "Jumanji: Open World earned about $25.8 million on its first day, including previews the night before.",
+       "say": "Jumanji: Open World earned about twenty-five point eight million dollars on its first day, including previews the night before.",
+       "ko": "'쥬만지: 오픈 월드'는 전날 밤 사전 상영분을 포함해 개봉 첫날 약 2,580만 달러를 벌어들였습니다.",
+       "hl": [
+        "including previews"
+       ],
+       "visual": {
+        "icons": [
+         "admission-tickets",
+         "gorilla"
+        ],
+        "big": "$25.8M",
+        "label": "Jumanji's first day"
+       }
+      },
+      {
+       "en": "That's the biggest haul ever for a movie opening on Christmas Day itself.",
+       "ko": "크리스마스 당일에 개봉한 영화로는 역대 최고 수입입니다.",
+       "hl": [
+        "the biggest haul ever"
+       ],
+       "visual": {
+        "icons": [
+         "trophy",
+         "christmas-tree"
+        ],
+        "big": "No. 1",
+        "label": "Best Christmas Day opening"
+       }
+      },
+      {
+       "en": "Critics panned the action comedy, but audiences who saw it gave it a solid B-plus grade.",
+       "ko": "평론가들은 이 액션 코미디를 혹평했지만, 영화를 본 관객들은 B+라는 준수한 점수를 줬습니다.",
+       "hl": [
+        "panned",
+        "a solid B-plus"
+       ],
+       "visual": {
+        "icons": [
+         "thumbs-down",
+         "thumbs-up"
+        ],
+        "big": "B+",
+        "label": "Audience grade"
+       }
+      },
+      {
+       "en": "Still, the top spot went to Avengers: Doomsday, which pulled in about $38.6 million.",
+       "say": "Still, the top spot went to Avengers: Doomsday, which pulled in about thirty-eight point six million dollars.",
+       "ko": "그래도 1위는 '어벤져스: 둠스데이'의 차지였는데, 약 3,860만 달러를 끌어모았습니다.",
+       "hl": [
+        "the top spot",
+        "pulled in"
+       ],
+       "visual": {
+        "icons": [
+         "person-superhero",
+         "popcorn"
+        ],
+        "big": "$38.6M",
+        "label": "Avengers: Doomsday"
+       }
+      },
+      {
+       "en": "That's the second-best Christmas Day ever for a single film, behind Star Wars: The Force Awakens in 2015.",
+       "say": "That's the second-best Christmas Day ever for a single film, behind Star Wars: The Force Awakens in twenty fifteen.",
+       "ko": "이는 영화 한 편의 크리스마스 당일 성적으로는 2015년 '스타워즈: 깨어난 포스'에 이어 역대 두 번째입니다.",
+       "hl": [
+        "second-best"
+       ],
+       "visual": {
+        "icons": [
+         "star",
+         "film-frames"
+        ],
+        "big": "2nd",
+        "label": "Behind Star Wars (2015)"
+       }
+      },
+      {
+       "en": "The Marvel movie has now taken in more than $550 million in North America alone.",
+       "say": "The Marvel movie has now taken in more than five hundred fifty million dollars in North America alone.",
+       "ko": "이 마블 영화는 지금까지 북미에서만 5억 5천만 달러 넘게 벌어들였습니다.",
+       "hl": [
+        "taken in"
+       ],
+       "visual": {
+        "icons": [
+         "money-bag",
+         "globe-showing-americas"
+        ],
+        "big": "$550M+",
+        "label": "Doomsday in North America"
+       }
+      },
+      {
+       "en": "Dune: Part Three came in third with $11.6 million.",
+       "say": "Dune: Part Three came in third with eleven point six million dollars.",
+       "ko": "'듄: 파트 3'는 1,160만 달러로 3위에 올랐습니다.",
+       "hl": [
+        "came in third"
+       ],
+       "visual": {
+        "icons": [
+         "desert",
+         "film-projector"
+        ],
+        "big": "$11.6M",
+        "label": "Dune: Part Three, 3rd"
+       }
+      },
+      {
+       "en": "Together, the top five films earned over $90 million, up from about $67 million last Christmas.",
+       "say": "Together, the top five films earned over ninety million dollars, up from about sixty-seven million dollars last Christmas.",
+       "ko": "상위 5편의 수입을 합치면 9천만 달러가 넘어, 지난해 크리스마스의 약 6,700만 달러보다 늘었습니다.",
+       "hl": [
+        "up from"
+       ],
+       "visual": {
+        "icons": [
+         "chart-increasing",
+         "clapper-board"
+        ],
+        "from": "$67M",
+        "to": "$90M+",
+        "label": "Top 5 films, Christmas Day"
+       }
+      },
+      {
+       "en": "The big day came after a storm in the Northeast kept many people indoors on Christmas Eve.",
+       "ko": "이번 흥행은 크리스마스이브에 북동부를 덮친 폭풍으로 많은 사람이 집 안에 머문 뒤에 나왔습니다.",
+       "hl": [
+        "kept many people indoors"
+       ],
+       "visual": {
+        "icons": [
+         "cloud-with-rain",
+         "house"
+        ],
+        "label": "Stormy Christmas Eve"
+       }
+      },
+      {
+       "en": "And it follows a milestone: this year's ticket sales have topped $10 billion, a first since 2019.",
+       "say": "And it follows a milestone: this year's ticket sales have topped ten billion dollars, a first since twenty nineteen.",
+       "ko": "게다가 올해 북미 극장 티켓 매출은 이미 100억 달러를 넘어섰는데, 2019년 이후 처음 있는 일입니다.",
+       "hl": [
+        "milestone",
+        "topped"
+       ],
+       "visual": {
+        "icons": [
+         "admission-tickets",
+         "sparkles"
+        ],
+        "big": "$10B",
+        "label": "First time since 2019"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "flock to",
+       "match": "flocked to",
+       "meaning": "(사람들이) ~로 몰려들다, 우르르 몰려가다",
+       "note": "새 떼(flock)가 몰려가는 모습에서 나온 말. 관광객·쇼핑객·관객 기사에 단골로 등장.",
+       "examples": [
+        {
+         "en": "Tourists flock to the beach every summer.",
+         "ko": "매년 여름이면 관광객들이 해변으로 몰려들어요.",
+         "hl": [
+          "flock to"
+         ]
+        },
+        {
+         "en": "Shoppers flocked to the mall for the big sale.",
+         "ko": "쇼핑객들이 대규모 세일 때문에 쇼핑몰로 몰려들었어요.",
+         "hl": [
+          "flocked to"
+         ]
+        },
+        {
+         "en": "Young people are flocking to the new café downtown.",
+         "ko": "젊은 사람들이 시내에 새로 생긴 카페로 몰리고 있어요.",
+         "hl": [
+          "flocking to"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "haul",
+       "meaning": "(한 번에 거둬들인) 수입, 수확, 잔뜩 챙긴 것",
+       "note": "명사로 '한몫 거둔 양'. box office haul, medal haul, shopping haul처럼 씀.",
+       "examples": [
+        {
+         "en": "The team brought home a record medal haul.",
+         "ko": "그 팀은 역대 최다 메달을 휩쓸어 왔어요."
+        },
+        {
+         "en": "The kids showed off their Halloween candy haul.",
+         "ko": "아이들이 핼러윈 때 잔뜩 모은 사탕을 자랑했어요."
+        },
+        {
+         "en": "My holiday shopping haul barely fit in the car.",
+         "ko": "연말에 산 물건들이 차에 겨우 다 들어갔어요."
+        }
+       ]
+      },
+      {
+       "phrase": "pan",
+       "match": "panned",
+       "meaning": "혹평하다, 깎아내리다",
+       "note": "주로 critics·reviewers가 주어. 리뷰·기사체 표현. 반대말은 rave(극찬하다).",
+       "examples": [
+        {
+         "en": "Critics panned the musical, but tickets still sold out.",
+         "ko": "평론가들은 그 뮤지컬을 혹평했지만, 표는 그래도 매진됐어요.",
+         "hl": [
+          "panned"
+         ]
+        },
+        {
+         "en": "The phone was panned for its short battery life.",
+         "ko": "그 휴대폰은 짧은 배터리 수명 때문에 혹평을 받았어요.",
+         "hl": [
+          "panned"
+         ]
+        },
+        {
+         "en": "Don't pan the restaurant until you've tried the pasta.",
+         "ko": "파스타를 먹어 보기 전엔 그 식당을 깎아내리지 마세요."
+        }
+       ]
+      },
+      {
+       "phrase": "pull in",
+       "match": "pulled in",
+       "meaning": "(돈·관객·조회수를) 벌어들이다, 끌어모으다",
+       "note": "earn보다 구어적. 매출·시청자·관중 숫자와 함께 자주 씀.",
+       "examples": [
+        {
+         "en": "The food truck pulls in about $2,000 on a good day.",
+         "ko": "그 푸드트럭은 장사가 잘되는 날엔 2,000달러쯤 벌어요.",
+         "hl": [
+          "pulls in"
+         ],
+         "say": "The food truck pulls in about two thousand dollars on a good day."
+        },
+        {
+         "en": "The concert pulled in a huge crowd.",
+         "ko": "그 콘서트는 엄청난 관객을 끌어모았어요.",
+         "hl": [
+          "pulled in"
+         ]
+        },
+        {
+         "en": "Her channel pulls in millions of views a month.",
+         "ko": "그녀의 채널은 한 달에 수백만 조회수를 올려요.",
+         "hl": [
+          "pulls in"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "come in third",
+       "match": "came in third",
+       "meaning": "3위를 하다 (come in + 서수 = ~위로 들어오다)",
+       "note": "경주·대회·순위 기사 단골. come in first/second/last처럼 서수만 바꿔 씀.",
+       "examples": [
+        {
+         "en": "Our team came in second in the relay race.",
+         "ko": "우리 팀은 계주에서 2위를 했어요.",
+         "hl": [
+          "came in second"
+         ]
+        },
+        {
+         "en": "My daughter came in first in the spelling contest.",
+         "ko": "딸이 영어 철자 대회에서 1등을 했어요.",
+         "hl": [
+          "came in first"
+         ]
+        },
+        {
+         "en": "I came in last, but I finished the race!",
+         "ko": "꼴찌로 들어왔지만, 그래도 완주했어요!",
+         "hl": [
+          "came in last"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "top",
+       "match": "topped",
+       "meaning": "(수치를) 넘어서다, 웃돌다; 1위를 하다",
+       "note": "동사 top. exceed보다 짧고 생생해서 기사 제목·본문에 자주 씀.",
+       "examples": [
+        {
+         "en": "Temperatures topped 35 degrees for the third straight day.",
+         "ko": "기온이 사흘 연속 35도를 넘었어요.",
+         "hl": [
+          "topped"
+         ],
+         "say": "Temperatures topped thirty-five degrees for the third straight day."
+        },
+        {
+         "en": "The song topped the charts for six weeks.",
+         "ko": "그 노래는 6주 동안 차트 1위를 했어요.",
+         "hl": [
+          "topped"
+         ]
+        },
+        {
+         "en": "Our electric bill topped $300 last month.",
+         "ko": "지난달 전기 요금이 300달러를 넘었어요.",
+         "hl": [
+          "topped"
+         ],
+         "say": "Our electric bill topped three hundred dollars last month."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "'Avengers: Doomsday' Tops Christmas Day Box Office Despite 'Jumanji' Setting A Record (Forbes, Dec. 26, 2026)",
+       "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/26/avengers-doomsday-leads-one-of-best-christmas-days-at-box-office-ever/"
+      },
+      {
+       "title": "'Avengers: Doomsday' Tops Christmas Day Box Office As 'Jumanji: Open World' Knocks 'Dune: Part Three' To No. 3 (The Playlist, Dec. 26, 2026)",
+       "url": "https://theplaylist.net/avengers-doomsday-tops-christmas-day-box-office-as-jumanji-open-world-knocks-dune-part-three-to-no-3-20261226/"
+      },
+      {
+       "title": "Box Office: \"Avengers: Doomsday\" and \"Dune 3\" See Sharp Christmas Day Increases After Weather Wrecked Christmas Eve (Showbiz411, Dec. 26, 2026)",
+       "url": "https://www.showbiz411.com/2026/12/26/box-office-avengers-doomsday-and-dune-3-see-sharp-christmas-day-increases-after-weather-wrecked-christmas-eve"
+      },
+      {
+       "title": "Domestic box office to cross $10B for first time since 2019 (Axios, Dec. 22, 2026)",
+       "url": "https://www.axios.com/2026/12/22/hollywood-domestic-box-office-10-billion"
+      }
+     ],
+     "video": "videos/2026-12-27-a.mp4",
+     "video_mb": 7.1,
+     "duration": 658.03,
+     "chapters": [
+      4.0,
+      78.57,
+      444.03,
+      501.17,
+      575.73
+     ],
+     "practice": [
+      81.17,
+      120.43,
+      148.93,
+      183.33,
+      222.33,
+      264.9,
+      293.0,
+      317.2,
+      351.73,
+      378.73,
+      400.53
+     ],
+     "exmarks": [
+      104.17,
+      166.63,
+      204.83,
+      247.83,
+      335.4,
+      426.13
+     ],
+     "audio": "videos/2026-12-27-a.m4a",
+     "audio_mb": 3.19
+    },
+    {
+     "id": "b",
+     "topic_ko": "기업·기술 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Dutch Court Pulls the Plug on Meta's Smart Glasses",
+     "headline_ko": "네덜란드 법원, 메타 스마트 안경 판매 즉각 금지…'몰래 촬영' 사생활 침해 우려",
+     "sentences": [
+      {
+       "en": "Meta's smart glasses have hit a wall in Europe, after a Dutch court ordered an immediate halt to their sales in the Netherlands.",
+       "ko": "메타의 스마트 안경이 유럽에서 벽에 부딪혔습니다. 네덜란드 법원이 자국 내 판매를 즉각 중단하라고 명령한 것입니다.",
+       "hl": [
+        "hit a wall",
+        "an immediate halt"
+       ],
+       "visual": {
+        "icons": [
+         "glasses",
+         "prohibited"
+        ],
+        "label": "Dutch sales halted"
+       }
+      },
+      {
+       "en": "In an interim ruling handed down on Christmas Eve, an Amsterdam court sided with consumer and digital rights groups that brought the case.",
+       "ko": "암스테르담 법원은 크리스마스이브에 내린 임시 판결에서, 소송을 제기한 소비자 단체와 디지털 권리 단체들의 손을 들어 줬습니다.",
+       "hl": [
+        "handed down",
+        "sided with"
+       ],
+       "visual": {
+        "icons": [
+         "balance-scale",
+         "classical-building"
+        ],
+        "big": "Dec. 24",
+        "label": "Interim ruling, Amsterdam"
+       }
+      },
+      {
+       "en": "The judge found that the glasses, which look like ordinary eyewear, open the door to covert filming on a large scale.",
+       "ko": "판사는 평범한 안경처럼 보이는 이 제품이 대규모 몰래 촬영의 길을 열어 준다고 판단했습니다.",
+       "hl": [
+        "open the door to",
+        "covert filming"
+       ],
+       "visual": {
+        "icons": [
+         "glasses",
+         "video-camera"
+        ],
+        "label": "Risk of covert filming"
+       }
+      },
+      {
+       "en": "A small light meant to tip off bystanders was deemed too unreliable to offer real protection.",
+       "ko": "주변 사람들에게 촬영 중임을 알려 주는 작은 표시등은 실질적인 보호 장치가 되기엔 너무 믿기 어렵다는 판단을 받았습니다.",
+       "hl": [
+        "tip off",
+        "deemed"
+       ],
+       "visual": {
+        "icons": [
+         "light-bulb",
+         "warning"
+        ],
+        "label": "Recording light 'unreliable'"
+       }
+      },
+      {
+       "en": "The court also barred Meta from using footage of Dutch residents to train its AI models.",
+       "ko": "법원은 또 메타가 네덜란드 거주자들이 찍힌 영상을 자사 AI 모델 학습에 쓰는 것도 금지했습니다.",
+       "hl": [
+        "barred Meta from"
+       ],
+       "visual": {
+        "icons": [
+         "robot",
+         "no-entry"
+        ],
+        "label": "No AI training on footage"
+       }
+      },
+      {
+       "en": "Should Meta fail to comply, it faces fines of 100,000 euros a day from January 18, capped at 10 million euros.",
+       "say": "Should Meta fail to comply, it faces fines of one hundred thousand euros a day from January eighteenth, capped at ten million euros.",
+       "ko": "메타가 이를 따르지 않으면 1월 18일부터 하루 10만 유로씩, 최대 1,000만 유로의 벌금을 물게 됩니다.",
+       "hl": [
+        "fail to comply",
+        "capped at"
+       ],
+       "visual": {
+        "icons": [
+         "euro-banknote",
+         "spiral-calendar"
+        ],
+        "big": "€100,000 a day",
+        "label": "From Jan. 18, max €10M"
+       }
+      },
+      {
+       "en": "The company vowed to appeal, insisting its glasses offer stronger privacy safeguards than a smartphone.",
+       "ko": "메타는 항소하겠다고 밝히며, 자사 안경이 스마트폰보다 더 강력한 사생활 보호 장치를 갖췄다고 주장했습니다.",
+       "hl": [
+        "vowed to appeal",
+        "privacy safeguards"
+       ],
+       "visual": {
+        "icons": [
+         "office-building",
+         "speech-balloon"
+        ],
+        "label": "Meta will appeal"
+       }
+      },
+      {
+       "en": "The ruling deals a blow to one of Meta's rare hardware hits, with more than 7 million pairs sold last year.",
+       "say": "The ruling deals a blow to one of Meta's rare hardware hits, with more than seven million pairs sold last year.",
+       "ko": "이번 판결은 지난해 700만 개 넘게 팔리며 메타로서는 보기 드문 하드웨어 히트작이 된 제품에 타격을 줍니다.",
+       "hl": [
+        "deals a blow to",
+        "hardware hits"
+       ],
+       "visual": {
+        "icons": [
+         "glasses",
+         "chart-increasing"
+        ],
+        "big": "7M+",
+        "label": "Pairs sold last year"
+       }
+      },
+      {
+       "en": "Regulators elsewhere are taking a harder look too: Norway has floated curbs in sensitive spots like gyms, and U.S. senators have sounded the alarm.",
+       "ko": "다른 곳의 규제 당국도 더 깐깐하게 들여다보고 있습니다. 노르웨이는 헬스장 같은 민감한 장소에서의 사용 제한안을 내놓았고, 미국 상원의원들도 경고음을 울렸습니다.",
+       "hl": [
+        "taking a harder look",
+        "sounded the alarm"
+       ],
+       "visual": {
+        "icons": [
+         "globe-showing-europe-africa",
+         "globe-showing-americas",
+         "magnifying-glass-tilted-left"
+        ],
+        "label": "Scrutiny on both sides"
+       }
+      },
+      {
+       "en": "For now, the decision throws cold water on Meta's hopes of making smart glasses as commonplace as smartphones.",
+       "ko": "당분간 이번 결정은 스마트 안경을 스마트폰만큼 흔한 물건으로 만들겠다는 메타의 기대에 찬물을 끼얹게 됐습니다.",
+       "hl": [
+        "throws cold water on",
+        "as commonplace as"
+       ],
+       "visual": {
+        "icons": [
+         "mobile-phone",
+         "glasses"
+        ],
+        "label": "A setback for Meta"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "hit a wall",
+       "meaning": "벽에 부딪히다, 난관에 봉착하다",
+       "note": "구어적·비유적. 잘 나가던 일이 갑자기 막힐 때. hit a snag(작은 차질)보다 훨씬 강한 느낌.",
+       "examples": [
+        {
+         "en": "Talks between the two companies have hit a wall over pricing.",
+         "ko": "두 회사의 협상은 가격 문제로 벽에 부딪혔어요."
+        },
+        {
+         "en": "I hit a wall around mile 20 of the marathon.",
+         "ko": "마라톤 20마일 지점쯤에서 완전히 퍼져 버렸어요.",
+         "say": "I hit a wall around mile twenty of the marathon."
+        },
+        {
+         "en": "Our renovation plans hit a wall when the permit was denied.",
+         "ko": "허가가 안 나오면서 우리 리모델링 계획이 막혀 버렸어요."
+        }
+       ]
+      },
+      {
+       "phrase": "hand down",
+       "match": "handed down",
+       "meaning": "(판결·처분을) 내리다, 선고하다",
+       "note": "기사체·법률 용어. a ruling, a decision, a sentence가 목적어. '물려주다'라는 뜻도 있으니 문맥으로 구분.",
+       "examples": [
+        {
+         "en": "The Supreme Court is expected to hand down its decision in June.",
+         "ko": "대법원은 6월에 판결을 내릴 것으로 예상돼요."
+        },
+        {
+         "en": "The league handed down a five-game suspension to the player.",
+         "ko": "리그는 그 선수에게 5경기 출장 정지 처분을 내렸어요.",
+         "hl": [
+          "handed down"
+         ]
+        },
+        {
+         "en": "This ring was handed down from my grandmother.",
+         "ko": "이 반지는 할머니께서 물려주신 거예요.",
+         "hl": [
+          "handed down"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "open the door to",
+       "meaning": "~의 길을 열어 주다, ~을 가능하게 만들다",
+       "note": "기사체·비유적. 좋은 일(기회)에도, 나쁜 일(악용·남용)에도 씀.",
+       "examples": [
+        {
+         "en": "The new law could open the door to cheaper medicine.",
+         "ko": "새 법은 더 저렴한 약이 나올 길을 열어 줄 수 있어요."
+        },
+        {
+         "en": "Weak passwords open the door to hackers.",
+         "ko": "허술한 비밀번호는 해커에게 문을 열어 주는 셈이에요."
+        },
+        {
+         "en": "Learning English opened the door to a job overseas.",
+         "ko": "영어를 배운 덕분에 해외 취업의 길이 열렸어요.",
+         "hl": [
+          "opened the door to"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "tip off",
+       "meaning": "(슬쩍) 귀띔하다, 미리 알려 주다",
+       "note": "구어적. 비밀·위험·기회를 남몰래 알려 줄 때. 명사 tip-off는 '제보, 귀띔'.",
+       "examples": [
+        {
+         "en": "A friend tipped me off about the job opening.",
+         "ko": "친구가 그 채용 자리를 귀띔해 줬어요.",
+         "hl": [
+          "tipped me off"
+         ]
+        },
+        {
+         "en": "Someone must have tipped off the reporters.",
+         "ko": "누군가 기자들에게 몰래 알려 준 게 틀림없어요.",
+         "hl": [
+          "tipped off"
+         ]
+        },
+        {
+         "en": "The weather app tipped us off to the storm in time.",
+         "ko": "날씨 앱 덕분에 폭풍 소식을 제때 알 수 있었어요.",
+         "hl": [
+          "tipped us off"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "deal a blow to",
+       "match": "deals a blow to",
+       "meaning": "~에 타격을 주다, 일격을 가하다",
+       "note": "기사체. deal a major/serious blow처럼 형용사로 강도를 조절. 과거형은 dealt.",
+       "examples": [
+        {
+         "en": "The heat wave dealt a blow to this year's harvest.",
+         "ko": "폭염이 올해 수확에 타격을 줬어요.",
+         "hl": [
+          "dealt a blow to"
+         ]
+        },
+        {
+         "en": "Losing their star player dealt a serious blow to the team.",
+         "ko": "간판선수를 잃은 건 팀에 큰 타격이었어요.",
+         "hl": [
+          "dealt a serious blow to"
+         ]
+        },
+        {
+         "en": "Rising rents could deal a blow to small shops.",
+         "ko": "임대료가 오르면 작은 가게들이 타격을 입을 수 있어요.",
+         "hl": [
+          "deal a blow to"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "throw cold water on",
+       "match": "throws cold water on",
+       "meaning": "~에 찬물을 끼얹다, (기대·계획을) 꺾다",
+       "note": "구어적·비유적. 한국어 '찬물을 끼얹다'와 거의 같은 이미지. 기대·계획·열기를 꺾을 때.",
+       "examples": [
+        {
+         "en": "My boss threw cold water on my idea before I finished explaining.",
+         "ko": "설명을 다 하기도 전에 상사가 제 아이디어에 찬물을 끼얹었어요.",
+         "hl": [
+          "threw cold water on"
+         ]
+        },
+        {
+         "en": "The forecast threw cold water on our picnic plans.",
+         "ko": "일기예보 때문에 소풍 계획이 김이 빠졌어요.",
+         "hl": [
+          "threw cold water on"
+         ]
+        },
+        {
+         "en": "I hate to throw cold water on this, but we can't afford it.",
+         "ko": "찬물 끼얹고 싶진 않지만, 우리 형편으론 무리예요.",
+         "hl": [
+          "throw cold water on"
+         ]
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears (Al Jazeera, Dec. 24, 2026)",
+       "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+      },
+      {
+       "title": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns (AP via PBS NewsHour, Dec. 24, 2026)",
+       "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+      },
+      {
+       "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns (Engadget, Dec. 2026)",
+       "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/"
+      }
+     ],
+     "video": "videos/2026-12-27-b.mp4",
+     "video_mb": 7.94,
+     "duration": 721.4,
+     "chapters": [
+      4.0,
+      85.53,
+      480.13,
+      550.83,
+      632.37
+     ],
+     "practice": [
+      88.13,
+      135.67,
+      186.47,
+      231.47,
+      272.5,
+      296.4,
+      327.5,
+      352.6,
+      396.83,
+      431.93
+     ],
+     "exmarks": [
+      116.03,
+      166.37,
+      213.47,
+      255.07,
+      378.2,
+      459.73
+     ],
+     "audio": "videos/2026-12-27-b.m4a",
+     "audio_mb": 3.62
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "weekday_ko": "토",
    "stories": [
