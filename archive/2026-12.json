@@ -2,6 +2,751 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-28",
+   "weekday_ko": "월",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "날씨·교통",
+     "voice": "af_bella",
+     "speed": 1.0,
+     "headline_en": "Powerful Nor'easter Takes Aim at the East Coast",
+     "headline_ko": "연말 마지막 주 美 동부에 강력한 '노이스터'…6천만 명 폭우·강풍·폭설 비상",
+     "sentences": [
+      {
+       "en": "A powerful nor'easter is taking aim at the East Coast as the year's final week gets underway.",
+       "ko": "올해 마지막 주가 시작되면서 강력한 노이스터(북동풍 폭풍)가 미국 동부 해안을 향해 다가오고 있습니다.",
+       "hl": [
+        "taking aim at",
+        "gets underway"
+       ],
+       "visual": {
+        "icons": [
+         "cyclone",
+         "spiral-calendar"
+        ],
+        "big": "Dec. 28",
+        "label": "Last week of 2026"
+       }
+      },
+      {
+       "en": "About 60 million people in at least 14 states, from North Carolina to Maine, lie in its path.",
+       "say": "About sixty million people in at least fourteen states, from North Carolina to Maine, lie in its path.",
+       "ko": "노스캐롤라이나주에서 메인주까지 최소 14개 주의 약 6천만 명이 폭풍의 진로에 놓여 있습니다.",
+       "hl": [
+        "lie in its path"
+       ],
+       "visual": {
+        "icons": [
+         "busts-in-silhouette",
+         "world-map"
+        ],
+        "big": "60 million",
+        "label": "14 states in the path"
+       }
+      },
+      {
+       "en": "Conditions could go downhill fast on Sunday night, with the worst arriving on Monday.",
+       "ko": "일요일 밤부터 날씨가 급격히 나빠지고, 가장 심한 고비는 월요일에 찾아올 전망입니다.",
+       "hl": [
+        "go downhill",
+        "the worst"
+       ],
+       "visual": {
+        "icons": [
+         "chart-decreasing",
+         "cloud-with-lightning-and-rain"
+        ],
+        "big": "Monday",
+        "label": "Peak of the storm"
+       }
+      },
+      {
+       "en": "Some areas could get up to 3 inches of rain, raising the risk of flash flooding.",
+       "say": "Some areas could get up to three inches of rain, raising the risk of flash flooding.",
+       "ko": "일부 지역에는 최대 3인치(약 76mm)의 비가 내려 돌발 홍수 위험이 커질 수 있습니다.",
+       "hl": [
+        "flash flooding"
+       ],
+       "visual": {
+        "icons": [
+         "cloud-with-rain",
+         "umbrella-with-rain-drops"
+        ],
+        "big": "3 inches",
+        "label": "Up to 76 mm of rain"
+       }
+      },
+      {
+       "en": "That's worrying, since the ground is still soaked from record rain before Christmas.",
+       "ko": "크리스마스 전에 내린 기록적인 비로 땅이 아직 흠뻑 젖어 있어 더 걱정입니다.",
+       "hl": [
+        "soaked",
+        "record rain"
+       ],
+       "visual": {
+        "icons": [
+         "droplet",
+         "christmas-tree"
+        ],
+        "label": "Ground already soaked"
+       }
+      },
+      {
+       "en": "Coastal gusts of 40 to 50 miles per hour could bring down trees and knock out power.",
+       "say": "Coastal gusts of forty to fifty miles per hour could bring down trees and knock out power.",
+       "ko": "해안가에서는 시속 40~50마일(약 64~80km)의 돌풍에 나무가 쓰러지고 정전이 일어날 수 있습니다.",
+       "hl": [
+        "bring down",
+        "knock out power"
+       ],
+       "visual": {
+        "icons": [
+         "wind-face",
+         "electric-plug"
+        ],
+        "big": "40-50 mph",
+        "label": "Coastal wind gusts"
+       }
+      },
+      {
+       "en": "Monday's high tides could also flood low-lying parts of New York and New Jersey.",
+       "ko": "월요일 만조 때는 뉴욕과 뉴저지의 저지대가 바닷물에 잠길 수도 있습니다.",
+       "hl": [
+        "low-lying"
+       ],
+       "visual": {
+        "icons": [
+         "water-wave",
+         "houses"
+        ],
+        "label": "Coastal flooding at high tide"
+       }
+      },
+      {
+       "en": "In the mountains, it's a different story, with 12 to 16 inches of snow possible in upstate New York.",
+       "say": "In the mountains, it's a different story, with twelve to sixteen inches of snow possible in upstate New York.",
+       "ko": "산간 지역은 사정이 전혀 다릅니다. 뉴욕주 북부에는 12~16인치(약 30~40cm)의 눈이 내릴 수 있습니다.",
+       "hl": [
+        "a different story"
+       ],
+       "visual": {
+        "icons": [
+         "snow-capped-mountain",
+         "snowflake"
+        ],
+        "big": "12-16 in.",
+        "label": "Snow in upstate New York"
+       }
+      },
+      {
+       "en": "The storm could even become a bomb cyclone as it races up the coast.",
+       "ko": "이 폭풍은 해안을 따라 빠르게 북상하면서 '폭탄 사이클론'으로 발달할 수도 있습니다.",
+       "hl": [
+        "bomb cyclone",
+        "races up"
+       ],
+       "visual": {
+        "icons": [
+         "collision",
+         "cyclone"
+        ],
+        "label": "A possible bomb cyclone"
+       }
+      },
+      {
+       "en": "Travelers should brace for flight delays and cancellations, especially in New York and Boston.",
+       "ko": "여행객들은 특히 뉴욕과 보스턴에서 항공편 지연과 결항에 대비해야 합니다.",
+       "hl": [
+        "brace for"
+       ],
+       "visual": {
+        "icons": [
+         "airplane-departure",
+         "warning"
+        ],
+        "label": "Delays and cancellations"
+       }
+      },
+      {
+       "en": "New York's governor urged drivers to stay off the roads Monday if they can.",
+       "ko": "뉴욕 주지사는 운전자들에게 가능하면 월요일에는 운전을 삼가 달라고 당부했습니다.",
+       "hl": [
+        "stay off the roads"
+       ],
+       "visual": {
+        "icons": [
+         "automobile",
+         "warning"
+        ],
+        "label": "Stay off the roads Monday"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "take aim at",
+       "match": "taking aim at",
+       "meaning": "~을 겨냥하다; (폭풍 등이) ~을 향해 오다",
+       "note": "원래 '조준하다'. 뉴스에선 폭풍의 진로, 비판·규제의 표적을 말할 때 자주 씀.",
+       "examples": [
+        {
+         "en": "The new law takes aim at junk fees on concert tickets.",
+         "ko": "새 법은 콘서트 티켓의 숨은 수수료를 겨냥하고 있어요.",
+         "hl": [
+          "takes aim at"
+         ]
+        },
+        {
+         "en": "A heat wave is taking aim at the Southwest this weekend.",
+         "ko": "이번 주말 남서부에 폭염이 닥칠 예정이에요.",
+         "hl": [
+          "taking aim at"
+         ]
+        },
+        {
+         "en": "In her speech, she took aim at her old company.",
+         "ko": "그녀는 연설에서 예전 회사를 저격했어요.",
+         "hl": [
+          "took aim at"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "get underway",
+       "match": "gets underway",
+       "meaning": "시작되다, (본격적으로) 막이 오르다",
+       "note": "행사·작업·시즌이 시작될 때. start보다 뉴스·안내 방송에서 자주 들리는 표현.",
+       "examples": [
+        {
+         "en": "The meeting will get underway at nine sharp.",
+         "ko": "회의는 9시 정각에 시작합니다."
+        },
+        {
+         "en": "Holiday shopping got underway early this year.",
+         "ko": "올해는 연말 쇼핑 시즌이 일찍 시작됐어요.",
+         "hl": [
+          "got underway"
+         ]
+        },
+        {
+         "en": "Repairs on the bridge are already underway.",
+         "ko": "다리 보수 공사는 이미 진행 중이에요.",
+         "hl": [
+          "underway"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "go downhill",
+       "meaning": "(상황·상태가) 나빠지다, 내리막길을 걷다",
+       "note": "구어적·비유적. 날씨, 건강, 가게 품질, 분위기가 점점 나빠질 때.",
+       "examples": [
+        {
+         "en": "The party went downhill after the music stopped.",
+         "ko": "음악이 꺼지자 파티 분위기가 확 식었어요.",
+         "hl": [
+          "went downhill"
+         ]
+        },
+        {
+         "en": "That restaurant has really gone downhill lately.",
+         "ko": "그 식당 요즘 정말 예전 같지 않아요.",
+         "hl": [
+          "gone downhill"
+         ]
+        },
+        {
+         "en": "My sleep goes downhill when I drink coffee late.",
+         "ko": "늦게 커피를 마시면 잠을 잘 못 자요.",
+         "hl": [
+          "goes downhill"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "knock out power",
+       "meaning": "(폭풍·사고가) 전기를 끊다, 정전을 일으키다",
+       "note": "날씨 기사 단골. knock out power to 10,000 homes처럼 'to + 대상'을 붙임. 명사는 power outage.",
+       "examples": [
+        {
+         "en": "Last night's storm knocked out power for hours.",
+         "ko": "어젯밤 폭풍으로 몇 시간 동안 정전이 됐어요.",
+         "hl": [
+          "knocked out power"
+         ]
+        },
+        {
+         "en": "A falling tree knocked out power to our street.",
+         "ko": "나무가 쓰러지면서 우리 동네 거리 전체가 정전됐어요.",
+         "hl": [
+          "knocked out power"
+         ]
+        },
+        {
+         "en": "Strong winds could knock out power, so charge your phone.",
+         "ko": "강풍에 정전이 될 수 있으니 휴대폰을 충전해 두세요."
+        }
+       ]
+      },
+      {
+       "phrase": "a different story",
+       "meaning": "사정이 전혀 다른 일, 완전히 딴 얘기",
+       "note": "앞의 상황과 대비할 때. it's a different story / that's another story처럼 씀.",
+       "examples": [
+        {
+         "en": "Cooking for two is easy, but for twenty, it's a different story.",
+         "ko": "두 명 요리는 쉽지만, 스무 명이면 얘기가 완전히 달라요."
+        },
+        {
+         "en": "The game looks simple, but winning is a different story.",
+         "ko": "그 게임은 쉬워 보이지만, 이기는 건 전혀 다른 문제예요."
+        },
+        {
+         "en": "Weekdays are quiet here, but Saturdays are a different story.",
+         "ko": "평일엔 여기 한산한데, 토요일은 완전히 딴판이에요."
+        }
+       ]
+      },
+      {
+       "phrase": "brace for",
+       "meaning": "(나쁜 일에) 대비하다, 마음의 준비를 단단히 하다",
+       "note": "기사체. 폭풍·충격·가격 인상처럼 피할 수 없는 일 앞에서 몸을 웅크리는 이미지.",
+       "examples": [
+        {
+         "en": "Shoppers are bracing for higher prices next year.",
+         "ko": "소비자들은 내년 물가 상승에 대비하고 있어요.",
+         "hl": [
+          "bracing for"
+         ]
+        },
+        {
+         "en": "Brace for long lines at the airport this week.",
+         "ko": "이번 주 공항에선 긴 줄을 각오하세요.",
+         "hl": [
+          "Brace for"
+         ]
+        },
+        {
+         "en": "The city braced for a foot of snow.",
+         "ko": "도시는 30cm 폭설에 대비했어요.",
+         "hl": [
+          "braced for"
+         ]
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Powerful nor'easter poised to strike 14-state region to start year's final week (AP via PBS NewsHour, Dec. 27, 2026)",
+       "url": "https://pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week"
+      },
+      {
+       "title": "Super El Niño-fueled nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms (FOX Weather, Dec. 27, 2026)",
+       "url": "https://foxweather.com/weather-news/super-el-nino-noreaster-rain-snow-bomb-cyclone-2026"
+      },
+      {
+       "title": "Nor'easter Threatens East Coast with Flooding Rain and Damaging Winds (Weatherboy, Dec. 27, 2026)",
+       "url": "https://weatherboy.com/noreaster-threatens-east-coast-with-flooding-rain-and-damaging-winds/"
+      },
+      {
+       "title": "Potential nor'easter could cause another holiday travel headache (CBS News, Dec. 26, 2026)",
+       "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+      }
+     ],
+     "video": "videos/2026-12-28-a.mp4",
+     "video_mb": 6.64,
+     "duration": 613.6,
+     "chapters": [
+      4.0,
+      70.0,
+      413.93,
+      473.87,
+      539.87
+     ],
+     "practice": [
+      72.6,
+      130.57,
+      155.17,
+      193.33,
+      213.23,
+      232.33,
+      272.5,
+      293.3,
+      338.3,
+      356.0,
+      394.63
+     ],
+     "exmarks": [
+      95.4,
+      114.1,
+      175.97,
+      254.93,
+      318.8,
+      378.3
+     ],
+     "audio": "videos/2026-12-28-a.m4a",
+     "audio_mb": 2.92
+    },
+    {
+     "id": "b",
+     "topic_ko": "유통·AI · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Amazon Weighs Letting Rival AI Shopping Agents In",
+     "headline_ko": "아마존, AI 쇼핑 '빗장' 푸나…오픈AI·메타 쇼핑 에이전트 입점 협상",
+     "sentences": [
+      {
+       "en": "Amazon is exploring deals to let AI shopping agents from OpenAI and Meta onto its store, the Financial Times reports.",
+       "ko": "파이낸셜타임스에 따르면, 아마존이 오픈AI와 메타의 AI 쇼핑 에이전트를 자사 쇼핑몰에 들이는 계약을 검토하고 있습니다.",
+       "hl": [
+        "exploring deals"
+       ],
+       "visual": {
+        "icons": [
+         "shopping-cart",
+         "robot"
+        ],
+        "label": "AI agents on Amazon?"
+       }
+      },
+      {
+       "en": "It marks a striking shift for a retailer that has kept outside bots at arm's length for over a year.",
+       "ko": "1년 넘게 외부 봇과 거리를 둬 온 유통 공룡으로서는 눈에 띄는 변화입니다.",
+       "hl": [
+        "a striking shift",
+        "at arm's length"
+       ],
+       "visual": {
+        "icons": [
+         "locked",
+         "robot"
+        ],
+        "big": "1 year+",
+        "label": "Bots kept out"
+       }
+      },
+      {
+       "en": "In September, Amazon shut out Meta's Muse assistant, complaining it failed to identify itself.",
+       "ko": "지난 9월 아마존은 메타의 AI 비서 '뮤즈'가 자신의 정체를 밝히지 않았다며 접속을 차단했습니다.",
+       "hl": [
+        "shut out"
+       ],
+       "visual": {
+        "icons": [
+         "no-entry",
+         "identification-card"
+        ],
+        "big": "Sept.",
+        "label": "Meta's Muse blocked"
+       }
+      },
+      {
+       "en": "This month, though, it softened its stance, striking its first such tie-up with a startup called Instinct.",
+       "ko": "그런데 이달 들어 아마존은 태도를 누그러뜨려, 스타트업 '인스팅트'와 이런 종류로는 첫 제휴를 맺었습니다.",
+       "hl": [
+        "softened its stance",
+        "tie-up"
+       ],
+       "visual": {
+        "icons": [
+         "handshake",
+         "rocket"
+        ],
+        "label": "First deal: Instinct"
+       }
+      },
+      {
+       "en": "But talks with the two tech giants have been bogged down by wrangling over data and commissions.",
+       "ko": "하지만 두 빅테크와의 협상은 데이터와 수수료를 둘러싼 줄다리기로 지지부진한 상태입니다.",
+       "hl": [
+        "bogged down",
+        "wrangling over"
+       ],
+       "visual": {
+        "icons": [
+         "balance-scale",
+         "card-file-box"
+        ],
+        "label": "Data and fees in dispute"
+       }
+      },
+      {
+       "en": "At stake is an advertising business worth nearly $70 billion a year, built on shoppers scrolling past sponsored listings.",
+       "say": "At stake is an advertising business worth nearly seventy billion dollars a year, built on shoppers scrolling past sponsored listings.",
+       "ko": "걸려 있는 것은 연간 700억 달러에 가까운 광고 사업인데, 쇼핑객들이 스크롤하며 보게 되는 광고 상품 목록 위에 세워진 사업입니다.",
+       "hl": [
+        "At stake",
+        "sponsored listings"
+       ],
+       "visual": {
+        "icons": [
+         "megaphone",
+         "money-bag"
+        ],
+        "big": "~$70B",
+        "label": "Amazon's ad business a year"
+       }
+      },
+      {
+       "en": "An agent that zeroes in on the best deal could simply skip those ads, depriving Amazon of lucrative revenue.",
+       "ko": "최저가만 콕 집어 찾는 에이전트라면 그런 광고를 그냥 건너뛰어, 아마존의 짭짤한 수익을 빼앗을 수 있습니다.",
+       "hl": [
+        "zeroes in on",
+        "lucrative"
+       ],
+       "visual": {
+        "icons": [
+         "magnifying-glass-tilted-right",
+         "label"
+        ],
+        "label": "Agents skip the ads"
+       }
+      },
+      {
+       "en": "Yet staying on the sidelines carries its own cost: Amazon's share of ChatGPT's shopping citations plunged from about 62% last year to under 3% this Cyber Monday.",
+       "say": "Yet staying on the sidelines carries its own cost: Amazon's share of ChatGPT's shopping citations plunged from about sixty-two percent last year to under three percent this Cyber Monday.",
+       "ko": "그렇다고 방관만 하는 것도 대가가 따릅니다. 챗GPT 쇼핑 답변에서 아마존이 인용되는 비율은 지난해 약 62%에서 올해 사이버먼데이에는 3% 미만으로 곤두박질쳤습니다.",
+       "hl": [
+        "staying on the sidelines",
+        "plunged"
+       ],
+       "visual": {
+        "icons": [
+         "chart-decreasing",
+         "speech-balloon"
+        ],
+        "from": "62%",
+        "to": "<3%",
+        "label": "Amazon in ChatGPT shopping"
+       }
+      },
+      {
+       "en": "Chief executive Andy Jassy insists any deal must be a fair exchange of value; a former executive calls letting bots in irreversible.",
+       "ko": "앤디 재시 최고경영자는 어떤 계약이든 공정한 가치 교환이어야 한다고 강조하고, 한 전직 임원은 봇을 들이는 것은 되돌릴 수 없는 일이라고 말합니다.",
+       "hl": [
+        "a fair exchange of value",
+        "irreversible"
+       ],
+       "visual": {
+        "icons": [
+         "man-office-worker",
+         "balance-scale"
+        ],
+        "label": "A fair exchange of value"
+       }
+      },
+      {
+       "en": "For now, Amazon seems determined to keep a tight grip on its customers as AI threatens to redraw the map of online shopping.",
+       "ko": "AI가 온라인 쇼핑의 판도를 새로 그리려 하는 가운데, 당분간 아마존은 고객을 꽉 붙잡아 두겠다는 의지가 확고해 보입니다.",
+       "hl": [
+        "keep a tight grip on",
+        "redraw the map"
+       ],
+       "visual": {
+        "icons": [
+         "package",
+         "world-map"
+        ],
+        "label": "Who owns the customer?"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "at arm's length",
+       "meaning": "(일부러) 거리를 두고, 너무 가까이하지 않고",
+       "note": "기사체·비유적. keep A at arm's length 형태로 씀. 경계심이나 조심스러움이 깔린 거리 두기.",
+       "examples": [
+        {
+         "en": "She keeps her coworkers at arm's length.",
+         "ko": "그녀는 직장 동료들과 일정한 거리를 둬요."
+        },
+        {
+         "en": "I tend to keep pushy salespeople at arm's length.",
+         "ko": "저는 막무가내로 들이대는 판매원과는 거리를 두는 편이에요."
+        },
+        {
+         "en": "The startup kept big investors at arm's length for years.",
+         "ko": "그 스타트업은 수년간 큰손 투자자들과 거리를 뒀어요."
+        }
+       ]
+      },
+      {
+       "phrase": "soften its stance",
+       "match": "softened its stance",
+       "meaning": "입장을 누그러뜨리다, 태도를 완화하다",
+       "note": "기사체·다소 격식. 주어에 따라 its/his/her/their stance로 바꿈. 반대는 harden one's stance.",
+       "examples": [
+        {
+         "en": "The school softened its stance on phones at lunch.",
+         "ko": "학교가 점심시간 휴대폰 사용에 대한 입장을 완화했어요.",
+         "hl": [
+          "softened its stance"
+         ]
+        },
+        {
+         "en": "My dad finally softened his stance on getting a dog.",
+         "ko": "아빠가 드디어 강아지 키우는 문제에 대해 태도가 누그러지셨어요.",
+         "hl": [
+          "softened his stance"
+         ]
+        },
+        {
+         "en": "The landlord won't soften her stance on pets.",
+         "ko": "집주인은 반려동물에 대한 입장을 굽히지 않을 거예요.",
+         "hl": [
+          "soften her stance"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "bogged down",
+       "meaning": "(진흙탕에 빠진 듯) 지지부진한, 발이 묶인",
+       "note": "구어·기사체 모두. be/get bogged down in/by ~. 협상, 프로젝트, 세부 사항에 얽매일 때.",
+       "examples": [
+        {
+         "en": "Don't get bogged down in the small details.",
+         "ko": "사소한 세부 사항에 얽매이지 마세요."
+        },
+        {
+         "en": "The project got bogged down by endless meetings.",
+         "ko": "끝없는 회의 때문에 프로젝트가 지지부진해졌어요."
+        },
+        {
+         "en": "I was bogged down with emails all morning.",
+         "ko": "오전 내내 이메일에 파묻혀 있었어요."
+        }
+       ]
+      },
+      {
+       "phrase": "at stake",
+       "meaning": "(성패·손실이) 걸려 있는, 위태로운",
+       "note": "기사체. 'At stake is ~'처럼 문장 맨 앞에 두면 무엇이 걸려 있는지 강조하는 뉴스 특유의 도치 구문.",
+       "examples": [
+        {
+         "en": "With the title at stake, both teams played hard.",
+         "ko": "우승이 걸려 있어서 두 팀 모두 치열하게 뛰었어요."
+        },
+        {
+         "en": "There's a lot of money at stake in this deal.",
+         "ko": "이번 거래에는 큰돈이 걸려 있어요."
+        },
+        {
+         "en": "Our reputation is at stake, so let's get it right.",
+         "ko": "우리 평판이 걸린 일이니 제대로 합시다."
+        }
+       ]
+      },
+      {
+       "phrase": "zero in on",
+       "match": "zeroes in on",
+       "meaning": "~에 초점을 맞추다, ~을 콕 집어내다",
+       "note": "구어적·비유적. 원래 '조준을 맞추다'. 목표·문제·해결책을 정확히 짚어 낼 때.",
+       "examples": [
+        {
+         "en": "The app zeroes in on the cheapest flights.",
+         "ko": "그 앱은 가장 싼 항공편을 콕 집어 찾아 줘요.",
+         "hl": [
+          "zeroes in on"
+         ]
+        },
+        {
+         "en": "The mechanic quickly zeroed in on the problem.",
+         "ko": "정비사가 금방 문제를 정확히 짚어 냈어요.",
+         "hl": [
+          "zeroed in on"
+         ]
+        },
+        {
+         "en": "Let's zero in on the two best options.",
+         "ko": "가장 좋은 선택지 두 개로 좁혀 봅시다."
+        }
+       ]
+      },
+      {
+       "phrase": "stay on the sidelines",
+       "match": "staying on the sidelines",
+       "meaning": "관망하다, 끼어들지 않고 지켜만 보다",
+       "note": "기사체·비유적. 경기장 밖(sideline)에서 구경하는 모습. 투자·경쟁 기사에 자주 등장.",
+       "examples": [
+        {
+         "en": "Many investors chose to stay on the sidelines this week.",
+         "ko": "많은 투자자가 이번 주에는 관망하기로 했어요."
+        },
+        {
+         "en": "I stayed on the sidelines while my friends argued.",
+         "ko": "친구들이 다툴 때 저는 끼어들지 않고 지켜만 봤어요.",
+         "hl": [
+          "stayed on the sidelines"
+         ]
+        },
+        {
+         "en": "You can't stay on the sidelines forever; just apply!",
+         "ko": "언제까지 구경만 할 순 없어요. 일단 지원해 보세요!"
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Amazon explores AI agent deals with Meta and OpenAI: FT (Crypto Briefing, Dec. 25, 2026)",
+       "url": "https://cryptobriefing.com/amazon-discusses-meta-openai-agent-tie-ins/"
+      },
+      {
+       "title": "Amazon weighs OpenAI, Meta agent tie-ins, wary of Meta terms (AI Weekly, Dec. 25, 2026)",
+       "url": "https://aiweekly.co/alerts/amazon-weighs-openai-meta-agent-tie-ins-wary-of-meta-terms"
+      },
+      {
+       "title": "Amazon weighs opening shopping to external AI, talks with OpenAI and Meta after Instinct deal (DigitalToday, Dec. 26, 2026)",
+       "url": "https://www.digitaltoday.co.kr/en/view/144001/amazon-weighs-opening-shopping-to-external-ai-talks-with-openai-meta-after-instinct-deal"
+      },
+      {
+       "title": "Amazon's ChatGPT Shopping Citations Drop 96%, BrightEdge Finds (MarTech Cube, Dec. 17, 2026)",
+       "url": "https://www.martechcube.com/amazons-chatgpt-shopping-citations-drop-96-brightedge-finds/"
+      }
+     ],
+     "video": "videos/2026-12-28-b.mp4",
+     "video_mb": 8.07,
+     "duration": 730.47,
+     "chapters": [
+      4.0,
+      87.77,
+      483.33,
+      555.47,
+      639.23
+     ],
+     "practice": [
+      90.37,
+      121.17,
+      163.2,
+      187.1,
+      228.93,
+      269.07,
+      316.17,
+      360.43,
+      420.33,
+      453.23
+     ],
+     "exmarks": [
+      144.87,
+      210.4,
+      251.63,
+      298.57,
+      343.07,
+      401.03
+     ],
+     "audio": "videos/2026-12-28-b.m4a",
+     "audio_mb": 3.67
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "weekday_ko": "일",
    "stories": [
