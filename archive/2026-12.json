@@ -2,6 +2,738 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-29",
+   "weekday_ko": "화",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "과학·우주",
+     "voice": "af_heart",
+     "speed": 1.0,
+     "headline_en": "NASA Rolls Its Artemis III Rocket to the Launch Pad",
+     "headline_ko": "NASA '아르테미스 3호' 로켓 발사대로 출발…수소 누출 잡을 연료 주입 시험 앞둬",
+     "sentences": [
+      {
+       "en": "NASA's giant Moon rocket for Artemis III is on the move at Kennedy Space Center in Florida.",
+       "say": "NASA's giant Moon rocket for Artemis Three is on the move at Kennedy Space Center in Florida.",
+       "ko": "NASA의 '아르테미스 3호' 달 탐사용 초대형 로켓이 플로리다주 케네디 우주센터에서 움직이기 시작했습니다.",
+       "hl": [
+        "on the move"
+       ],
+       "visual": {
+        "icons": [
+         "rocket",
+         "crescent-moon"
+        ],
+        "big": "Artemis III",
+        "label": "Kennedy Space Center"
+       }
+      },
+      {
+       "en": "On Monday, a massive crawler began hauling it about 4 miles to the launch pad.",
+       "say": "On Monday, a massive crawler began hauling it about four miles to the launch pad.",
+       "ko": "월요일(현지시간), 거대한 크롤러(운반 차량)가 로켓을 싣고 약 4마일(약 6.4km) 떨어진 발사대로 옮기기 시작했습니다.",
+       "hl": [
+        "hauling"
+       ],
+       "visual": {
+        "icons": [
+         "articulated-lorry",
+         "motorway"
+        ],
+        "big": "4 miles",
+        "label": "To Launch Pad 39B"
+       }
+      },
+      {
+       "en": "The trip can take up to 12 hours, because the crawler creeps along at under 1 mile per hour.",
+       "say": "The trip can take up to twelve hours, because the crawler creeps along at under one mile per hour.",
+       "ko": "크롤러는 시속 1마일(약 1.6km)도 안 되는 속도로 기어가듯 움직이기 때문에, 이동에만 최대 12시간이 걸릴 수 있습니다.",
+       "hl": [
+        "creeps along"
+       ],
+       "visual": {
+        "icons": [
+         "turtle",
+         "hourglass-done"
+        ],
+        "big": "12 hours",
+        "label": "Under 1 mph"
+       }
+      },
+      {
+       "en": "For now, it's a so-called short stack, with no upper stage and no Orion capsule on top.",
+       "ko": "지금은 상단부도, 꼭대기의 오리온 캡슐도 없이 몸체만 세운, 이른바 '쇼트 스택' 상태입니다.",
+       "hl": [
+        "so-called",
+        "short stack"
+       ],
+       "visual": {
+        "icons": [
+         "rocket",
+         "puzzle-piece"
+        ],
+        "label": "Core stage + 2 boosters"
+       }
+      },
+      {
+       "en": "The coming test zeroes in on redesigned fuel line connections meant to stop hydrogen leaks.",
+       "ko": "이번 시험은 수소 누출을 막기 위해 새로 설계한 연료 라인 연결부를 집중적으로 점검합니다.",
+       "hl": [
+        "zeroes in on"
+       ],
+       "visual": {
+        "icons": [
+         "wrench",
+         "droplet"
+        ],
+        "label": "Redesigned fuel connections"
+       }
+      },
+      {
+       "en": "Leaks held up both earlier Artemis missions, so getting this right really matters.",
+       "ko": "앞선 두 차례의 아르테미스 임무가 모두 누출 문제로 발목이 잡혔던 만큼, 이번에 제대로 해내는 것이 정말 중요합니다.",
+       "hl": [
+        "held up",
+        "getting this right"
+       ],
+       "visual": {
+        "icons": [
+         "warning",
+         "hourglass-done"
+        ],
+        "label": "Leaks delayed Artemis I and II"
+       }
+      },
+      {
+       "en": "Soon, teams will pump about 733,000 gallons of super-cold fuel into the rocket.",
+       "say": "Soon, teams will pump about seven hundred thirty-three thousand gallons of super-cold fuel into the rocket.",
+       "ko": "곧 작업팀은 약 73만 3천 갤런(약 277만 리터)의 초저온 연료를 로켓에 채워 넣습니다.",
+       "hl": [
+        "super-cold"
+       ],
+       "visual": {
+        "icons": [
+         "fuel-pump",
+         "snowflake"
+        ],
+        "big": "733,000 gal",
+        "label": "Super-cold fuel"
+       }
+      },
+      {
+       "en": "They'll run through a mock countdown and stop about 30 seconds before liftoff.",
+       "say": "They'll run through a mock countdown and stop about thirty seconds before liftoff.",
+       "ko": "모의 카운트다운을 진행하다가 발사 약 30초 전에 멈추게 됩니다.",
+       "hl": [
+        "run through",
+        "mock countdown"
+       ],
+       "visual": {
+        "icons": [
+         "stopwatch",
+         "rocket"
+        ],
+        "big": "T-30 sec",
+        "label": "Practice countdown"
+       }
+      },
+      {
+       "en": "Artemis III, slated for next summer, will circle Earth instead of landing on the Moon.",
+       "say": "Artemis Three, slated for next summer, will circle Earth instead of landing on the Moon.",
+       "ko": "내년 여름으로 예정된 아르테미스 3호는 달에 착륙하지 않고 지구 궤도를 돌게 됩니다.",
+       "hl": [
+        "slated for"
+       ],
+       "visual": {
+        "icons": [
+         "globe-showing-americas",
+         "satellite"
+        ],
+        "big": "Summer 2027",
+        "label": "Earth orbit, no landing"
+       }
+      },
+      {
+       "en": "Its four astronauts will practice docking with test versions of lunar landers from SpaceX and Blue Origin.",
+       "ko": "우주비행사 4명은 스페이스X와 블루 오리진이 만든 시험용 달 착륙선과 도킹하는 연습을 합니다.",
+       "hl": [
+        "test versions"
+       ],
+       "visual": {
+        "icons": [
+         "astronaut",
+         "handshake"
+        ],
+        "big": "4 crew",
+        "label": "Docking practice"
+       }
+      },
+      {
+       "en": "If all goes well, a Moon landing will follow on a later mission.",
+       "ko": "모든 것이 순조롭게 진행되면, 달 착륙은 그다음 임무에서 이뤄집니다.",
+       "hl": [
+        "If all goes well"
+       ],
+       "visual": {
+        "icons": [
+         "crescent-moon",
+         "footprints"
+        ],
+        "label": "Moon landing comes next"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "on the move",
+       "meaning": "이동 중인, (멈추지 않고) 움직이고 있는",
+       "note": "사람·차량·물건뿐 아니라 물가·시장이 '들썩일' 때도 쓰는 구어·기사 표현.",
+       "examples": [
+        {
+         "en": "The kids are always on the move, so they're hard to photograph.",
+         "ko": "아이들이 늘 쉬지 않고 움직여서 사진 찍기가 힘들어요."
+        },
+        {
+         "en": "Prices are on the move again at the grocery store.",
+         "ko": "마트 물가가 또 들썩이고 있어요."
+        },
+        {
+         "en": "I'm on the move all day, so just text me.",
+         "ko": "저 하루 종일 돌아다니니까 그냥 문자 주세요."
+        }
+       ]
+      },
+      {
+       "phrase": "haul",
+       "match": "hauling",
+       "meaning": "(무거운 것을) 끌어 나르다, 실어 나르다",
+       "note": "carry보다 '무겁고 힘들게' 옮기는 느낌. 트럭 운송에도 씀. 명사 haul은 '운반, 한 번에 얻은 양(쇼핑 하울)'.",
+       "examples": [
+        {
+         "en": "We hauled the old couch down three flights of stairs.",
+         "ko": "우리는 낡은 소파를 계단 세 층 아래로 끙끙대며 옮겼어요.",
+         "hl": [
+          "hauled"
+         ]
+        },
+        {
+         "en": "That truck hauls fresh fish to the market every morning.",
+         "ko": "그 트럭은 매일 아침 시장으로 신선한 생선을 실어 날라요.",
+         "hl": [
+          "hauls"
+         ]
+        },
+        {
+         "en": "Can you help me haul these boxes to the car?",
+         "ko": "이 상자들 차까지 옮기는 것 좀 도와줄래요?"
+        }
+       ]
+      },
+      {
+       "phrase": "zero in on",
+       "match": "zeroes in on",
+       "meaning": "~에 초점을 맞추다, ~을 집중적으로 파고들다",
+       "note": "원래 '조준을 맞추다'. 문제·목표·대상을 좁혀서 집중할 때. 기사·회의에서 자주 들림.",
+       "examples": [
+        {
+         "en": "The coach zeroed in on our weak defense.",
+         "ko": "코치는 우리 팀의 약한 수비를 집중적으로 파고들었어요.",
+         "hl": [
+          "zeroed in on"
+         ]
+        },
+        {
+         "en": "Let's zero in on the two biggest problems first.",
+         "ko": "가장 큰 문제 두 가지부터 집중해서 봅시다."
+        },
+        {
+         "en": "The app zeroes in on where your money actually goes.",
+         "ko": "그 앱은 돈이 실제로 어디로 나가는지 콕 집어 보여줘요.",
+         "hl": [
+          "zeroes in on"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "hold up",
+       "match": "held up",
+       "meaning": "지연시키다, 발목을 잡다",
+       "note": "be held up(지연되다) 형태로 일상에서도 자주 씀. 교통 체증·서류 문제로 늦어질 때.",
+       "examples": [
+        {
+         "en": "Sorry I'm late, I got held up in traffic.",
+         "ko": "늦어서 미안해요, 차가 막혀서 늦어졌어요.",
+         "hl": [
+          "held up"
+         ]
+        },
+        {
+         "en": "A missing signature held up my visa for weeks.",
+         "ko": "서명 하나가 빠져서 비자가 몇 주나 지연됐어요.",
+         "hl": [
+          "held up"
+         ]
+        },
+        {
+         "en": "Don't let one small detail hold up the whole project.",
+         "ko": "작은 것 하나 때문에 프로젝트 전체가 늦어지게 하지 마세요."
+        }
+       ]
+      },
+      {
+       "phrase": "be slated for",
+       "match": "slated for",
+       "meaning": "~로 예정되어 있다",
+       "note": "기사체. scheduled for와 같은 뜻으로, 일정·개봉·출시·완공 시점을 말할 때 자주 씀.",
+       "examples": [
+        {
+         "en": "The new bridge is slated for completion in 2028.",
+         "ko": "새 다리는 2028년에 완공될 예정이에요.",
+         "hl": [
+          "slated for"
+         ]
+        },
+        {
+         "en": "Her next album is slated for a spring release.",
+         "ko": "그녀의 다음 앨범은 봄에 나올 예정이에요.",
+         "hl": [
+          "slated for"
+         ]
+        },
+        {
+         "en": "The meeting was slated for Friday, but it got pushed back.",
+         "ko": "회의가 금요일로 잡혀 있었는데 미뤄졌어요.",
+         "hl": [
+          "slated for"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "if all goes well",
+       "meaning": "모든 게 순조로우면, 별일 없으면",
+       "note": "계획을 말할 때 단서처럼 붙이는 표현. if everything goes to plan과 비슷.",
+       "examples": [
+        {
+         "en": "If all goes well, we'll move into the new house in March.",
+         "ko": "별일 없으면 3월에 새집으로 이사해요."
+        },
+        {
+         "en": "The surgery should take about an hour if all goes well.",
+         "ko": "순조롭게 진행되면 수술은 한 시간쯤 걸릴 거예요."
+        },
+        {
+         "en": "If all goes well, I'll finish the report by Friday.",
+         "ko": "다 잘 풀리면 금요일까지 보고서를 끝낼 거예요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "NASA's big rocket begins to roll: Artemis III pushes toward summer launch with 1st trip to the pad (Orlando Sentinel via The Spokesman-Review, Dec. 28, 2026)",
+       "url": "https://spokesman.com/stories/2026/dec/28/nasas-big-rocket-begins-to-roll-artemis-iii-pushes"
+      },
+      {
+       "title": "Watch: NASA begins 12-hour rollout of Artemis III SLS 'short stack' to launch pad for fueling test (Starlust, Dec. 28, 2026)",
+       "url": "https://starlust.org/watch-nasa-begins-12-hour-rollout-of-artemis-iii-sls-short-stack-to-launch-pad-for-fueling-test/"
+      },
+      {
+       "title": "NASA Invites Media to Artemis III Short Stack Tanking Test (NASA, Dec. 2026)",
+       "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/"
+      },
+      {
+       "title": "Roll-out of Artemis III for Short Stack Test (SpacePolicyOnline, Dec. 22, 2026)",
+       "url": "https://spacepolicyonline.com/events/roll-out-of-artemis-iii-for-short-stack-test-dec-28-2026-ksc-600-am-et/"
+      }
+     ],
+     "video": "videos/2026-12-29-a.mp4",
+     "video_mb": 6.6,
+     "duration": 609.63,
+     "chapters": [
+      4.0,
+      70.07,
+      414.83,
+      469.77,
+      535.83
+     ],
+     "practice": [
+      72.67,
+      113.03,
+      149.4,
+      170.8,
+      193.2,
+      234.13,
+      271.5,
+      295.9,
+      315.0,
+      354.4,
+      380.2
+     ],
+     "exmarks": [
+      95.27,
+      132.53,
+      217.0,
+      253.93,
+      335.6,
+      396.4
+     ],
+     "audio": "videos/2026-12-29-a.m4a",
+     "audio_mb": 2.89
+    },
+    {
+     "id": "b",
+     "topic_ko": "경제·무역 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "AI Import Boom Drives U.S. Goods Trade Gap to a Record",
+     "headline_ko": "AI 장비 수입 폭증…美 11월 상품 무역적자 1,627억 달러로 사상 최대",
+     "sentences": [
+      {
+       "en": "America's goods trade deficit ballooned to a record $162.7 billion in November, as a voracious appetite for AI hardware sucked in imports.",
+       "say": "America's goods trade deficit ballooned to a record one hundred sixty-two point seven billion dollars in November, as a voracious appetite for AI hardware sucked in imports.",
+       "ko": "AI 하드웨어에 대한 왕성한 수요가 수입품을 빨아들이면서, 11월 미국의 상품 무역적자가 사상 최대인 1,627억 달러로 불어났습니다.",
+       "hl": [
+        "ballooned to",
+        "voracious appetite"
+       ],
+       "visual": {
+        "icons": [
+         "chart-increasing",
+         "ship"
+        ],
+        "big": "$162.7B",
+        "label": "Record goods trade gap"
+       }
+      },
+      {
+       "en": "The shortfall widened by $13 billion from October, marking the fifth straight month the gap has grown, Census Bureau data showed Monday.",
+       "say": "The shortfall widened by thirteen billion dollars from October, marking the fifth straight month the gap has grown, Census Bureau data showed Monday.",
+       "ko": "월요일 발표된 인구조사국 자료에 따르면, 적자 폭은 10월보다 130억 달러 커지며 5개월 연속 확대됐습니다.",
+       "hl": [
+        "shortfall",
+        "fifth straight month"
+       ],
+       "visual": {
+        "icons": [
+         "spiral-calendar",
+         "chart-increasing"
+        ],
+        "from": "$149.7B",
+        "to": "$162.7B",
+        "label": "5th straight monthly rise"
+       }
+      },
+      {
+       "en": "Economists had penciled in a modest narrowing, so the reading blew well past expectations.",
+       "ko": "경제학자들은 적자가 소폭 줄어들 것으로 내다봤던 터라, 이번 수치는 예상을 크게 벗어났습니다.",
+       "hl": [
+        "penciled in",
+        "blew well past"
+       ],
+       "visual": {
+        "icons": [
+         "memo",
+         "collision"
+        ],
+        "label": "Far wider than forecast"
+       }
+      },
+      {
+       "en": "Imports climbed $6.5 billion to an all-time high, while exports slid $6.6 billion on the back of weaker oil and industrial shipments.",
+       "say": "Imports climbed six point five billion dollars to an all-time high, while exports slid six point six billion dollars on the back of weaker oil and industrial shipments.",
+       "ko": "수입은 65억 달러 늘어 사상 최고치를 기록한 반면, 수출은 석유와 산업용 원자재 선적이 줄어든 여파로 66억 달러 감소했습니다.",
+       "hl": [
+        "all-time high",
+        "on the back of"
+       ],
+       "visual": {
+        "icons": [
+         "package",
+         "oil-drum"
+        ],
+        "big": "+$6.5B",
+        "label": "Imports up, exports down"
+       }
+      },
+      {
+       "en": "Capital goods imports jumped 5.2%, accounting for the lion's share of the increase, as tech giants scramble to fill data centers with servers and chips.",
+       "say": "Capital goods imports jumped five point two percent, accounting for the lion's share of the increase, as tech giants scramble to fill data centers with servers and chips.",
+       "ko": "자본재 수입이 5.2% 급증하며 증가분의 대부분을 차지했는데, 빅테크 기업들이 앞다퉈 데이터센터를 서버와 반도체로 채우고 있기 때문입니다.",
+       "hl": [
+        "the lion's share",
+        "scramble to"
+       ],
+       "visual": {
+        "icons": [
+         "desktop-computer",
+         "robot"
+        ],
+        "big": "+5.2%",
+        "label": "Capital goods imports"
+       }
+      },
+      {
+       "en": "Because imports are subtracted when calculating economic output, the widening gap is poised to weigh on growth in the final quarter of the year.",
+       "ko": "경제 성장률(GDP)을 계산할 때 수입은 빼기 때문에, 적자 확대는 4분기 성장률을 끌어내릴 것으로 보입니다.",
+       "hl": [
+        "poised to",
+        "weigh on"
+       ],
+       "visual": {
+        "icons": [
+         "chart-decreasing",
+         "classical-building"
+        ],
+        "big": "Q4",
+        "label": "A drag on growth"
+       }
+      },
+      {
+       "en": "Still, some economists caution against reading too much into the figure, since the imported gear counts as business investment once it is installed.",
+       "ko": "다만 일부 경제학자들은 수입된 장비가 설치되면 기업 투자로 잡히는 만큼, 이 수치를 지나치게 확대 해석하지 말라고 조언합니다.",
+       "hl": [
+        "reading too much into"
+       ],
+       "visual": {
+        "icons": [
+         "balance-scale",
+         "factory"
+        ],
+        "label": "Imports become investment"
+       }
+      },
+      {
+       "en": "In other words, the AI spending spree is propping up investment even as it drags the trade balance deeper into the red.",
+       "ko": "다시 말해, AI 투자 열풍이 투자를 떠받치는 동시에 무역수지는 더 깊은 적자로 끌어내리고 있는 셈입니다.",
+       "hl": [
+        "propping up",
+        "into the red"
+       ],
+       "visual": {
+        "icons": [
+         "robot",
+         "chart-decreasing"
+        ],
+        "label": "Investment up, trade gap wider"
+       }
+      },
+      {
+       "en": "A fuller picture, including services, where America typically runs a surplus, is due on January 7.",
+       "say": "A fuller picture, including services, where America typically runs a surplus, is due on January seventh.",
+       "ko": "미국이 보통 흑자를 내는 서비스 부문까지 포함한 전체 무역 통계는 1월 7일에 나옵니다.",
+       "hl": [
+        "a fuller picture",
+        "runs a surplus"
+       ],
+       "visual": {
+        "icons": [
+         "spiral-calendar",
+         "bar-chart"
+        ],
+        "big": "Jan. 7",
+        "label": "Full report with services"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "pencil in",
+       "match": "penciled in",
+       "meaning": "(바뀔 수 있다는 전제로) 일단 잡아 두다, 잠정적으로 예상하다",
+       "note": "구어·기사체. 연필로 써 두듯 확정 전의 일정·전망. 미국식 철자는 penciled, 영국식은 pencilled.",
+       "examples": [
+        {
+         "en": "I've penciled in lunch with Sarah for Thursday.",
+         "ko": "목요일에 사라랑 점심 약속을 일단 잡아 뒀어요.",
+         "hl": [
+          "penciled in"
+         ]
+        },
+        {
+         "en": "Let's pencil in a call for next week and confirm later.",
+         "ko": "다음 주에 통화하는 걸로 일단 잡아 두고 나중에 확정하죠."
+        },
+        {
+         "en": "Analysts had penciled in a small rise in sales.",
+         "ko": "애널리스트들은 매출이 소폭 늘 것으로 예상했었어요.",
+         "hl": [
+          "penciled in"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "on the back of",
+       "meaning": "~에 힘입어, ~의 여파로",
+       "note": "기사체·다소 격식. 결과의 원인을 말할 때 쓰며, 좋은 일(on the back of strong sales)에도 나쁜 일에도 씀.",
+       "examples": [
+        {
+         "en": "Shares rose on the back of strong holiday sales.",
+         "ko": "연말 매출 호조에 힘입어 주가가 올랐어요."
+        },
+        {
+         "en": "The town grew on the back of the new factory.",
+         "ko": "그 마을은 새 공장 덕분에 성장했어요."
+        },
+        {
+         "en": "Lettuce prices fell on the back of a bumper harvest.",
+         "ko": "대풍작의 여파로 상추 값이 떨어졌어요."
+        }
+       ]
+      },
+      {
+       "phrase": "the lion's share",
+       "meaning": "가장 큰 몫, 대부분",
+       "note": "비유적. 사자가 먹이를 거의 다 차지한다는 이솝 우화에서 유래. 예산·이익·일·책임의 '대부분'.",
+       "examples": [
+        {
+         "en": "My older brother always got the lion's share of the pizza.",
+         "ko": "형이 늘 피자를 제일 많이 먹었어요."
+        },
+        {
+         "en": "Rent takes the lion's share of my paycheck.",
+         "ko": "월급의 대부분이 월세로 나가요."
+        },
+        {
+         "en": "She did the lion's share of the work on that project.",
+         "ko": "그 프로젝트 일은 그녀가 거의 다 했어요."
+        }
+       ]
+      },
+      {
+       "phrase": "weigh on",
+       "meaning": "~을 짓누르다, ~에 부담을 주다",
+       "note": "기사체. 경제·시장 기사 단골(weigh on stocks/growth). 걱정이 마음을 짓누를 때(weigh on my mind)도 씀.",
+       "examples": [
+        {
+         "en": "High mortgage rates continue to weigh on home sales.",
+         "ko": "높은 주택담보대출 금리가 계속 주택 판매에 부담을 주고 있어요."
+        },
+        {
+         "en": "That decision has been weighing on him all week.",
+         "ko": "그 결정이 일주일 내내 그의 마음을 짓눌렀어요.",
+         "hl": [
+          "weighing on"
+         ]
+        },
+        {
+         "en": "Bad weather weighed on holiday shopping this year.",
+         "ko": "올해는 궂은 날씨가 연말 쇼핑에 악영향을 줬어요.",
+         "hl": [
+          "weighed on"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "read too much into",
+       "match": "reading too much into",
+       "meaning": "~을 지나치게 확대 해석하다, 실제 이상으로 의미를 두다",
+       "note": "구어·기사 공통. 숫자·말·행동에 과한 의미를 부여할 때. Don't read too much into it(너무 깊게 생각하지 마).",
+       "examples": [
+        {
+         "en": "Don't read too much into his short reply.",
+         "ko": "그 사람 답장이 짧다고 너무 깊게 생각하지 마세요."
+        },
+        {
+         "en": "I wouldn't read too much into one bad month.",
+         "ko": "한 달 실적이 나빴다고 너무 의미를 두진 않겠어요."
+        },
+        {
+         "en": "Fans are reading too much into her latest post.",
+         "ko": "팬들이 그녀의 최근 게시물을 지나치게 확대 해석하고 있어요.",
+         "hl": [
+          "reading too much into"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "prop up",
+       "match": "propping up",
+       "meaning": "떠받치다, (무너지지 않게) 지탱하다",
+       "note": "원래 '버팀목을 대다'. 경제 기사에선 경기·주가·통화를 '받쳐 준다'는 뉘앙스로, 다소 인위적인 지탱을 암시하기도 함.",
+       "examples": [
+        {
+         "en": "Government spending is propping up the local economy.",
+         "ko": "정부 지출이 지역 경제를 떠받치고 있어요.",
+         "hl": [
+          "propping up"
+         ]
+        },
+        {
+         "en": "She propped up her phone against a cup to watch the video.",
+         "ko": "그녀는 영상을 보려고 휴대폰을 컵에 기대 세워 놨어요.",
+         "hl": [
+          "propped up"
+         ]
+        },
+        {
+         "en": "Tourists are propping up sales at the mall this winter.",
+         "ko": "이번 겨울엔 관광객들이 쇼핑몰 매출을 떠받치고 있어요.",
+         "hl": [
+          "propping up"
+         ]
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "US goods trade deficit widens to $162.7B in November, the widest on record (StockAnalysis, Dec. 28, 2026)",
+       "url": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/"
+      },
+      {
+       "title": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump (OilPrice.com, Dec. 28, 2026)",
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html"
+      },
+      {
+       "title": "US goods trade deficit hits record $162.7 billion in November as capital-goods imports surge (The Factum, Dec. 28, 2026)",
+       "url": "https://thefactum.ai/articles/6a183c77-4ad6-4aa6-8220-2042386a178c"
+      },
+      {
+       "title": "U.S. Goods Trade Deficit Hits Record $162.7 Billion in November on AI Imports Surge (The Bay Area Brief, Dec. 28, 2026)",
+       "url": "https://thebayareabrief.com/articles/us-goods-trade-deficit-record-162-7-billion-november-ai-imports-surge-dec-28-2026"
+      }
+     ],
+     "video": "videos/2026-12-29-b.mp4",
+     "video_mb": 8.28,
+     "duration": 746.03,
+     "chapters": [
+      4.0,
+      89.6,
+      488.93,
+      567.5,
+      653.1
+     ],
+     "practice": [
+      92.2,
+      132.8,
+      165.0,
+      206.53,
+      261.43,
+      316.73,
+      367.27,
+      416.6,
+      463.63
+     ],
+     "exmarks": [
+      187.7,
+      242.93,
+      298.33,
+      348.73,
+      399.07,
+      444.7
+     ],
+     "audio": "videos/2026-12-29-b.m4a",
+     "audio_mb": 3.8
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "weekday_ko": "월",
    "stories": [
