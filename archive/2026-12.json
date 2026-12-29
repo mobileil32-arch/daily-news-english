@@ -2,6 +2,741 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-30",
+   "weekday_ko": "수",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "문화·새해",
+     "voice": "af_bella",
+     "speed": 1.0,
+     "headline_en": "Times Square Tests Its New Year's Eve Confetti",
+     "headline_ko": "타임스스퀘어, 새해맞이 색종이 '리허설'…자정에 1.4톤 쏟아진다",
+     "sentences": [
+      {
+       "en": "Times Square is gearing up to ring in 2027, and on Tuesday, crews tested its famous confetti.",
+       "say": "Times Square is gearing up to ring in twenty twenty-seven, and on Tuesday, crews tested its famous confetti.",
+       "ko": "타임스스퀘어가 2027년 새해맞이 준비에 한창인 가운데, 화요일(현지시간) 명물인 색종이를 시험 삼아 뿌려 봤습니다.",
+       "hl": [
+        "gearing up",
+        "ring in"
+       ],
+       "visual": {
+        "icons": [
+         "confetti-ball",
+         "cityscape"
+        ],
+        "big": "2027",
+        "label": "Confetti test run"
+       }
+      },
+      {
+       "en": "Colorful paper fluttered down over the square, giving visitors a sneak peek of Thursday night.",
+       "ko": "형형색색의 종이가 광장 위로 흩날리며 떨어졌고, 방문객들은 목요일 밤의 장관을 미리 살짝 엿볼 수 있었습니다.",
+       "hl": [
+        "fluttered down",
+        "sneak peek"
+       ],
+       "visual": {
+        "icons": [
+         "sparkles",
+         "eyes"
+        ],
+        "label": "A sneak peek"
+       }
+      },
+      {
+       "en": "At midnight on New Year's Eve, about 3,000 pounds of confetti will rain down on the revelers below.",
+       "say": "At midnight on New Year's Eve, about three thousand pounds of confetti will rain down on the revelers below.",
+       "ko": "새해 전야 자정이 되면 약 3,000파운드(약 1.4톤)의 색종이가 아래에 모인 인파 위로 쏟아져 내립니다.",
+       "hl": [
+        "rain down on",
+        "revelers"
+       ],
+       "visual": {
+        "icons": [
+         "confetti-ball",
+         "twelve-oclock"
+        ],
+        "big": "3,000 lbs",
+        "label": "Falls at midnight"
+       }
+      },
+      {
+       "en": "Tucked among the pieces are thousands of wishes, some written by hand and others sent in online.",
+       "ko": "종이 조각들 사이에는 수천 개의 소원이 숨어 있는데, 손으로 직접 쓴 것도 있고 온라인으로 보내온 것도 있습니다.",
+       "hl": [
+        "Tucked among",
+        "sent in"
+       ],
+       "visual": {
+        "icons": [
+         "memo",
+         "love-letter"
+        ],
+        "label": "Wishes in the confetti"
+       }
+      },
+      {
+       "en": "The famous ball, covered in 5,000 Waterford crystals, will begin its 60-second drop at 11:59 p.m.",
+       "say": "The famous ball, covered in five thousand Waterford crystals, will begin its sixty-second drop at eleven fifty-nine p.m.",
+       "ko": "워터퍼드 크리스털 5,000개로 뒤덮인 그 유명한 볼은 밤 11시 59분에 60초간의 하강을 시작합니다.",
+       "hl": [
+        "covered in"
+       ],
+       "visual": {
+        "icons": [
+         "gem-stone",
+         "stopwatch"
+        ],
+        "big": "5,000",
+        "label": "Waterford crystals"
+       }
+      },
+      {
+       "en": "Charlie Puth and Chaka Khan will be the first artists ever to perform directly beneath the ball.",
+       "ko": "찰리 푸스와 샤카 칸은 볼 바로 아래에서 공연하는 사상 첫 아티스트가 됩니다.",
+       "hl": [
+        "directly beneath"
+       ],
+       "visual": {
+        "icons": [
+         "microphone",
+         "musical-notes"
+        ],
+        "label": "A first for the stage"
+       }
+      },
+      {
+       "en": "Ryan Seacrest and Rita Ora will host ABC's broadcast, which kicks off at 8 p.m. Eastern.",
+       "say": "Ryan Seacrest and Rita Ora will host ABC's broadcast, which kicks off at eight p.m. Eastern.",
+       "ko": "라이언 시크레스트와 리타 오라가 진행하는 ABC 중계방송은 미 동부시간 밤 8시에 시작합니다.",
+       "hl": [
+        "kicks off"
+       ],
+       "visual": {
+        "icons": [
+         "television",
+         "spiral-calendar"
+        ],
+        "big": "8 p.m. ET",
+        "label": "ABC and Disney+"
+       }
+      },
+      {
+       "en": "If you plan to go, brace for a long wait: viewing areas open at 3 p.m.",
+       "say": "If you plan to go, brace for a long wait: viewing areas open at three p.m.",
+       "ko": "현장에 갈 계획이라면 긴 기다림을 각오해야 합니다. 관람 구역은 오후 3시에 열립니다.",
+       "hl": [
+        "brace for"
+       ],
+       "visual": {
+        "icons": [
+         "hourglass-not-done",
+         "person-standing"
+        ],
+        "big": "3 p.m.",
+        "label": "Viewing areas open"
+       }
+      },
+      {
+       "en": "Times Square has hosted the party since 1904, and the first ball came down in 1907.",
+       "say": "Times Square has hosted the party since nineteen oh-four, and the first ball came down in nineteen oh-seven.",
+       "ko": "타임스스퀘어는 1904년부터 새해맞이 파티를 열어 왔고, 첫 볼 드롭은 1907년에 있었습니다.",
+       "hl": [
+        "came down"
+       ],
+       "visual": {
+        "icons": [
+         "tear-off-calendar",
+         "fireworks"
+        ],
+        "big": "1907",
+        "label": "First ball drop"
+       }
+      },
+      {
+       "en": "For the crowds and millions watching at home, the countdown is on.",
+       "ko": "광장에 모일 인파와 집에서 지켜볼 수백만 명에게, 이제 본격적인 카운트다운이 시작됐습니다.",
+       "hl": [
+        "the countdown is on"
+       ],
+       "visual": {
+        "icons": [
+         "fireworks",
+         "party-popper"
+        ],
+        "label": "Countdown to 2027"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "gear up",
+       "match": "gearing up",
+       "meaning": "준비 태세를 갖추다, 채비하다",
+       "note": "'본격적으로 준비에 돌입'하는 느낌. gear up for + 명사 / gear up to + 동사.",
+       "examples": [
+        {
+         "en": "Stores are gearing up for the holiday rush.",
+         "ko": "가게들이 연말 대목을 앞두고 준비에 한창이에요.",
+         "hl": [
+          "gearing up"
+         ]
+        },
+        {
+         "en": "We're gearing up to move into a new office next month.",
+         "ko": "저희는 다음 달 새 사무실로 옮길 채비를 하고 있어요.",
+         "hl": [
+          "gearing up"
+         ]
+        },
+        {
+         "en": "Time to gear up, the hike starts in ten minutes.",
+         "ko": "이제 채비하자, 10분 뒤에 등산 출발이야."
+        }
+       ]
+      },
+      {
+       "phrase": "ring in",
+       "meaning": "(새해를) 맞이하다",
+       "note": "종을 울려 새해를 맞던 데서 온 표현. ring out the old year는 '묵은해를 보내다'.",
+       "examples": [
+        {
+         "en": "How are you going to ring in the new year?",
+         "ko": "새해는 어떻게 맞을 거예요?"
+        },
+        {
+         "en": "We rang in the new year with fireworks on the beach.",
+         "ko": "우리는 해변에서 불꽃놀이를 보며 새해를 맞았어요.",
+         "hl": [
+          "rang in"
+         ]
+        },
+        {
+         "en": "My parents like to ring in the new year at home with a quiet dinner.",
+         "ko": "우리 부모님은 집에서 조용히 저녁을 드시며 새해 맞는 걸 좋아하세요."
+        }
+       ]
+      },
+      {
+       "phrase": "sneak peek",
+       "meaning": "(공개 전) 살짝 미리보기, 맛보기",
+       "note": "give/get a sneak peek (at/of)로 씀. peek(엿보기)이지 peak가 아님.",
+       "examples": [
+        {
+         "en": "The store gave us a sneak peek of its spring collection.",
+         "ko": "그 매장이 봄 신상품을 미리 살짝 보여줬어요."
+        },
+        {
+         "en": "Want a sneak peek at my wedding dress?",
+         "ko": "내 웨딩드레스 먼저 살짝 볼래?"
+        },
+        {
+         "en": "The trailer is only a sneak peek, but it looks amazing.",
+         "ko": "예고편은 맛보기일 뿐인데도 정말 멋져 보여요."
+        }
+       ]
+      },
+      {
+       "phrase": "rain down on",
+       "meaning": "~위로 쏟아져 내리다, 빗발치다",
+       "note": "비뿐 아니라 색종이·꽃잎·환호·비난 등이 '빗발치듯' 쏟아질 때도 씀.",
+       "examples": [
+        {
+         "en": "Cheers rained down on the players as they left the field.",
+         "ko": "선수들이 경기장을 떠날 때 환호가 쏟아졌어요.",
+         "hl": [
+          "rained down on"
+         ]
+        },
+        {
+         "en": "Cherry blossoms rained down on us as we walked through the park.",
+         "ko": "공원을 걷는데 벚꽃잎이 우리 위로 흩날려 떨어졌어요.",
+         "hl": [
+          "rained down on"
+         ]
+        },
+        {
+         "en": "Complaints rained down on the airline after the long delay.",
+         "ko": "긴 지연 끝에 항공사에 항의가 빗발쳤어요.",
+         "hl": [
+          "rained down on"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "kick off",
+       "match": "kicks off",
+       "meaning": "시작하다, 막을 올리다",
+       "note": "축구 킥오프에서 온 말. 행사·방송·회의의 시작을 start보다 생동감 있게.",
+       "examples": [
+        {
+         "en": "The festival kicks off this Friday with a free concert.",
+         "ko": "축제는 이번 금요일 무료 콘서트로 막을 올려요.",
+         "hl": [
+          "kicks off"
+         ]
+        },
+        {
+         "en": "Let's kick off the meeting with some good news.",
+         "ko": "좋은 소식으로 회의를 시작해 봅시다."
+        },
+        {
+         "en": "The sale kicked off at midnight, and the website crashed.",
+         "ko": "세일이 자정에 시작됐는데 웹사이트가 다운됐어요.",
+         "hl": [
+          "kicked off"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "brace for",
+       "meaning": "(힘든 일에) 대비하다, 각오하다",
+       "note": "몸에 힘을 주고 버티는 이미지. 악천후·혼잡·나쁜 소식 앞에서 자주 씀.",
+       "examples": [
+        {
+         "en": "Drivers should brace for heavy traffic this weekend.",
+         "ko": "운전자들은 이번 주말 극심한 교통 체증에 대비해야 해요."
+        },
+        {
+         "en": "Brace yourself for some bad news.",
+         "ko": "안 좋은 소식이 있으니 마음 단단히 먹어.",
+         "hl": [
+          "Brace yourself for"
+         ]
+        },
+        {
+         "en": "Families are bracing for higher heating bills this winter.",
+         "ko": "가정마다 이번 겨울 난방비 인상을 각오하고 있어요.",
+         "hl": [
+          "bracing for"
+         ]
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "New Year's Eve NYC: Times Square tests confetti to prepare for 2027 (ABC7 New York, Dec. 29, 2026)",
+       "url": "https://abc7ny.com/story/new-years-eve-nyc-times-square-tests-confetti-prepare-2027/20205027/"
+      },
+      {
+       "title": "Times Square tests confetti drop ahead of 2027 New Year's Eve celebration (Hyperlocal Loop, Dec. 29, 2026)",
+       "url": "https://hyperlocalloop.com/times-square-tests-confetti-drop-ahead-of-2027-new-years-eve-celebration/"
+      },
+      {
+       "title": "Countdown to 2027: Let Your Wish Rain Down on Times Square (T2C, Dec. 29, 2026)",
+       "url": "https://t2conline.com/countdown-to-2027-let-your-wish-rain-down-on-times-square/"
+      }
+     ],
+     "video": "videos/2026-12-30-a.mp4",
+     "video_mb": 6.77,
+     "duration": 630.17,
+     "chapters": [
+      4.0,
+      73.07,
+      422.07,
+      484.53,
+      553.6
+     ],
+     "practice": [
+      75.67,
+      135.63,
+      174.7,
+      218.93,
+      242.43,
+      273.73,
+      296.83,
+      341.13,
+      380.17,
+      405.07
+     ],
+     "exmarks": [
+      101.27,
+      118.23,
+      157.33,
+      199.2,
+      323.63,
+      363.13
+     ],
+     "audio": "videos/2026-12-30-a.m4a",
+     "audio_mb": 3.05
+    },
+    {
+     "id": "b",
+     "topic_ko": "경제·부동산 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Home Prices Lose Ground to Inflation for 17th Month",
+     "headline_ko": "美 집값 상승률 1.9%로 둔화…물가 못 따라가 실질 가격 17개월째 하락",
+     "sentences": [
+      {
+       "en": "U.S. home prices are still inching higher, but the gains are losing steam and falling well short of inflation.",
+       "ko": "미국 집값이 여전히 조금씩 오르고는 있지만, 상승세는 힘을 잃고 있고 물가 상승률에도 한참 못 미칩니다.",
+       "hl": [
+        "inching higher",
+        "losing steam"
+       ],
+       "visual": {
+        "icons": [
+         "house",
+         "chart-decreasing"
+        ],
+        "label": "Gains losing steam"
+       }
+      },
+      {
+       "en": "The S&P Cotality Case-Shiller index rose 1.9% in October from a year earlier, down from 2.1% in September.",
+       "say": "The S and P Cotality Case-Shiller index rose one point nine percent in October from a year earlier, down from two point one percent in September.",
+       "ko": "S&P 코탤리티 케이스-실러 전국 주택가격지수는 10월에 1년 전보다 1.9% 올라, 9월의 2.1%보다 상승 폭이 줄었습니다.",
+       "hl": [
+        "from a year earlier"
+       ],
+       "visual": {
+        "icons": [
+         "house",
+         "bar-chart"
+        ],
+        "from": "2.1%",
+        "to": "1.9%",
+        "label": "Case-Shiller national index"
+       }
+      },
+      {
+       "en": "With consumer prices up 3.7%, the typical home has now lost value in real terms for 17 straight months.",
+       "say": "With consumer prices up three point seven percent, the typical home has now lost value in real terms for seventeen straight months.",
+       "ko": "소비자물가가 3.7% 오른 상황이라, 일반적인 주택의 가치는 물가를 감안한 실질 기준으로 17개월 연속 떨어진 셈입니다.",
+       "hl": [
+        "in real terms",
+        "straight months"
+       ],
+       "visual": {
+        "icons": [
+         "money-bag",
+         "chart-decreasing"
+        ],
+        "big": "17 months",
+        "label": "Real prices falling"
+       }
+      },
+      {
+       "en": "That's a far cry from the double-digit gains seen during the pandemic housing boom.",
+       "ko": "팬데믹 시기 주택 호황 때 두 자릿수씩 오르던 것과는 딴판입니다.",
+       "hl": [
+        "a far cry from",
+        "double-digit"
+       ],
+       "visual": {
+        "icons": [
+         "chart-increasing",
+         "house"
+        ],
+        "label": "Pandemic boom: double digits"
+       }
+      },
+      {
+       "en": "Chicago led the pack with a 6.5% jump, while New York and Miami also held up well.",
+       "say": "Chicago led the pack with a six point five percent jump, while New York and Miami also held up well.",
+       "ko": "시카고가 6.5% 급등하며 선두에 섰고, 뉴욕과 마이애미도 상승세를 잘 지켜냈습니다.",
+       "hl": [
+        "led the pack",
+        "held up well"
+       ],
+       "visual": {
+        "icons": [
+         "trophy",
+         "office-building"
+        ],
+        "big": "+6.5%",
+        "label": "Chicago leads"
+       }
+      },
+      {
+       "en": "At the other end of the spectrum, Seattle bore the brunt of the slowdown, with prices down 2.8%.",
+       "say": "At the other end of the spectrum, Seattle bore the brunt of the slowdown, with prices down two point eight percent.",
+       "ko": "반대쪽 끝에서는 시애틀이 둔화의 직격탄을 맞아, 집값이 2.8% 떨어졌습니다.",
+       "hl": [
+        "At the other end of the spectrum",
+        "bore the brunt of"
+       ],
+       "visual": {
+        "icons": [
+         "cloud-with-rain",
+         "chart-decreasing"
+        ],
+        "big": "-2.8%",
+        "label": "Seattle"
+       }
+      },
+      {
+       "en": "A separate federal gauge painted a gloomier picture: prices fell 0.6% in October alone, what analysts called the sharpest monthly drop since 2011.",
+       "say": "A separate federal gauge painted a gloomier picture: prices fell zero point six percent in October alone, what analysts called the sharpest monthly drop since twenty eleven.",
+       "ko": "또 다른 연방 기관의 지수는 더 암울한 그림을 보여줬습니다. 10월 한 달에만 집값이 0.6% 떨어졌는데, 분석가들은 2011년 이후 가장 가파른 월간 하락이라고 평가했습니다.",
+       "hl": [
+        "painted a gloomier picture"
+       ],
+       "visual": {
+        "icons": [
+         "classical-building",
+         "chart-decreasing"
+        ],
+        "big": "-0.6%",
+        "label": "FHFA index, one month"
+       }
+      },
+      {
+       "en": "Mortgage rates near 7.2% continue to weigh on demand, leaving many would-be buyers priced out of the market.",
+       "say": "Mortgage rates near seven point two percent continue to weigh on demand, leaving many would-be buyers priced out of the market.",
+       "ko": "7.2% 안팎의 주택담보대출 금리가 수요를 계속 짓누르면서, 집을 사려던 많은 사람이 시장에서 밀려나 있습니다.",
+       "hl": [
+        "weigh on",
+        "priced out of"
+       ],
+       "visual": {
+        "icons": [
+         "key",
+         "money-bag"
+        ],
+        "big": "7.2%",
+        "label": "30-year mortgage rate"
+       }
+      },
+      {
+       "en": "And with the Fed raising rates earlier this month, relief on borrowing costs could be a long way off.",
+       "ko": "게다가 연준이 이달 초 금리를 올린 만큼, 대출 비용 부담이 줄어들기까지는 한참 걸릴 수 있습니다.",
+       "hl": [
+        "a long way off"
+       ],
+       "visual": {
+        "icons": [
+         "classical-building",
+         "hourglass-not-done"
+        ],
+        "label": "Fed hiked in December"
+       }
+      },
+      {
+       "en": "For many homeowners, the takeaway is sobering: on paper they are richer, but in real terms they are quietly losing ground.",
+       "ko": "많은 집주인에게 주는 메시지는 냉정합니다. 서류상으로는 더 부유해졌지만, 실질 기준으로는 조용히 뒷걸음질하고 있는 셈이니까요.",
+       "hl": [
+        "sobering",
+        "losing ground"
+       ],
+       "visual": {
+        "icons": [
+         "house",
+         "balance-scale"
+        ],
+        "label": "Losing ground to inflation"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "lose steam",
+       "match": "losing steam",
+       "meaning": "기세가 꺾이다, 동력을 잃다",
+       "note": "구어적·비유적. 경기·랠리·상승세가 약해질 때. run out of steam과 비슷.",
+       "examples": [
+        {
+         "en": "The rally lost steam in the afternoon as investors took profits.",
+         "ko": "투자자들이 차익 실현에 나서면서 오후 들어 반등세가 힘을 잃었어요.",
+         "hl": [
+          "lost steam"
+         ]
+        },
+        {
+         "en": "I started the project full of energy, but I'm already losing steam.",
+         "ko": "의욕적으로 프로젝트를 시작했는데 벌써 힘이 빠지고 있어요.",
+         "hl": [
+          "losing steam"
+         ]
+        },
+        {
+         "en": "Sales of the new phone began to lose steam after the holidays.",
+         "ko": "새 휴대폰 판매가 연휴가 지나자 주춤하기 시작했어요."
+        }
+       ]
+      },
+      {
+       "phrase": "in real terms",
+       "meaning": "실질 기준으로 (물가 상승분을 뺀)",
+       "note": "기사체·경제 용어. 물가 상승분을 뺀 값. 반대는 in nominal terms.",
+       "examples": [
+        {
+         "en": "My salary went up 3%, but in real terms I'm earning less.",
+         "ko": "월급이 3% 올랐지만 실질적으로는 덜 버는 셈이에요."
+        },
+        {
+         "en": "In real terms, the school's budget has barely grown in a decade.",
+         "ko": "실질 기준으로 보면 그 학교 예산은 10년 동안 거의 늘지 않았어요.",
+         "hl": [
+          "In real terms"
+         ]
+        },
+        {
+         "en": "Measured in real terms, the company's sales actually shrank last year.",
+         "ko": "실질 기준으로 따지면 그 회사 매출은 사실 작년에 줄었어요."
+        }
+       ]
+      },
+      {
+       "phrase": "bear the brunt of",
+       "match": "bore the brunt of",
+       "meaning": "(피해·충격을) 정면으로 떠안다, 직격탄을 맞다",
+       "note": "기사체. brunt는 '가장 센 충격'. 피해·부담을 가장 크게 떠안을 때.",
+       "examples": [
+        {
+         "en": "Small businesses bore the brunt of the new tax.",
+         "ko": "새 세금의 부담은 소상공인들이 고스란히 떠안았어요.",
+         "hl": [
+          "bore the brunt of"
+         ]
+        },
+        {
+         "en": "Coastal towns will bear the brunt of the storm.",
+         "ko": "해안 마을들이 폭풍의 직격탄을 맞을 거예요."
+        },
+        {
+         "en": "As the youngest, I always bore the brunt of my brothers' jokes.",
+         "ko": "막내라서 형들 장난은 늘 제가 다 받아냈어요.",
+         "hl": [
+          "bore the brunt of"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "weigh on",
+       "meaning": "~을 짓누르다, ~에 부담이 되다",
+       "note": "기사체. 금리·불확실성이 수요·주가를 끌어내릴 때. weigh on my mind도 씀.",
+       "examples": [
+        {
+         "en": "Rising costs continue to weigh on restaurant profits.",
+         "ko": "비용 상승이 계속 식당 수익을 짓누르고 있어요."
+        },
+        {
+         "en": "That decision has been weighing on my mind all week.",
+         "ko": "그 결정이 일주일 내내 마음을 무겁게 했어요.",
+         "hl": [
+          "weighing on"
+         ]
+        },
+        {
+         "en": "Worries about the economy weighed on stocks today.",
+         "ko": "경기에 대한 우려가 오늘 주가에 부담이 됐어요.",
+         "hl": [
+          "weighed on"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "be priced out of",
+       "match": "priced out of",
+       "meaning": "(가격이 너무 올라) ~에서 밀려나다, 엄두를 못 내다",
+       "note": "기사체. 주택·임대·티켓 시장에서 자주 씀. price A out of B도 가능.",
+       "examples": [
+        {
+         "en": "Many young families have been priced out of the city.",
+         "ko": "많은 젊은 가정이 비싼 집값 때문에 도시에서 밀려났어요.",
+         "hl": [
+          "priced out of"
+         ]
+        },
+        {
+         "en": "Fans are getting priced out of live concerts.",
+         "ko": "팬들이 비싼 티켓값 때문에 라이브 공연에 갈 엄두를 못 내고 있어요.",
+         "hl": [
+          "priced out of"
+         ]
+        },
+        {
+         "en": "Rising rents could price small shops out of the neighborhood.",
+         "ko": "치솟는 임대료가 작은 가게들을 동네에서 몰아낼 수 있어요.",
+         "hl": [
+          "price small shops out of"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "a far cry from",
+       "meaning": "~와는 거리가 먼, ~와 딴판인",
+       "note": "구어·기사 공용. 과거나 기대와 지금이 크게 다를 때 씀.",
+       "examples": [
+        {
+         "en": "The tiny apartment was a far cry from the house I grew up in.",
+         "ko": "그 작은 아파트는 내가 자란 집과는 딴판이었어요."
+        },
+        {
+         "en": "Tonight's small crowd was a far cry from last year's sellout.",
+         "ko": "오늘 밤 관중은 매진됐던 작년과 비교하면 한참 적었어요."
+        },
+        {
+         "en": "His new job is a far cry from his old desk job.",
+         "ko": "그의 새 일은 예전 사무직과는 완전히 달라요."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Case-Shiller Home Prices Up 1.9% in October; Seattle Falls (RealtyWire, Dec. 29, 2026)",
+       "url": "https://realtywire.com/case-shiller-october-2026-home-prices/"
+      },
+      {
+       "title": "US house prices fall 0.6% in October on FHFA index; real prices down for a 17th straight month, Case-Shiller says (N Globe, Dec. 29, 2026)",
+       "url": "https://nglobenews.com/en/article/us-fhfa-house-prices-fall-october-case-shiller-2026-12-29"
+      },
+      {
+       "title": "S&P Cotality Case-Shiller U.S. Home Prices Rise 1.9% in October as Chicago Leads and Inflation Outpaces Gains for 17th Month (WRE News, Dec. 29, 2026)",
+       "url": "https://wrenews.com/sp-cotality-case-shiller-u-s-home-prices-rise-1-9-in-october-as-chicago-leads-and-inflation-outpaces-gains-for-17th-month/"
+      },
+      {
+       "title": "Seattle home prices down 2.8%, Chicago up 6.5%: Case-Shiller shows a split market (The Company Chronicle, Dec. 29, 2026)",
+       "url": "https://thecompanychronicle.com/story/case-shiller-home-prices-october-2026-december-29-2026"
+      }
+     ],
+     "video": "videos/2026-12-30-b.mp4",
+     "video_mb": 7.94,
+     "duration": 730.2,
+     "chapters": [
+      4.0,
+      86.2,
+      488.33,
+      558.27,
+      640.47
+     ],
+     "practice": [
+      88.8,
+      135.23,
+      169.43,
+      222.2,
+      263.87,
+      288.87,
+      333.87,
+      371.57,
+      436.93,
+      460.23
+     ],
+     "exmarks": [
+      114.2,
+      200.53,
+      314.87,
+      399.57,
+      418.37,
+      243.3
+     ],
+     "audio": "videos/2026-12-30-b.m4a",
+     "audio_mb": 3.67
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "weekday_ko": "화",
    "stories": [
