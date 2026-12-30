@@ -2,6 +2,778 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-31",
+   "weekday_ko": "목",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "기술·보안",
+     "voice": "af_heart",
+     "speed": 1.0,
+     "headline_en": "Hacker Steals Code From Two Google Gemini Models",
+     "headline_ko": "구글 \"성탄절 해킹에 제미나이 AI 모델 2종 코드 도난\"",
+     "sentences": [
+      {
+       "en": "Google says a hacker broke into a testing system over Christmas and walked off with code from two of its AI models.",
+       "ko": "구글은 성탄절 연휴에 해커가 자사 테스트 시스템에 침입해 AI 모델 두 개의 코드를 빼돌렸다고 밝혔습니다.",
+       "hl": [
+        "broke into",
+        "walked off with"
+       ],
+       "visual": {
+        "icons": [
+         "laptop",
+         "warning"
+        ],
+        "label": "Christmas break-in"
+       }
+      },
+      {
+       "en": "The intrusion took place on December 24 and 25, and Google disclosed it on Tuesday.",
+       "say": "The intrusion took place on December twenty-fourth and twenty-fifth, and Google disclosed it on Tuesday.",
+       "ko": "침입은 12월 24일과 25일에 일어났고, 구글은 화요일에 이 사실을 공개했습니다.",
+       "hl": [
+        "disclosed"
+       ],
+       "visual": {
+        "icons": [
+         "spiral-calendar",
+         "laptop"
+        ],
+        "big": "Dec. 24–25",
+        "label": "When it happened"
+       }
+      },
+      {
+       "en": "The stolen code came from Gemini 4 Hydrogen and Gemini 4 Carbon, two models already available to the public.",
+       "say": "The stolen code came from Gemini four Hydrogen and Gemini four Carbon, two models already available to the public.",
+       "ko": "도난당한 코드는 이미 일반에 공개된 두 모델, 제미나이 4 하이드로젠과 제미나이 4 카본의 것입니다.",
+       "hl": [
+        "available to the public"
+       ],
+       "visual": {
+        "icons": [
+         "robot",
+         "package"
+        ],
+        "big": "2 models",
+        "label": "Gemini 4 Hydrogen & Carbon"
+       }
+      },
+      {
+       "en": "Google said the attacker got in by exploiting a flaw tied to an employee's login credentials.",
+       "ko": "구글은 공격자가 한 직원의 로그인 자격 증명과 관련된 허점을 악용해 침입했다고 설명했습니다.",
+       "hl": [
+        "exploiting a flaw",
+        "login credentials"
+       ],
+       "visual": {
+        "icons": [
+         "key",
+         "man-technologist"
+        ],
+        "label": "Employee credential flaw"
+       }
+      },
+      {
+       "en": "Its security team then cut off the hacker's access to the testing system.",
+       "ko": "이후 구글 보안팀은 해커가 테스트 시스템에 접근하지 못하도록 차단했습니다.",
+       "hl": [
+        "cut off"
+       ],
+       "visual": {
+        "icons": [
+         "shield",
+         "locked"
+        ],
+        "label": "Access blocked"
+       }
+      },
+      {
+       "en": "Google stressed there are no signs that customer, user or training data were touched.",
+       "ko": "구글은 고객 데이터나 사용자 데이터, 학습 데이터가 건드려진 흔적은 없다고 강조했습니다.",
+       "hl": [
+        "stressed",
+        "no signs"
+       ],
+       "visual": {
+        "icons": [
+         "thumbs-up",
+         "locked"
+        ],
+        "label": "No customer data accessed"
+       }
+      },
+      {
+       "en": "It also found no evidence the hacker reached unreleased, next-generation models.",
+       "ko": "또 해커가 아직 공개되지 않은 차세대 모델에 접근했다는 증거도 찾지 못했다고 밝혔습니다.",
+       "hl": [
+        "no evidence",
+        "next-generation"
+       ],
+       "visual": {
+        "icons": [
+         "rocket",
+         "robot"
+        ],
+        "label": "Unreleased models untouched"
+       }
+      },
+      {
+       "en": "The company is working with law enforcement to track down whoever was behind the attack.",
+       "ko": "구글은 수사 당국과 협력해 이번 공격의 배후가 누구인지 추적하고 있습니다.",
+       "hl": [
+        "track down",
+        "was behind"
+       ],
+       "visual": {
+        "icons": [
+         "detective",
+         "magnifying-glass-tilted-left"
+        ],
+        "label": "Hunting the attacker"
+       }
+      },
+      {
+       "en": "It is still unclear why Google did not make the breach public sooner.",
+       "ko": "구글이 왜 이번 침해 사실을 더 일찍 공개하지 않았는지는 아직 분명하지 않습니다.",
+       "hl": [
+        "make the breach public"
+       ],
+       "visual": {
+        "icons": [
+         "white-question-mark",
+         "newspaper"
+        ],
+        "label": "Why the delay?"
+       }
+      },
+      {
+       "en": "On Wall Street, the news gave a lift to cybersecurity stocks such as Okta and CrowdStrike.",
+       "ko": "월가에서는 이 소식에 옥타, 크라우드스트라이크 같은 사이버 보안 종목들이 힘을 받았습니다.",
+       "hl": [
+        "gave a lift to"
+       ],
+       "visual": {
+        "icons": [
+         "chart-increasing",
+         "shield"
+        ],
+        "label": "Security stocks rise"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "walk off with",
+       "match": "walked off with",
+       "meaning": "(남의 것을) 들고 가 버리다, 슬쩍 가져가다",
+       "note": "구어적. steal을 생생하게 표현. '상을 휩쓸다'는 뜻도 있음.",
+       "examples": [
+        {
+         "en": "Someone walked off with my umbrella at the coffee shop.",
+         "ko": "누가 카페에서 제 우산을 들고 가 버렸어요.",
+         "hl": [
+          "walked off with"
+         ]
+        },
+        {
+         "en": "She walked off with first prize in the baking contest.",
+         "ko": "그녀가 제빵 대회에서 1등 상을 차지했어요.",
+         "hl": [
+          "walked off with"
+         ]
+        },
+        {
+         "en": "Don't let the kids walk off with all the cookies.",
+         "ko": "애들이 쿠키를 몽땅 가져가 버리지 않게 해 주세요."
+        }
+       ]
+      },
+      {
+       "phrase": "exploit a flaw",
+       "match": "exploiting a flaw",
+       "meaning": "허점(결함)을 악용하다",
+       "note": "보안·기사체. exploit a loophole(법의 허점을 악용하다)도 자주 씀.",
+       "examples": [
+        {
+         "en": "The thieves exploited a flaw in the alarm system.",
+         "ko": "도둑들은 경보 시스템의 허점을 악용했어요.",
+         "hl": [
+          "exploited a flaw"
+         ]
+        },
+        {
+         "en": "Update your phone so hackers can't exploit a flaw in it.",
+         "ko": "해커가 허점을 악용하지 못하게 휴대폰을 업데이트하세요."
+        },
+        {
+         "en": "Some players exploited a flaw in the game to get free coins.",
+         "ko": "일부 플레이어는 게임의 허점을 악용해 공짜 코인을 얻었어요.",
+         "hl": [
+          "exploited a flaw"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "track down",
+       "meaning": "(끈질기게) 추적해 찾아내다",
+       "note": "사람뿐 아니라 물건·정보를 '수소문해 찾아내다'에도 씀.",
+       "examples": [
+        {
+         "en": "I finally tracked down the book I lost last month.",
+         "ko": "지난달 잃어버린 책을 드디어 찾아냈어요.",
+         "hl": [
+          "tracked down"
+         ]
+        },
+        {
+         "en": "It took weeks to track down the source of the leak.",
+         "ko": "물이 새는 원인을 찾아내는 데 몇 주가 걸렸어요."
+        },
+        {
+         "en": "Can you track down a phone number for the repair shop?",
+         "ko": "그 수리점 전화번호 좀 알아봐 줄 수 있어요?"
+        }
+       ]
+      },
+      {
+       "phrase": "be behind",
+       "match": "was behind",
+       "meaning": "(일의) 배후에 있다, ~을 꾸민 장본인이다",
+       "note": "누가 일을 주도했는지 말할 때. Who's behind this?는 '누구 짓이야?'",
+       "examples": [
+        {
+         "en": "Nobody knows who was behind the surprise party.",
+         "ko": "그 깜짝 파티를 누가 꾸몄는지 아무도 몰라요.",
+         "hl": [
+          "was behind"
+         ]
+        },
+        {
+         "en": "A small startup is behind the app everyone is using.",
+         "ko": "다들 쓰는 그 앱은 작은 스타트업이 만든 거예요.",
+         "hl": [
+          "is behind"
+         ]
+        },
+        {
+         "en": "Who's behind all this noise upstairs?",
+         "ko": "위층에서 이렇게 시끄럽게 하는 게 누구야?",
+         "hl": [
+          "Who's behind"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "make something public",
+       "match": "make the breach public",
+       "meaning": "~을 (공식적으로) 공개하다, 발표하다",
+       "note": "기사체. go public(상장하다, 공개적으로 밝히다)과 구별.",
+       "examples": [
+        {
+         "en": "The school will make the test results public next week.",
+         "ko": "학교는 다음 주에 시험 결과를 공개할 예정이에요.",
+         "hl": [
+          "make the test results public"
+         ]
+        },
+        {
+         "en": "They haven't made their engagement public yet.",
+         "ko": "그 둘은 아직 약혼 사실을 공개하지 않았어요.",
+         "hl": [
+          "made their engagement public"
+         ]
+        },
+        {
+         "en": "The company made the new prices public on its website.",
+         "ko": "회사는 새 가격을 홈페이지에 공개했어요.",
+         "hl": [
+          "made the new prices public"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "give a lift to",
+       "match": "gave a lift to",
+       "meaning": "~에 힘을 실어 주다, ~을 끌어올리다",
+       "note": "주가·기분·경제에 쓰면 '띄워 주다'. give someone a lift는 '태워 주다'.",
+       "examples": [
+        {
+         "en": "The sunny weather gave a lift to beach businesses.",
+         "ko": "화창한 날씨 덕분에 해변 상권이 활기를 띠었어요.",
+         "hl": [
+          "gave a lift to"
+         ]
+        },
+        {
+         "en": "A good night's sleep can give a lift to your mood.",
+         "ko": "푹 자고 나면 기분이 한결 나아질 수 있어요."
+        },
+        {
+         "en": "Can you give me a lift to the station?",
+         "ko": "역까지 좀 태워 줄 수 있어요?",
+         "hl": [
+          "give me a lift to"
+         ]
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says (AP via ABC News, Dec. 30, 2026)",
+       "url": "https://abcnews.com/Technology/wireStory/hacker-stole-gemini-4-ai-code-christmas-intrusion-139255166"
+      },
+      {
+       "title": "Hacker stole code from 2 of Google's Gemini AI models (CBS News, Dec. 29, 2026)",
+       "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/"
+      },
+      {
+       "title": "Unauthorized exfiltration from a testing environment (Google, Dec. 29, 2026)",
+       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      },
+      {
+       "title": "US stocks slide for third straight day as Wall Street rounds out final days of trading in 2026 (AP via CP24, Dec. 30, 2026)",
+       "url": "https://www.cp24.com/news/money/2026/12/30/us-stocks-slide-for-third-straight-day-as-wall-street-rounds-out-final-days-of-trading-in-2026/"
+      }
+     ],
+     "video": "videos/2026-12-31-a.mp4",
+     "video_mb": 6.2,
+     "duration": 582.03,
+     "chapters": [
+      4.0,
+      66.07,
+      391.33,
+      450.37,
+      512.43
+     ],
+     "practice": [
+      68.67,
+      112.47,
+      135.77,
+      163.87,
+      205.6,
+      223.3,
+      242.5,
+      262.6,
+      318.13,
+      352.47
+     ],
+     "exmarks": [
+      95.27,
+      187.27,
+      283.8,
+      300.73,
+      335.23,
+      375.27
+     ],
+     "audio": "videos/2026-12-31-a.m4a",
+     "audio_mb": 2.76
+    },
+    {
+     "id": "b",
+     "topic_ko": "경제·금리 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Fed Minutes Signal More Rate Hikes Are on the Way",
+     "headline_ko": "美 연준 의사록 \"내년에도 추가 금리 인상\"…인플레 진전은 '정체'",
+     "sentences": [
+      {
+       "en": "Minutes from the Fed's December meeting dashed hopes that its rate-hiking campaign is nearly over.",
+       "ko": "연준의 12월 회의 의사록이 금리 인상 행진이 곧 끝날 것이라는 기대를 꺾어 놓았습니다.",
+       "hl": [
+        "dashed hopes",
+        "rate-hiking campaign"
+       ],
+       "visual": {
+        "icons": [
+         "classical-building",
+         "chart-increasing"
+        ],
+        "label": "Fed December minutes"
+       }
+      },
+      {
+       "en": "Almost all officials expect further increases to be appropriate in 2027, albeit at a gradual pace.",
+       "say": "Almost all officials expect further increases to be appropriate in twenty twenty-seven, albeit at a gradual pace.",
+       "ko": "거의 모든 위원이 2027년에도 추가 인상이 적절하다고 봅니다. 다만 속도는 점진적일 것이라는 전망입니다.",
+       "hl": [
+        "albeit",
+        "gradual pace"
+       ],
+       "visual": {
+        "icons": [
+         "spiral-calendar",
+         "chart-increasing"
+        ],
+        "big": "2027",
+        "label": "More hikes ahead"
+       }
+      },
+      {
+       "en": "This month's unanimous quarter-point hike, the second this year, lifted the target range to 4% to 4.25%.",
+       "say": "This month's unanimous quarter-point hike, the second this year, lifted the target range to four percent to four point two five percent.",
+       "ko": "이달 만장일치로 결정된 0.25%포인트 인상은 올해 두 번째로, 기준금리 목표 범위를 4~4.25%로 끌어올렸습니다.",
+       "hl": [
+        "unanimous",
+        "target range"
+       ],
+       "visual": {
+        "icons": [
+         "classical-building",
+         "bar-chart"
+        ],
+        "from": "3.75–4%",
+        "to": "4–4.25%",
+        "label": "Fed funds target range"
+       }
+      },
+      {
+       "en": "A couple of officials even saw merit in a bolder half-point move, and the minutes left the door open to larger steps next year.",
+       "ko": "일부 위원은 더 과감한 0.5%포인트 인상에도 일리가 있다고 봤고, 의사록은 내년에 더 큰 폭의 인상 가능성도 열어 두었습니다.",
+       "hl": [
+        "saw merit in",
+        "left the door open to"
+       ],
+       "visual": {
+        "icons": [
+         "thinking-face",
+         "chart-increasing"
+        ],
+        "big": "0.5 pt",
+        "label": "Half-point hike considered"
+       }
+      },
+      {
+       "en": "Most participants said progress on inflation had stalled, with price pressures spreading across more of the economy.",
+       "ko": "대부분의 참석자는 물가를 잡는 데 진전이 멈춰 섰고, 물가 압력이 경제 전반으로 더 넓게 퍼지고 있다고 말했습니다.",
+       "hl": [
+        "had stalled",
+        "price pressures"
+       ],
+       "visual": {
+        "icons": [
+         "shopping-cart",
+         "chart-increasing"
+        ],
+        "label": "Inflation progress stalled"
+       }
+      },
+      {
+       "en": "They singled out high energy costs, tariffs and the rapid build-out of AI data centers, which is driving up related prices.",
+       "ko": "위원들은 높은 에너지 비용과 관세, 그리고 AI 데이터센터의 급속한 확충을 특히 지목했는데, 데이터센터 확충은 관련 품목의 가격을 끌어올리고 있습니다.",
+       "hl": [
+        "singled out",
+        "driving up"
+       ],
+       "visual": {
+        "icons": [
+         "high-voltage",
+         "factory",
+         "robot"
+        ],
+        "label": "Energy, tariffs, data centers"
+       }
+      },
+      {
+       "en": "Firms also enjoy considerable pricing power thanks to strong demand and fatter profit margins, the minutes noted.",
+       "ko": "의사록은 또 강한 수요와 두툼해진 이익률 덕분에 기업들이 상당한 가격 결정력을 갖고 있다고 짚었습니다.",
+       "hl": [
+        "pricing power",
+        "fatter profit margins"
+       ],
+       "visual": {
+        "icons": [
+         "office-building",
+         "money-bag"
+        ],
+        "label": "Strong pricing power"
+       }
+      },
+      {
+       "en": "Several officials nudged up their estimates of the neutral rate, the level that neither stimulates nor restrains growth.",
+       "ko": "몇몇 위원은 경기를 부양하지도 억누르지도 않는 금리 수준인 중립금리의 추정치를 소폭 올려 잡았습니다.",
+       "hl": [
+        "nudged up",
+        "neutral rate"
+       ],
+       "visual": {
+        "icons": [
+         "balance-scale",
+         "classical-building"
+        ],
+        "label": "Higher neutral rate"
+       }
+      },
+      {
+       "en": "Stocks, already on track for a third straight losing day, slid further after the release.",
+       "ko": "이미 사흘 연속 하락으로 향하던 주가는 의사록 공개 이후 낙폭을 더 키웠습니다.",
+       "hl": [
+        "on track for",
+        "slid further"
+       ],
+       "visual": {
+        "icons": [
+         "chart-decreasing",
+         "office-building"
+        ],
+        "big": "3rd day",
+        "label": "Stocks slide again"
+       }
+      },
+      {
+       "en": "Traders now put the odds of another quarter-point hike in late January at better than 80%.",
+       "say": "Traders now put the odds of another quarter-point hike in late January at better than eighty percent.",
+       "ko": "트레이더들은 이제 1월 말 회의에서 0.25%포인트 추가 인상이 이뤄질 확률을 80% 이상으로 보고 있습니다.",
+       "hl": [
+        "put the odds of",
+        "better than"
+       ],
+       "visual": {
+        "icons": [
+         "spiral-calendar",
+         "chart-increasing"
+        ],
+        "big": "80%+",
+        "label": "Odds of a January hike"
+       }
+      },
+      {
+       "en": "For borrowers, the message is hard to miss: the Fed is in no mood to declare victory over inflation.",
+       "ko": "대출자들에게 주는 메시지는 분명합니다. 연준은 인플레이션과의 싸움에서 승리를 선언할 생각이 전혀 없다는 것이죠.",
+       "hl": [
+        "hard to miss",
+        "in no mood to"
+       ],
+       "visual": {
+        "icons": [
+         "money-bag",
+         "classical-building"
+        ],
+        "label": "No victory lap yet"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "dash hopes",
+       "match": "dashed hopes",
+       "meaning": "기대(희망)를 꺾다, 물거품으로 만들다",
+       "note": "기사체·다소 격식. dash hopes of ~, 수동형 hopes were dashed도 흔함.",
+       "examples": [
+        {
+         "en": "The late goal dashed hopes of a comeback.",
+         "ko": "막판 골이 역전의 희망을 꺾어 버렸어요.",
+         "hl": [
+          "dashed hopes"
+         ]
+        },
+        {
+         "en": "Heavy rain dashed our hopes of a picnic on Saturday.",
+         "ko": "폭우 때문에 토요일 소풍 계획이 물거품이 됐어요.",
+         "hl": [
+          "dashed our hopes"
+         ]
+        },
+        {
+         "en": "Her hopes of getting the job were dashed by a hiring freeze.",
+         "ko": "채용 동결로 그 일자리를 얻겠다는 그녀의 희망은 꺾였어요.",
+         "hl": [
+          "hopes",
+          "were dashed"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "albeit",
+       "meaning": "비록 ~이긴 하지만",
+       "note": "격식·문어체. 뒤에 절보다 형용사·부사구(albeit slowly). 구어는 though.",
+       "examples": [
+        {
+         "en": "The plan worked, albeit not as quickly as we hoped.",
+         "ko": "계획은 성공했어요. 기대만큼 빠르진 않았지만요."
+        },
+        {
+         "en": "He agreed to help, albeit reluctantly.",
+         "ko": "그는 마지못해서이긴 했지만 돕겠다고 했어요."
+        },
+        {
+         "en": "Prices are falling, albeit slowly.",
+         "ko": "가격이 내려가고 있어요. 속도는 느리지만요."
+        }
+       ]
+      },
+      {
+       "phrase": "see merit in",
+       "match": "saw merit in",
+       "meaning": "~에 일리(장점)가 있다고 보다",
+       "note": "격식·기사체. 동의까진 아니어도 '일리는 있다'고 인정할 때.",
+       "examples": [
+        {
+         "en": "I see merit in your idea, but we need more time.",
+         "ko": "당신 아이디어에 일리가 있다고 보지만 시간이 더 필요해요."
+        },
+        {
+         "en": "Some parents saw merit in a shorter school day.",
+         "ko": "일부 학부모는 수업 시간 단축에 장점이 있다고 봤어요.",
+         "hl": [
+          "saw merit in"
+         ]
+        },
+        {
+         "en": "The judges saw little merit in his argument.",
+         "ko": "심사위원들은 그의 주장에 별 일리가 없다고 봤어요.",
+         "hl": [
+          "saw little merit in"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "leave the door open to",
+       "match": "left the door open to",
+       "meaning": "~의 가능성(여지)을 남겨 두다",
+       "note": "비유적·기사체. 확답은 피하되 가능성은 배제하지 않을 때. 반대는 close the door on.",
+       "examples": [
+        {
+         "en": "The coach left the door open to a return next season.",
+         "ko": "감독은 다음 시즌 복귀 가능성을 열어 뒀어요.",
+         "hl": [
+          "left the door open to"
+         ]
+        },
+        {
+         "en": "She said no, but left the door open to working with us later.",
+         "ko": "그녀는 거절했지만 나중에 함께 일할 여지는 남겨 뒀어요.",
+         "hl": [
+          "left the door open to"
+         ]
+        },
+        {
+         "en": "Let's leave the door open to changing the date if it rains.",
+         "ko": "비가 오면 날짜를 바꿀 수 있게 여지를 남겨 두죠."
+        }
+       ]
+      },
+      {
+       "phrase": "single out",
+       "match": "singled out",
+       "meaning": "(여럿 중에서) 콕 집어 지목하다, 특별히 꼽다",
+       "note": "칭찬·비판 모두 가능. single out A for praise/criticism 형태로 자주 씀.",
+       "examples": [
+        {
+         "en": "The teacher singled out Mina's essay for praise.",
+         "ko": "선생님은 미나의 에세이를 콕 집어 칭찬했어요.",
+         "hl": [
+          "singled out"
+         ]
+        },
+        {
+         "en": "I don't want to single anyone out, but some of you were late.",
+         "ko": "누굴 지목하고 싶진 않지만, 몇몇은 늦었어요.",
+         "hl": [
+          "single anyone out"
+         ]
+        },
+        {
+         "en": "Critics singled out the soundtrack as the film's best part.",
+         "ko": "평론가들은 사운드트랙을 영화의 백미로 꼽았어요.",
+         "hl": [
+          "singled out"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "be in no mood to",
+       "match": "in no mood to",
+       "meaning": "~할 생각(기분)이 전혀 없다",
+       "note": "단호한 거부감을 나타냄. be in no mood for + 명사도 가능.",
+       "examples": [
+        {
+         "en": "After the long flight, I was in no mood to cook.",
+         "ko": "긴 비행 끝이라 요리할 기분이 전혀 아니었어요.",
+         "hl": [
+          "in no mood to"
+         ]
+        },
+        {
+         "en": "The boss is in no mood for excuses today.",
+         "ko": "오늘 상사는 변명을 들어줄 기분이 아니에요.",
+         "hl": [
+          "in no mood for"
+         ]
+        },
+        {
+         "en": "Shoppers are in no mood to pay higher prices.",
+         "ko": "소비자들은 더 비싼 값을 치를 생각이 전혀 없어요.",
+         "hl": [
+          "in no mood to"
+         ]
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027 (Yahoo Finance, Dec. 30, 2026)",
+       "url": "https://finance.yahoo.com/economy/article/fed-officials-see-gradual-rate-hikes-but-jumbo-hikes-are-on-the-table-for-2027-195613350.html"
+      },
+      {
+       "title": "Fed minutes show almost all officials saw more rate hikes ahead, with a couple open to larger moves (StockAnalysis, Dec. 30, 2026)",
+       "url": "https://stockanalysis.com/news/fed-minutes-december-2026/"
+      },
+      {
+       "title": "US stocks slide for third straight day as Wall Street rounds out final days of trading in 2026 (AP via CP24, Dec. 30, 2026)",
+       "url": "https://www.cp24.com/news/money/2026/12/30/us-stocks-slide-for-third-straight-day-as-wall-street-rounds-out-final-days-of-trading-in-2026/"
+      },
+      {
+       "title": "Fed Releases December Meeting Minutes as Markets Price a January Rate Increase (Particle, Dec. 30, 2026)",
+       "url": "https://particle.news/story/fed-releases-december-meeting-minutes-as-markets-price-a-january-rate-increase"
+      }
+     ],
+     "video": "videos/2026-12-31-b.mp4",
+     "video_mb": 8.12,
+     "duration": 744.13,
+     "chapters": [
+      4.0,
+      89.0,
+      494.97,
+      566.47,
+      651.47
+     ],
+     "practice": [
+      91.6,
+      133.37,
+      178.33,
+      208.23,
+      276.27,
+      303.17,
+      352.4,
+      380.3,
+      407.7,
+      428.6,
+      452.8
+     ],
+     "exmarks": [
+      115.0,
+      161.07,
+      238.03,
+      256.2,
+      333.27,
+      476.8
+     ],
+     "audio": "videos/2026-12-31-b.m4a",
+     "audio_mb": 3.72
+    }
+   ]
+  },
+  {
    "date": "2026-12-30",
    "weekday_ko": "수",
    "stories": [
