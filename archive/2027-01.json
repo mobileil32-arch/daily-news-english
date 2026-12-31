@@ -1,0 +1,696 @@
+{
+ "month": "2027-01",
+ "days": [
+  {
+   "date": "2027-01-01",
+   "weekday_ko": "금",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "과학·자연",
+     "voice": "af_heart",
+     "speed": 1.0,
+     "headline_en": "A New Jaguar Named Seis Turns Up in Arizona",
+     "headline_ko": "애리조나에 새 재규어 '세이스' 등장",
+     "sentences": [
+      {
+       "en": "A trail camera in southern Arizona has captured a jaguar that researchers had never seen before.",
+       "ko": "미국 애리조나주 남부의 야생 관찰 카메라에 연구진이 한 번도 본 적 없는 재규어가 포착됐습니다.",
+       "hl": [
+        "trail camera"
+       ],
+       "visual": {
+        "icons": [
+         "camera-with-flash",
+         "leopard"
+        ],
+        "label": "A brand-new jaguar"
+       }
+      },
+      {
+       "en": "The big cat was photographed on December 21, roaming the backcountry south of Tucson.",
+       "say": "The big cat was photographed on December twenty-first, roaming the backcountry south of Tucson.",
+       "ko": "이 재규어는 12월 21일, 투손 남쪽의 오지를 돌아다니는 모습이 찍혔습니다.",
+       "hl": [
+        "roaming the backcountry"
+       ],
+       "visual": {
+        "icons": [
+         "spiral-calendar",
+         "desert"
+        ],
+        "big": "Dec. 21",
+        "label": "South of Tucson, Arizona"
+       }
+      },
+      {
+       "en": "At first, the team mistook it for Cinco, a jaguar they have been keeping tabs on in the area.",
+       "ko": "처음에 연구팀은 이 재규어를, 그 지역에서 계속 지켜봐 온 재규어 '싱코'로 착각했습니다.",
+       "hl": [
+        "mistook it for",
+        "keeping tabs on"
+       ],
+       "visual": {
+        "icons": [
+         "leopard",
+         "white-question-mark"
+        ],
+        "label": "Is it Cinco?"
+       }
+      },
+      {
+       "en": "But a closer look at its spots, which work like fingerprints, revealed a newcomer.",
+       "ko": "하지만 지문처럼 개체마다 다른 반점을 자세히 들여다보니, 처음 보는 재규어였습니다.",
+       "hl": [
+        "a closer look"
+       ],
+       "visual": {
+        "icons": [
+         "magnifying-glass-tilted-left",
+         "leopard"
+        ],
+        "label": "Spots work like fingerprints"
+       }
+      },
+      {
+       "en": "Researchers named the young male Seis, the Spanish word for six.",
+       "ko": "연구진은 이 젊은 수컷에게 스페인어로 '여섯'을 뜻하는 '세이스'라는 이름을 붙였습니다.",
+       "hl": [
+        "the Spanish word for"
+       ],
+       "visual": {
+        "icons": [
+         "leopard",
+         "label"
+        ],
+        "big": "Seis = 6",
+        "label": "Spanish for six"
+       }
+      },
+      {
+       "en": "He is the sixth jaguar confirmed in the region in 15 years, and the third new one in 18 months.",
+       "say": "He is the sixth jaguar confirmed in the region in fifteen years, and the third new one in eighteen months.",
+       "ko": "세이스는 15년 동안 이 지역에서 확인된 여섯 번째 재규어이자, 18개월 사이에 새로 나타난 세 번째 재규어입니다.",
+       "hl": [
+        "confirmed in the region"
+       ],
+       "visual": {
+        "icons": [
+         "leopard",
+         "hourglass-done"
+        ],
+        "big": "6th in 15 years",
+        "label": "3 new ones in 18 months"
+       }
+      },
+      {
+       "en": "Jaguars once ranged from California to Texas, but hunting and habitat loss nearly wiped them out in the U.S.",
+       "ko": "재규어는 한때 캘리포니아에서 텍사스까지 널리 살았지만, 사냥과 서식지 감소로 미국에서는 거의 자취를 감췄습니다.",
+       "hl": [
+        "wiped them out",
+        "habitat loss"
+       ],
+       "visual": {
+        "icons": [
+         "globe-showing-americas",
+         "evergreen-tree"
+        ],
+        "label": "Once from California to Texas"
+       }
+      },
+      {
+       "en": "These cats wander north from Mexico, and so far, every one of them has been a male.",
+       "ko": "이 재규어들은 멕시코에서 북쪽으로 넘어오는데, 지금까지 확인된 개체는 모두 수컷이었습니다.",
+       "hl": [
+        "wander north"
+       ],
+       "visual": {
+        "icons": [
+         "paw-prints",
+         "male-sign"
+        ],
+        "label": "All males so far"
+       }
+      },
+      {
+       "en": "Without females, experts say, jaguars can't truly make a comeback in the U.S.",
+       "ko": "전문가들은 암컷이 없다면 재규어가 미국에서 진정으로 다시 자리 잡기는 어렵다고 말합니다.",
+       "hl": [
+        "make a comeback"
+       ],
+       "visual": {
+        "icons": [
+         "female-sign",
+         "leopard"
+        ],
+        "label": "Females needed"
+       }
+      },
+      {
+       "en": "Still, the team called finding a new jaguar on the winter solstice a fitting way to wrap up 2026.",
+       "say": "Still, the team called finding a new jaguar on the winter solstice a fitting way to wrap up twenty twenty-six.",
+       "ko": "그래도 연구팀은 동짓날 새 재규어를 찾은 것이 2026년을 마무리하기에 딱 어울리는 일이었다고 말했습니다.",
+       "hl": [
+        "wrap up",
+        "a fitting way"
+       ],
+       "visual": {
+        "icons": [
+         "snowflake",
+         "party-popper"
+        ],
+        "big": "2026",
+        "label": "A fitting end to the year"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "keep tabs on",
+       "match": "keeping tabs on",
+       "meaning": "~을 계속 지켜보다, 동향을 챙기다",
+       "note": "구어적. keep close tabs on은 '면밀히 감시하다'",
+       "examples": [
+        {
+         "en": "I use an app to keep tabs on my spending.",
+         "ko": "나는 앱으로 지출을 꼼꼼히 챙겨 본다."
+        },
+        {
+         "en": "Parents should keep tabs on what their kids watch online.",
+         "ko": "부모는 아이들이 온라인에서 무엇을 보는지 잘 지켜봐야 한다."
+        },
+        {
+         "en": "Our team leader keeps tabs on every project.",
+         "ko": "우리 팀장님은 모든 프로젝트를 꼼꼼히 챙긴다.",
+         "hl": [
+          "keeps tabs on"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "take a closer look",
+       "match": "a closer look",
+       "meaning": "더 자세히 들여다보다",
+       "note": "take/get/have a closer look (at) 형태로 자주 씀",
+       "examples": [
+        {
+         "en": "A closer look at the numbers tells a different story.",
+         "ko": "수치를 자세히 들여다보면 얘기가 달라진다."
+        },
+        {
+         "en": "Take a closer look at the label before you buy.",
+         "ko": "사기 전에 라벨을 자세히 봐."
+        },
+        {
+         "en": "Let's take a closer look at your golf swing.",
+         "ko": "네 골프 스윙을 좀 더 자세히 보자."
+        }
+       ]
+      },
+      {
+       "phrase": "wipe out",
+       "match": "wiped them out",
+       "meaning": "완전히 없애다, 싹 쓸어버리다",
+       "note": "wipe A out / wipe out A. 구어로는 '녹초로 만들다'라는 뜻도",
+       "examples": [
+        {
+         "en": "One bad investment could wipe out your savings.",
+         "ko": "잘못된 투자 한 번에 저축이 다 날아갈 수 있다."
+        },
+        {
+         "en": "The flood wiped out the entire harvest.",
+         "ko": "홍수로 그해 수확물이 전부 망가졌다.",
+         "hl": [
+          "wiped out"
+         ]
+        },
+        {
+         "en": "That long hike totally wiped me out.",
+         "ko": "그 긴 등산에 완전히 녹초가 됐어.",
+         "hl": [
+          "wiped me out"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "make a comeback",
+       "meaning": "다시 돌아오다, 재기하다, 부활하다",
+       "note": "사람·유행·동물 개체수 등에 두루 씀",
+       "examples": [
+        {
+         "en": "The singer hopes to make a comeback next year.",
+         "ko": "그 가수는 내년에 재기하기를 바란다."
+        },
+        {
+         "en": "Vinyl records have made a comeback.",
+         "ko": "LP 레코드가 다시 인기를 끌고 있다.",
+         "hl": [
+          "made a comeback"
+         ]
+        },
+        {
+         "en": "Wolves are slowly making a comeback in parts of Europe.",
+         "ko": "유럽 일부 지역에서 늑대가 서서히 돌아오고 있다.",
+         "hl": [
+          "making a comeback"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "wrap up",
+       "meaning": "마무리하다, 끝내다",
+       "note": "wrap up a meeting / wrap up the year처럼 회의·일정·한 해에 씀",
+       "examples": [
+        {
+         "en": "Let's wrap up the meeting by noon.",
+         "ko": "회의는 정오까지 마무리하자."
+        },
+        {
+         "en": "We wrapped up our road trip with a night in Denver.",
+         "ko": "우리는 덴버에서 하룻밤을 묵으며 로드트립을 마무리했다.",
+         "hl": [
+          "wrapped up"
+         ]
+        },
+        {
+         "en": "The coach wrapped up practice early because of the heat.",
+         "ko": "더위 때문에 코치가 훈련을 일찍 마쳤다.",
+         "hl": [
+          "wrapped up"
+         ]
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Jaguar spotted in Arizona, 3rd endangered cat seen in area over last 18 months (CBS News / AP, Dec. 30, 2026)",
+       "url": "https://www.cbsnews.com/news/jaguar-spotted-arizona-3rd-endangered-cat-last-18-months/"
+      },
+      {
+       "title": "Third new jaguar in less than 18 months spotted in southern Arizona (AZFamily, Dec. 30, 2026)",
+       "url": "https://www.azfamily.com/2026/12/30/third-new-jaguar-less-than-18-months-spotted-southern-arizona/"
+      },
+      {
+       "title": "Another jaguar spotted in Arizona, raising hope for species in US (WSLS / AP, Dec. 30, 2026)",
+       "url": "https://www.wsls.com/news/national/2026/12/30/another-jaguar-spotted-in-arizona-raising-hope-for-species-in-us/"
+      }
+     ],
+     "video": "videos/2027-01-01-a.mp4",
+     "video_mb": 6.07,
+     "duration": 559.63,
+     "chapters": [
+      4.0,
+      66.97,
+      374.9,
+      426.2,
+      489.17
+     ],
+     "practice": [
+      69.57,
+      93.07,
+      114.67,
+      154.07,
+      189.9,
+      207.1,
+      231.1,
+      275.23,
+      295.53,
+      332.87
+     ],
+     "exmarks": [
+      136.87,
+      173.27,
+      258.9,
+      316.23,
+      358.47
+     ],
+     "audio": "videos/2027-01-01-a.m4a",
+     "audio_mb": 2.67
+    },
+    {
+     "id": "b",
+     "topic_ko": "무역·원자재 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Copper Soars as Trump Slaps 15% Tariff on Refined Imports",
+     "headline_ko": "트럼프, 정제 구리에 15% 관세…구리값 폭등",
+     "sentences": [
+      {
+       "en": "Copper prices went through the roof on the last trading day of 2026, after President Trump slapped a 15% tariff on refined copper imports.",
+       "say": "Copper prices went through the roof on the last trading day of twenty twenty-six, after President Trump slapped a fifteen percent tariff on refined copper imports.",
+       "ko": "2026년 마지막 거래일에 구리 가격이 폭등했습니다. 트럼프 대통령이 정제 구리 수입품에 15% 관세를 전격 부과한 뒤입니다.",
+       "hl": [
+        "went through the roof",
+        "slapped"
+       ],
+       "visual": {
+        "icons": [
+         "coin",
+         "chart-increasing"
+        ],
+        "big": "15%",
+        "label": "Tariff on refined copper"
+       }
+      },
+      {
+       "en": "The levy kicks in on New Year's Day and doubles to 30% at the start of 2028.",
+       "say": "The levy kicks in on New Year's Day and doubles to thirty percent at the start of twenty twenty-eight.",
+       "ko": "이 관세는 새해 첫날부터 발효되며, 2028년 초에는 30%로 두 배가 됩니다.",
+       "hl": [
+        "kicks in"
+       ],
+       "visual": {
+        "icons": [
+         "spiral-calendar",
+         "receipt"
+        ],
+        "from": "15%",
+        "to": "30%",
+        "label": "Rate doubles in 2028"
+       }
+      },
+      {
+       "en": "The move caught traders off guard, sending New York copper futures up about 10%, to roughly $6 a pound.",
+       "say": "The move caught traders off guard, sending New York copper futures up about ten percent, to roughly six dollars a pound.",
+       "ko": "이번 조치는 트레이더들의 허를 찔렀고, 뉴욕 구리 선물 가격은 약 10% 올라 파운드당 6달러 안팎까지 치솟았습니다.",
+       "hl": [
+        "caught traders off guard"
+       ],
+       "visual": {
+        "icons": [
+         "chart-increasing",
+         "cityscape"
+        ],
+        "big": "$6/lb",
+        "label": "NY copper futures up ~10%"
+       }
+      },
+      {
+       "en": "Shares of Freeport-McMoRan, the nation's largest copper miner, surged by double digits on the back of the news.",
+       "say": "Shares of Freeport McMoran, the nation's largest copper miner, surged by double digits on the back of the news.",
+       "ko": "미국 최대 구리 채굴 기업인 프리포트-맥모란의 주가는 이 소식에 힘입어 두 자릿수 급등했습니다.",
+       "hl": [
+        "on the back of",
+        "double digits"
+       ],
+       "visual": {
+        "icons": [
+         "hammer-and-pick",
+         "chart-increasing"
+        ],
+        "big": "Double digits",
+        "label": "Freeport-McMoRan shares"
+       }
+      },
+      {
+       "en": "The White House says domestic refining must ramp up much faster to wean the country off imported metal.",
+       "ko": "백악관은 수입 금속에 대한 의존을 줄이려면 국내 정제 능력이 훨씬 더 빨리 늘어나야 한다고 주장합니다.",
+       "hl": [
+        "ramp up",
+        "wean the country off"
+       ],
+       "visual": {
+        "icons": [
+         "classical-building",
+         "factory"
+        ],
+        "label": "Refine more at home"
+       }
+      },
+      {
+       "en": "But the tariff is likely to weigh on manufacturers, since copper runs through everything from home wiring to AI data centers.",
+       "say": "But the tariff is likely to weigh on manufacturers, since copper runs through everything from home wiring to A.I. data centers.",
+       "ko": "하지만 구리는 가정용 배선부터 AI 데이터센터까지 거의 모든 곳에 쓰이는 만큼, 이번 관세는 제조업체에 부담이 될 가능성이 큽니다.",
+       "hl": [
+        "weigh on",
+        "runs through everything"
+       ],
+       "visual": {
+        "icons": [
+         "electric-plug",
+         "house",
+         "laptop"
+        ],
+        "label": "Wiring, grids, data centers"
+       }
+      },
+      {
+       "en": "Chile, which supplies about 46% of America's refined copper imports, stands to bear the brunt among foreign producers.",
+       "say": "Chile, which supplies about forty-six percent of America's refined copper imports, stands to bear the brunt among foreign producers.",
+       "ko": "미국 정제 구리 수입의 약 46%를 공급하는 칠레가 해외 생산국 가운데 가장 큰 타격을 받을 것으로 보입니다.",
+       "hl": [
+        "bear the brunt",
+        "stands to"
+       ],
+       "visual": {
+        "icons": [
+         "globe-showing-americas",
+         "ship"
+        ],
+        "big": "46%",
+        "label": "Chile's share of U.S. imports"
+       }
+      },
+      {
+       "en": "The new duty comes on top of a 50% tariff that has applied to semi-finished copper products since 2025.",
+       "say": "The new duty comes on top of a fifty percent tariff that has applied to semi-finished copper products since twenty twenty-five.",
+       "ko": "이번 관세는 2025년부터 반제품 구리 제품에 적용돼 온 50% 관세에 더해 부과됩니다.",
+       "hl": [
+        "comes on top of"
+       ],
+       "visual": {
+        "icons": [
+         "package",
+         "receipt"
+        ],
+        "big": "50%",
+        "label": "Already on semi-finished goods"
+       }
+      },
+      {
+       "en": "Analysts warn that prices will climb long before new U.S. refineries come online, though a stockpile of roughly a year's supply may cushion the blow.",
+       "ko": "분석가들은 미국에 새 정제 시설이 가동되기 훨씬 전에 가격부터 오를 것이라고 경고합니다. 다만 약 1년 치 재고가 충격을 어느 정도 완화할 수 있습니다.",
+       "hl": [
+        "come online",
+        "cushion the blow"
+       ],
+       "visual": {
+        "icons": [
+         "factory",
+         "package"
+        ],
+        "big": "~1 year",
+        "label": "U.S. copper stockpile"
+       }
+      },
+      {
+       "en": "Meanwhile, the administration has left the door open to easing the duties for trading partners that strike deals by 2028.",
+       "say": "Meanwhile, the administration has left the door open to easing the duties for trading partners that strike deals by twenty twenty-eight.",
+       "ko": "한편 미 행정부는 2028년까지 무역 합의를 맺는 상대국에는 관세를 완화할 여지를 남겨 두었습니다.",
+       "hl": [
+        "left the door open",
+        "strike deals"
+       ],
+       "visual": {
+        "icons": [
+         "handshake",
+         "door"
+        ],
+        "big": "2028",
+        "label": "Deals could ease duties"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "go through the roof",
+       "match": "went through the roof",
+       "meaning": "(가격·수요 등이) 치솟다, 폭등하다",
+       "note": "구어적·비유적. 가격·판매량·분노 등이 급격히 오를 때",
+       "examples": [
+        {
+         "en": "Rents in our neighborhood went through the roof this year.",
+         "ko": "올해 우리 동네 월세가 엄청나게 올랐어."
+        },
+        {
+         "en": "When the video went viral, sales of the toy went through the roof.",
+         "ko": "그 영상이 입소문을 타자 장난감 판매가 폭발적으로 늘었다."
+        },
+        {
+         "en": "If gas prices go through the roof, I'll start taking the train.",
+         "ko": "기름값이 치솟으면 기차를 타고 다닐 거야."
+        }
+       ]
+      },
+      {
+       "phrase": "catch someone off guard",
+       "match": "off guard",
+       "meaning": "~의 허를 찌르다, 불시에 당황하게 하다",
+       "note": "기사·구어 모두. be caught off guard(허를 찔리다) 형태도 흔함",
+       "examples": [
+        {
+         "en": "Her question caught me off guard.",
+         "ko": "그녀의 질문에 나는 허를 찔렸다.",
+         "hl": [
+          "caught me off guard"
+         ]
+        },
+        {
+         "en": "The early snowstorm caught many drivers off guard.",
+         "ko": "때 이른 눈보라에 많은 운전자가 당황했다.",
+         "hl": [
+          "caught many drivers off guard"
+         ]
+        },
+        {
+         "en": "I was caught off guard when my boss announced the change.",
+         "ko": "상사가 그 변화를 발표했을 때 나는 전혀 예상하지 못했다.",
+         "hl": [
+          "caught off guard"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "on the back of",
+       "meaning": "~에 힘입어, ~을 발판으로",
+       "note": "기사체. 주가·실적 기사에서 상승·하락의 원인을 말할 때 자주 씀",
+       "examples": [
+        {
+         "en": "The airline's shares rose on the back of strong holiday bookings.",
+         "ko": "그 항공사 주가는 연휴 예약 호조에 힘입어 올랐다."
+        },
+        {
+         "en": "The small shop grew quickly on the back of online sales.",
+         "ko": "그 작은 가게는 온라인 판매에 힘입어 빠르게 성장했다."
+        },
+        {
+         "en": "The team reached the final on the back of its young goalkeeper.",
+         "ko": "그 팀은 젊은 골키퍼의 활약에 힘입어 결승에 올랐다."
+        }
+       ]
+      },
+      {
+       "phrase": "wean A off B",
+       "match": "wean",
+       "meaning": "A가 B에 의존하지 않도록 서서히 끊게 하다",
+       "note": "원래 '젖을 떼다'. 기사에서는 의존 탈피를 비유적으로 표현",
+       "examples": [
+        {
+         "en": "We're trying to wean our son off his pacifier.",
+         "ko": "아들 공갈젖꼭지를 떼려고 애쓰는 중이야."
+        },
+        {
+         "en": "The city wants to wean drivers off their cars with better buses.",
+         "ko": "시는 버스를 개선해 운전자들이 자가용에서 벗어나게 하려 한다."
+        },
+        {
+         "en": "It took me months to wean myself off sugary drinks.",
+         "ko": "단 음료를 끊는 데 몇 달이 걸렸다."
+        }
+       ]
+      },
+      {
+       "phrase": "bear the brunt",
+       "meaning": "(피해·부담을) 가장 크게 떠안다, 직격탄을 맞다",
+       "note": "기사체·다소 격식. bear the brunt of + 피해·비용",
+       "examples": [
+        {
+         "en": "Small businesses often bear the brunt of a downturn.",
+         "ko": "경기 침체의 직격탄은 흔히 소상공인이 맞는다."
+        },
+        {
+         "en": "Coastal towns bore the brunt of the storm.",
+         "ko": "해안 마을들이 폭풍 피해를 가장 크게 입었다.",
+         "hl": [
+          "bore the brunt"
+         ]
+        },
+        {
+         "en": "As the oldest child, she bore the brunt of the chores.",
+         "ko": "맏이인 그녀가 집안일을 가장 많이 떠맡았다.",
+         "hl": [
+          "bore the brunt"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "cushion the blow",
+       "meaning": "충격을 완화하다, 타격을 줄이다",
+       "note": "비유적. 나쁜 소식·손실·가격 인상의 영향을 덜어 줄 때",
+       "examples": [
+        {
+         "en": "A small bonus helped cushion the blow of the pay freeze.",
+         "ko": "약간의 보너스가 임금 동결의 충격을 덜어 주었다."
+        },
+        {
+         "en": "He shared the bad news with a joke to cushion the blow.",
+         "ko": "그는 충격을 줄이려고 농담을 섞어 나쁜 소식을 전했다."
+        },
+        {
+         "en": "Savings can cushion the blow if you lose your job.",
+         "ko": "직장을 잃더라도 저축이 있으면 타격을 줄일 수 있다."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States (The White House, Dec. 30, 2026)",
+       "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+      },
+      {
+       "title": "S&P 500 Slides 1% as Copper Soars, Oil Jumps: Stock Market Today (Benzinga, Dec. 31, 2026)",
+       "url": "https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026"
+      },
+      {
+       "title": "Section 232 Refined Copper Tariff - What Does it Mean for the Copper Market? (StoneX, Dec. 2026)",
+       "url": "https://www.stonex.com/en/insights/section-232-refined-copper-tariff-what-does-it-mean-for-the-copper-market/"
+      },
+      {
+       "title": "Trump Puts 15% US Tariff on Refined Copper, Hitting Top Supplier Chile (Storm Media, Dec. 31, 2026)",
+       "url": "https://world.storm.mg/articles/1196540"
+      }
+     ],
+     "video": "videos/2027-01-01-b.mp4",
+     "video_mb": 8.41,
+     "duration": 753.97,
+     "chapters": [
+      4.0,
+      89.83,
+      497.6,
+      574.77,
+      660.6
+     ],
+     "practice": [
+      92.43,
+      147.7,
+      171.1,
+      216.7,
+      264.27,
+      308.77,
+      339.07,
+      387.67,
+      416.07,
+      468.9
+     ],
+     "exmarks": [
+      127.93,
+      199.0,
+      243.9,
+      289.77,
+      369.07,
+      449.97
+     ],
+     "audio": "videos/2027-01-01-b.m4a",
+     "audio_mb": 3.83
+    }
+   ]
+  }
+ ]
+}
