@@ -2,6 +2,736 @@
  "month": "2027-01",
  "days": [
   {
+   "date": "2027-01-02",
+   "weekday_ko": "토",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "날씨·문화",
+     "voice": "af_heart",
+     "speed": 1.0,
+     "headline_en": "Storm Delays the Rose Parade for the First Time Ever",
+     "headline_ko": "폭우에 로즈 퍼레이드 사상 첫 연기…새해 첫날 대신 2일 행진",
+     "sentences": [
+      {
+       "en": "For the first time in its history, the Rose Parade in Pasadena, California, has been pushed back by the weather.",
+       "ko": "캘리포니아주 패서디나의 로즈 퍼레이드가 사상 처음으로 날씨 때문에 연기됐습니다.",
+       "hl": [
+        "pushed back"
+       ],
+       "visual": {
+        "icons": [
+         "rose",
+         "cloud-with-rain"
+        ],
+        "big": "1st",
+        "label": "First weather delay ever"
+       }
+      },
+      {
+       "en": "A powerful atmospheric river is drenching Southern California with heavy rain, strong winds and the threat of flash floods.",
+       "ko": "강력한 '대기의 강'이 남부 캘리포니아에 폭우와 강풍을 몰고 오면서 돌발 홍수 위험까지 커지고 있습니다.",
+       "hl": [
+        "atmospheric river",
+        "flash floods"
+       ],
+       "visual": {
+        "icons": [
+         "cloud-with-lightning-and-rain",
+         "water-wave"
+        ],
+        "label": "Storm soaks SoCal"
+       }
+      },
+      {
+       "en": "Out of an abundance of caution, organizers decided not to hold the parade on New Year's Day.",
+       "ko": "주최 측은 만일의 사태에 대비해 새해 첫날에는 퍼레이드를 열지 않기로 했습니다.",
+       "hl": [
+        "Out of an abundance of caution"
+       ],
+       "visual": {
+        "icons": [
+         "warning",
+         "spiral-calendar"
+        ],
+        "big": "Jan. 1",
+        "label": "No parade on New Year's Day"
+       }
+      },
+      {
+       "en": "Instead, the floats are set to roll down Colorado Boulevard on Saturday, January 2, at 8 a.m.",
+       "say": "Instead, the floats are set to roll down Colorado Boulevard on Saturday, January second, at eight a.m.",
+       "ko": "대신 꽃차 행렬은 1월 2일 토요일 오전 8시에 콜로라도 대로를 따라 행진할 예정입니다.",
+       "hl": [
+        "set to",
+        "roll down"
+       ],
+       "visual": {
+        "icons": [
+         "spiral-calendar",
+         "alarm-clock"
+        ],
+        "big": "Sat. 8 a.m.",
+        "label": "New date: January 2"
+       }
+      },
+      {
+       "en": "Every scheduled float, marching band and horse rider will still take part.",
+       "ko": "예정됐던 꽃차와 마칭밴드, 기마 행렬은 모두 그대로 참가합니다.",
+       "hl": [],
+       "visual": {
+        "icons": [
+         "rose",
+         "trumpet",
+         "horse"
+        ],
+        "label": "Floats, bands and horses"
+       }
+      },
+      {
+       "en": "The parade was canceled during World War II and in 2021, but never delayed by weather.",
+       "say": "The parade was canceled during World War Two and in twenty twenty-one, but never delayed by weather.",
+       "ko": "퍼레이드는 2차 세계대전 때와 2021년에 취소된 적은 있지만, 날씨 때문에 미뤄진 적은 한 번도 없었습니다.",
+       "hl": [],
+       "visual": {
+        "icons": [
+         "military-helmet",
+         "spiral-calendar"
+        ],
+        "big": "2021",
+        "label": "Canceled in WWII and 2021"
+       }
+      },
+      {
+       "en": "Forecasters placed parts of the Los Angeles area under a rare level 4 of 4 flood risk on Friday.",
+       "say": "Forecasters placed parts of the Los Angeles area under a rare level four of four flood risk on Friday.",
+       "ko": "기상 당국은 금요일 로스앤젤레스 일부 지역에 4단계 중 최고 단계인 홍수 위험 4단계를 내렸는데, 매우 드문 일입니다.",
+       "hl": [],
+       "visual": {
+        "icons": [
+         "warning",
+         "water-wave"
+        ],
+        "big": "4 of 4",
+        "label": "Highest flood risk level"
+       }
+      },
+      {
+       "en": "On New Year's Eve, a weak tornado even touched down in nearby Altadena, toppling a large tree.",
+       "ko": "새해 전날에는 인근 알타디나에 약한 토네이도까지 지상을 덮쳐 큰 나무가 쓰러지기도 했습니다.",
+       "hl": [
+        "touched down"
+       ],
+       "visual": {
+        "icons": [
+         "tornado",
+         "deciduous-tree"
+        ],
+        "big": "EF0",
+        "label": "Rare tornado in Altadena"
+       }
+      },
+      {
+       "en": "The Rose Bowl game between Texas and Wake Forest was still set to kick off on Friday evening.",
+       "ko": "텍사스대와 웨이크포레스트대가 맞붙는 로즈볼 경기는 금요일 저녁 예정대로 시작될 계획이었습니다.",
+       "hl": [
+        "kick off"
+       ],
+       "visual": {
+        "icons": [
+         "american-football",
+         "stadium"
+        ],
+        "big": "5 p.m.",
+        "label": "Texas vs. Wake Forest"
+       }
+      },
+      {
+       "en": "Heavy rain should clear out early Saturday, so spectators may finally get some sunshine.",
+       "ko": "거센 비는 토요일 이른 아침에 그칠 것으로 보여, 관람객들은 마침내 햇살을 볼 수 있을 것 같습니다.",
+       "hl": [
+        "clear out"
+       ],
+       "visual": {
+        "icons": [
+         "sun-behind-small-cloud",
+         "rose"
+        ],
+        "label": "Sunshine expected Saturday"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "push back",
+       "match": "pushed back",
+       "meaning": "(일정을) 미루다, 연기하다",
+       "note": "postpone보다 구어적. push back A to B는 'A를 B로 미루다'",
+       "examples": [
+        {
+         "en": "The meeting has been pushed back to Thursday.",
+         "ko": "회의가 목요일로 미뤄졌어요.",
+         "hl": [
+          "pushed back"
+         ]
+        },
+        {
+         "en": "Can we push back dinner to 8 o'clock?",
+         "say": "Can we push back dinner to eight o'clock?",
+         "ko": "저녁 약속을 8시로 미룰 수 있을까?"
+        },
+        {
+         "en": "The airline pushed back our flight by two hours.",
+         "ko": "항공사가 우리 비행기 출발을 두 시간 늦췄다.",
+         "hl": [
+          "pushed back"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "atmospheric river",
+       "meaning": "대기의 강 (수증기가 띠처럼 길게 흘러 들어와 폭우·폭설을 몰고 오는 현상)",
+       "note": "미국 서부 겨울 폭우 뉴스의 단골 용어",
+       "examples": [
+        {
+         "en": "An atmospheric river can dump a month's worth of rain in two days.",
+         "ko": "대기의 강 현상은 이틀 만에 한 달 치 비를 쏟아부을 수 있다."
+        },
+        {
+         "en": "Another atmospheric river could hit Northern California this weekend.",
+         "ko": "이번 주말 또 한 차례 대기의 강이 북부 캘리포니아를 덮칠 수 있다."
+        },
+        {
+         "en": "Ski resorts welcomed the fresh snow from the atmospheric river.",
+         "ko": "스키장들은 대기의 강이 몰고 온 눈을 반겼다."
+        }
+       ]
+      },
+      {
+       "phrase": "flash flood",
+       "match": "flash floods",
+       "meaning": "돌발 홍수 (짧은 시간에 갑자기 물이 불어나는 홍수)",
+       "note": "flash flood warning(돌발 홍수 경보) 형태로 자주 씀",
+       "examples": [
+        {
+         "en": "A flash flood warning is in effect until midnight.",
+         "ko": "자정까지 돌발 홍수 경보가 발효 중입니다."
+        },
+        {
+         "en": "Never drive onto a flooded road during a flash flood.",
+         "ko": "돌발 홍수 때는 절대 물에 잠긴 도로로 차를 몰고 들어가지 마세요."
+        },
+        {
+         "en": "The hikers were caught in a flash flood in the canyon.",
+         "ko": "등산객들이 협곡에서 돌발 홍수를 만났다."
+        }
+       ]
+      },
+      {
+       "phrase": "out of an abundance of caution",
+       "meaning": "만일에 대비해, 만전을 기하는 차원에서",
+       "note": "공식 발표·기사체 단골. 취소·연기·리콜 등의 이유를 설명할 때",
+       "examples": [
+        {
+         "en": "Out of an abundance of caution, the school closed for the day.",
+         "ko": "만일에 대비해 학교가 하루 휴교했다."
+        },
+        {
+         "en": "The company recalled the toys out of an abundance of caution.",
+         "ko": "회사는 만전을 기하기 위해 그 장난감을 리콜했다."
+        },
+        {
+         "en": "I canceled my trip out of an abundance of caution.",
+         "ko": "혹시 몰라서 여행을 취소했어."
+        }
+       ]
+      },
+      {
+       "phrase": "touch down",
+       "match": "touched down",
+       "meaning": "(토네이도가) 지상에 닿다, (비행기가) 착륙하다",
+       "note": "토네이도·비행기 모두에 씀. 미식축구의 touchdown과 같은 뿌리",
+       "examples": [
+        {
+         "en": "Our plane touched down in Seoul just after midnight.",
+         "ko": "우리 비행기는 자정 직후 서울에 착륙했다.",
+         "hl": [
+          "touched down"
+         ]
+        },
+        {
+         "en": "Several tornadoes touched down across Oklahoma overnight.",
+         "ko": "밤사이 오클라호마 곳곳에서 토네이도 여러 개가 발생했다.",
+         "hl": [
+          "touched down"
+         ]
+        },
+        {
+         "en": "Text me as soon as you touch down.",
+         "ko": "착륙하자마자 문자 줘."
+        }
+       ]
+      },
+      {
+       "phrase": "be set to",
+       "match": "set to",
+       "meaning": "~할 예정이다, ~할 전망이다",
+       "note": "기사체 단골. be scheduled to와 비슷하지만 더 간결",
+       "examples": [
+        {
+         "en": "The new store is set to open next month.",
+         "ko": "새 매장은 다음 달 문을 열 예정이다."
+        },
+        {
+         "en": "Gas prices are set to rise again this summer.",
+         "ko": "올여름 기름값이 또 오를 전망이다."
+        },
+        {
+         "en": "My brother is set to graduate in May.",
+         "ko": "형은 5월에 졸업할 예정이다."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Rose Parade will take place Saturday after storms forced postponement (The Weather Channel, Dec. 31, 2026)",
+       "url": "https://weather.com/2026/12/31/news/weather/rose-parade-postponed"
+      },
+      {
+       "title": "Rose Parade is on for Saturday after massive storm postpones it for first time in history (LAist, Dec. 31, 2026)",
+       "url": "https://laist.com/news/climate-environment/rose-bowl-parade-pasadena-postponement"
+      },
+      {
+       "title": "Rose Parade postponed amid powerful Southern California storm (CBS Los Angeles, Dec. 30, 2026)",
+       "url": "https://www.cbsnews.com/losangeles/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/"
+      },
+      {
+       "title": "LA faces highest-level flood risk as relentless storm drenches California (The Weather Channel, Jan. 1, 2027)",
+       "url": "https://weather.com/2027/01/01/forecast/regional/california-storm-new-years-flood-danger"
+      },
+      {
+       "title": "Tornado hits Altadena during New Year's Eve storm (FOX 11 Los Angeles, Dec. 31, 2026)",
+       "url": "https://www.foxla.com/news/altadena-tornado-new-years-eve-2026"
+      }
+     ],
+     "video": "videos/2027-01-02-a.mp4",
+     "video_mb": 6.82,
+     "duration": 628.07,
+     "chapters": [
+      4.0,
+      71.73,
+      417.9,
+      485.07,
+      552.8
+     ],
+     "practice": [
+      74.33,
+      115.83,
+      183.7,
+      224.9,
+      267.07,
+      285.17,
+      307.77,
+      332.67,
+      373.7,
+      396.7
+     ],
+     "exmarks": [
+      99.93,
+      144.63,
+      165.7,
+      206.1,
+      356.47,
+      251.0
+     ],
+     "audio": "videos/2027-01-02-a.m4a",
+     "audio_mb": 3.04
+    },
+    {
+     "id": "b",
+     "topic_ko": "경제·증시 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Wall Street Limps Into 2027 After Its Weakest Year Since 2022",
+     "headline_ko": "뉴욕증시 2026년 '힘겨운 마무리'…S&P 500 연 6% 상승, 2022년 이후 최저",
+     "sentences": [
+      {
+       "en": "Wall Street limped across the finish line of 2026, with the S&P 500 posting its weakest annual gain since 2022.",
+       "say": "Wall Street limped across the finish line of twenty twenty-six, with the S and P five hundred posting its weakest annual gain since twenty twenty-two.",
+       "ko": "뉴욕증시가 2026년을 힘겹게 마무리했습니다. S&P 500 지수는 2022년 이후 가장 낮은 연간 상승률을 기록했습니다.",
+       "hl": [
+        "limped across the finish line"
+       ],
+       "visual": {
+        "icons": [
+         "classical-building",
+         "chart-decreasing"
+        ],
+        "big": "2026",
+        "label": "Weakest year since 2022"
+       }
+      },
+      {
+       "en": "The benchmark index slipped 0.9% on New Year's Eve, its fourth losing session in a row, to finish the year up just 6.1%.",
+       "say": "The benchmark index slipped zero point nine percent on New Year's Eve, its fourth losing session in a row, to finish the year up just six point one percent.",
+       "ko": "이 대표 지수는 12월 31일 0.9% 내리며 4거래일 연속 하락했고, 한 해 상승률은 6.1%에 그쳤습니다.",
+       "hl": [
+        "benchmark index",
+        "losing session"
+       ],
+       "visual": {
+        "icons": [
+         "chart-decreasing",
+         "spiral-calendar"
+        ],
+        "big": "+6.1%",
+        "label": "S&P 500 for the year"
+       }
+      },
+      {
+       "en": "That is a far cry from the double-digit gains investors had grown accustomed to over the previous three years.",
+       "ko": "지난 3년 동안 투자자들이 익숙해졌던 두 자릿수 상승률과는 거리가 먼 성적입니다.",
+       "hl": [
+        "a far cry from",
+        "grown accustomed to"
+       ],
+       "visual": {
+        "icons": [
+         "chart-increasing",
+         "money-bag"
+        ],
+        "big": "3 years",
+        "label": "Of double-digit gains"
+       }
+      },
+      {
+       "en": "The Dow eked out a 3% gain, while the tech-heavy Nasdaq climbed roughly 5%.",
+       "say": "The Dow eked out a three percent gain, while the tech-heavy Nasdaq climbed roughly five percent.",
+       "ko": "다우 지수는 3% 오르는 데 그쳤고, 기술주 비중이 큰 나스닥은 약 5% 상승했습니다.",
+       "hl": [
+        "eked out",
+        "tech-heavy"
+       ],
+       "visual": {
+        "icons": [
+         "office-building",
+         "laptop"
+        ],
+        "big": "+3%",
+        "label": "Dow +3%, Nasdaq about +5%"
+       }
+      },
+      {
+       "en": "The market was riding high in early October, when the S&P 500 notched a record close above 7,800.",
+       "say": "The market was riding high in early October, when the S and P five hundred notched a record close above seven thousand eight hundred.",
+       "ko": "10월 초만 해도 증시는 기세가 등등했습니다. 당시 S&P 500은 7,800선을 넘어 사상 최고치로 마감했습니다.",
+       "hl": [
+        "riding high",
+        "notched a record"
+       ],
+       "visual": {
+        "icons": [
+         "trophy",
+         "chart-increasing"
+        ],
+        "big": "7,800+",
+        "label": "Record close in October"
+       }
+      },
+      {
+       "en": "Since then, stubborn inflation and a Federal Reserve that has resumed raising interest rates have sapped investors' appetite for risk.",
+       "ko": "그 뒤로 좀처럼 꺾이지 않는 인플레이션과 금리 인상을 재개한 연준이 투자자들의 위험 선호 심리를 약화시켰습니다.",
+       "hl": [
+        "stubborn inflation",
+        "sapped investors' appetite for risk"
+       ],
+       "visual": {
+        "icons": [
+         "classical-building",
+         "money-with-wings"
+        ],
+        "label": "Inflation and Fed rate hikes"
+       }
+      },
+      {
+       "en": "Lingering doubts over whether massive spending on artificial intelligence will ever pay off also hit big tech names hard.",
+       "ko": "인공지능에 쏟아부은 막대한 투자가 과연 결실을 볼지에 대한 의구심이 가시지 않으면서 대형 기술주도 큰 타격을 입었습니다.",
+       "hl": [
+        "Lingering doubts",
+        "pay off"
+       ],
+       "visual": {
+        "icons": [
+         "robot",
+         "chart-decreasing"
+        ],
+        "label": "Doubts over AI spending"
+       }
+      },
+      {
+       "en": "The much-hoped-for Santa Claus rally never materialized, and the index fell in each of the year's last four months.",
+       "ko": "기대를 모았던 '산타 랠리'는 끝내 나타나지 않았고, 지수는 한 해의 마지막 넉 달 내내 하락했습니다.",
+       "hl": [
+        "never materialized"
+       ],
+       "visual": {
+        "icons": [
+         "santa-claus",
+         "chart-decreasing"
+        ],
+        "big": "4 months",
+        "label": "Down September to December"
+       }
+      },
+      {
+       "en": "Energy was the clear standout, with the sector soaring about 40% as tensions in the Middle East sent oil prices sharply higher.",
+       "say": "Energy was the clear standout, with the sector soaring about forty percent as tensions in the Middle East sent oil prices sharply higher.",
+       "ko": "단연 돋보인 업종은 에너지였습니다. 중동 긴장으로 유가가 급등하면서 에너지 업종은 약 40% 치솟았습니다.",
+       "hl": [
+        "the clear standout"
+       ],
+       "visual": {
+        "icons": [
+         "oil-drum",
+         "fuel-pump"
+        ],
+        "big": "+40%",
+        "label": "Energy: best sector of 2026"
+       }
+      },
+      {
+       "en": "Most strategists still expect stocks to rise in 2027, but with Fed officials signaling more rate hikes, investors could be in for a bumpy ride.",
+       "say": "Most strategists still expect stocks to rise in twenty twenty-seven, but with Fed officials signaling more rate hikes, investors could be in for a bumpy ride.",
+       "ko": "대부분의 전략가는 2027년에도 주가가 오를 것으로 보지만, 연준 인사들이 추가 금리 인상을 시사하고 있어 투자자들은 순탄치 않은 한 해를 보낼 수도 있습니다.",
+       "hl": [
+        "in for a bumpy ride"
+       ],
+       "visual": {
+        "icons": [
+         "roller-coaster",
+         "spiral-calendar"
+        ],
+        "big": "2027",
+        "label": "More Fed hikes expected"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "limp across the finish line",
+       "match": "limped across the finish line",
+       "meaning": "(지친 채) 간신히 결승선을 통과하다, 겨우 마무리하다",
+       "note": "비유적·기사체. 증시·실적·시즌·프로젝트를 힘겹게 끝낼 때",
+       "examples": [
+        {
+         "en": "Plagued by injuries, the team limped across the finish line.",
+         "ko": "부상에 시달린 그 팀은 간신히 시즌을 마쳤다.",
+         "hl": [
+          "limped across the finish line"
+         ]
+        },
+        {
+         "en": "The project limped across the finish line two months late.",
+         "ko": "그 프로젝트는 두 달이나 늦게 겨우 마무리됐다.",
+         "hl": [
+          "limped across the finish line"
+         ]
+        },
+        {
+         "en": "I don't want to limp across the finish line; I want to finish strong.",
+         "ko": "겨우겨우 끝내고 싶진 않아. 힘차게 마무리하고 싶어."
+        }
+       ]
+      },
+      {
+       "phrase": "grow accustomed to",
+       "match": "grown accustomed to",
+       "meaning": "~에 익숙해지다, ~이 당연해지다",
+       "note": "get used to보다 격식 있는 표현. 뒤에 명사·동명사가 옴",
+       "examples": [
+        {
+         "en": "I've grown accustomed to working from home.",
+         "ko": "나는 재택근무에 익숙해졌다.",
+         "hl": [
+          "grown accustomed to"
+         ]
+        },
+        {
+         "en": "Shoppers have grown accustomed to free, fast shipping.",
+         "ko": "소비자들은 빠른 무료 배송을 당연하게 여기게 됐다.",
+         "hl": [
+          "grown accustomed to"
+         ]
+        },
+        {
+         "en": "It took a minute for my eyes to grow accustomed to the dark.",
+         "ko": "눈이 어둠에 익숙해지는 데 잠깐 시간이 걸렸다."
+        }
+       ]
+      },
+      {
+       "phrase": "eke out",
+       "match": "eked out",
+       "meaning": "(어렵게) 간신히 얻어내다, 근근이 꾸려 가다",
+       "note": "기사체. eke out a win / a gain / a profit / a living 형태로 자주 씀",
+       "examples": [
+        {
+         "en": "The home team eked out a 2-1 win in overtime.",
+         "say": "The home team eked out a two to one win in overtime.",
+         "ko": "홈팀이 연장전에서 2대 1로 간신히 이겼다.",
+         "hl": [
+          "eked out"
+         ]
+        },
+        {
+         "en": "Many small farms barely eke out a profit.",
+         "ko": "많은 소규모 농장이 겨우 이익을 낸다."
+        },
+        {
+         "en": "She eked out a living by teaching piano.",
+         "ko": "그녀는 피아노를 가르치며 근근이 생계를 꾸렸다.",
+         "hl": [
+          "eked out"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "notch a record",
+       "match": "notched a record",
+       "meaning": "기록을 세우다, (성과를) 올리다",
+       "note": "기사체·증시/스포츠 단골. notch a win(승리를 거두다)도 흔함",
+       "examples": [
+        {
+         "en": "The airline notched a record number of passengers this summer.",
+         "ko": "그 항공사는 올여름 사상 최다 승객 기록을 세웠다.",
+         "hl": [
+          "notched a record"
+         ]
+        },
+        {
+         "en": "The quarterback notched his tenth win of the season.",
+         "ko": "그 쿼터백은 시즌 10승째를 거뒀다.",
+         "hl": [
+          "notched"
+         ]
+        },
+        {
+         "en": "Our store hopes to notch a record on Black Friday.",
+         "ko": "우리 매장은 블랙프라이데이에 매출 기록을 세우길 기대하고 있다."
+        }
+       ]
+      },
+      {
+       "phrase": "never materialize",
+       "match": "never materialized",
+       "meaning": "(기대·예상했던 일이) 끝내 실현되지 않다",
+       "note": "격식·기사체. fail to materialize도 같은 뜻",
+       "examples": [
+        {
+         "en": "The promised bonus never materialized.",
+         "ko": "약속했던 보너스는 끝내 나오지 않았다.",
+         "hl": [
+          "never materialized"
+         ]
+        },
+        {
+         "en": "The storm everyone feared never materialized.",
+         "ko": "모두가 걱정하던 폭풍은 결국 오지 않았다.",
+         "hl": [
+          "never materialized"
+         ]
+        },
+        {
+         "en": "Plans for a second store failed to materialize.",
+         "ko": "2호점 계획은 결국 무산됐다.",
+         "hl": [
+          "failed to materialize"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "be in for a bumpy ride",
+       "match": "in for a bumpy ride",
+       "meaning": "험난한 시기를 겪게 되다, 순탄치 않을 것이다",
+       "note": "구어적·비유적. be in for(~을 겪게 되다) + bumpy ride(덜컹거리는 길)",
+       "examples": [
+        {
+         "en": "If the merger goes through, employees are in for a bumpy ride.",
+         "ko": "합병이 성사되면 직원들은 한동안 힘든 시기를 겪을 거야."
+        },
+        {
+         "en": "Fasten your seat belt, because we're in for a bumpy ride.",
+         "ko": "안전벨트 매. 좀 험난할 거야."
+        },
+        {
+         "en": "New homeowners may be in for a bumpy ride if rates keep rising.",
+         "ko": "금리가 계속 오르면 새로 집을 산 사람들은 순탄치 않은 시기를 맞을 수 있다."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (Yahoo Finance, Dec. 31, 2026)",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+      },
+      {
+       "title": "The stock market was supposed to soar in 2026. What went wrong? (Yahoo Finance, Dec. 31, 2026)",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-supposed-soar-2026-212949181.html"
+      },
+      {
+       "title": "S&P 500 Ends 2026 Up 6.1%, Its Weakest Year Since 2022 (Admirals)",
+       "url": "https://admiralmarkets.com/analytics/traders-blog/sp500-2026-annual-gain-6-percent"
+      },
+      {
+       "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6% (AP via Ground News, Dec. 31, 2026)",
+       "url": "https://ground.news/article/stocks-end-2026-on-4-day-losing-streak-cutting-s-and-p-500s-gain-for-the-year-to-6_d3beb8"
+      },
+      {
+       "title": "Wall Street just had its worst year since 2022 (CNN, Dec. 31, 2026)",
+       "url": "https://www.cnn.com/2026/12/31/investing/us-stock-market-2026"
+      }
+     ],
+     "video": "videos/2027-01-02-b.mp4",
+     "video_mb": 8.62,
+     "duration": 768.13,
+     "chapters": [
+      4.0,
+      92.23,
+      508.2,
+      584.13,
+      672.37
+     ],
+     "practice": [
+      94.83,
+      148.7,
+      183.1,
+      228.73,
+      269.03,
+      318.3,
+      348.0,
+      376.7,
+      421.47,
+      452.97
+     ],
+     "exmarks": [
+      128.63,
+      209.8,
+      251.03,
+      299.13,
+      403.2,
+      487.27
+     ],
+     "audio": "videos/2027-01-02-b.m4a",
+     "audio_mb": 3.91
+    }
+   ]
+  },
+  {
    "date": "2027-01-01",
    "weekday_ko": "금",
    "stories": [
