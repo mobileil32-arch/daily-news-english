@@ -2,6 +2,731 @@
  "month": "2027-01",
  "days": [
   {
+   "date": "2027-01-03",
+   "weekday_ko": "일",
+   "stories": [
+    {
+     "id": "a",
+     "topic_ko": "과학·천문",
+     "voice": "af_bella",
+     "speed": 1.0,
+     "headline_en": "First Meteor Shower of 2027 Peaks Sunday Night",
+     "headline_ko": "새해 첫 유성우 '사분의자리' 절정…시간당 100개 이상, 미국은 '타이밍'이 변수",
+     "sentences": [
+      {
+       "en": "The Quadrantids, the first major meteor shower of 2027, are about to put on a show.",
+       "say": "The Quadrantids, the first major meteor shower of twenty twenty-seven, are about to put on a show.",
+       "ko": "2027년 첫 대형 유성우인 사분의자리 유성우가 곧 밤하늘에 멋진 장관을 펼칩니다.",
+       "hl": [
+        "put on a show"
+       ],
+       "visual": {
+        "icons": [
+         "shooting-star",
+         "night-with-stars"
+        ],
+        "big": "2027",
+        "label": "First big meteor shower"
+       }
+      },
+      {
+       "en": "Under dark skies, the shower can briefly produce more than 100 shooting stars an hour.",
+       "say": "Under dark skies, the shower can briefly produce more than one hundred shooting stars an hour.",
+       "ko": "어두운 하늘 아래에서는 잠깐이나마 시간당 100개가 넘는 별똥별이 쏟아질 수 있습니다.",
+       "hl": [
+        "shooting stars"
+       ],
+       "visual": {
+        "icons": [
+         "shooting-star",
+         "hourglass-not-done"
+        ],
+        "big": "100+",
+        "label": "Meteors per hour at best"
+       }
+      },
+      {
+       "en": "The catch is that its peak is unusually short, lasting only about six hours.",
+       "ko": "다만 문제는 절정이 이례적으로 짧아 6시간 정도밖에 이어지지 않는다는 점입니다.",
+       "hl": [
+        "The catch is"
+       ],
+       "visual": {
+        "icons": [
+         "hourglass-done",
+         "shooting-star"
+        ],
+        "big": "6 hours",
+        "label": "A very short peak"
+       }
+      },
+      {
+       "en": "Experts expect the strongest activity around 10:30 p.m. Eastern time on Sunday, January 3.",
+       "say": "Experts expect the strongest activity around ten thirty p.m. Eastern time on Sunday, January third.",
+       "ko": "전문가들은 미 동부시간으로 3일 일요일 밤 10시 30분쯤 유성 활동이 가장 활발할 것으로 내다봅니다.",
+       "hl": [],
+       "visual": {
+        "icons": [
+         "alarm-clock",
+         "spiral-calendar"
+        ],
+        "big": "10:30 p.m. ET",
+        "label": "Peak: Sunday night, Jan. 3"
+       }
+      },
+      {
+       "en": "That timing favors Europe, where the peak arrives in the dark hours before dawn.",
+       "ko": "이 시간대는 절정이 동트기 전 어두운 시간에 찾아오는 유럽에 유리합니다.",
+       "hl": [
+        "favors"
+       ],
+       "visual": {
+        "icons": [
+         "globe-showing-europe-africa",
+         "night-with-stars"
+        ],
+        "label": "Europe gets the best view"
+       }
+      },
+      {
+       "en": "In much of the U.S., the point the meteors appear to come from is still below the horizon then.",
+       "ko": "반면 미국 상당수 지역에서는 그 시각, 유성이 뿜어져 나오는 것처럼 보이는 지점이 아직 지평선 아래에 있습니다.",
+       "hl": [
+        "below the horizon"
+       ],
+       "visual": {
+        "icons": [
+         "globe-showing-americas",
+         "telescope"
+        ],
+        "label": "Source point below horizon"
+       }
+      },
+      {
+       "en": "So Americans may be out of luck at the peak, but the hours before dawn on Monday are still worth a look.",
+       "ko": "그래서 미국인들은 절정은 놓칠 수 있지만, 월요일 동트기 전 몇 시간 동안에도 충분히 볼 만합니다.",
+       "hl": [
+        "out of luck",
+        "worth a look"
+       ],
+       "visual": {
+        "icons": [
+         "eyes",
+         "sunrise"
+        ],
+        "big": "Mon.",
+        "label": "Try before dawn Monday"
+       }
+      },
+      {
+       "en": "Only a thin crescent moon will rise before dawn, so moonlight won't wash out fainter meteors.",
+       "ko": "동트기 직전에야 가느다란 그믐달이 떠오르기 때문에, 달빛이 희미한 유성까지 가려 버리지는 않을 것입니다.",
+       "hl": [
+        "wash out"
+       ],
+       "visual": {
+        "icons": [
+         "waning-crescent-moon",
+         "shooting-star"
+        ],
+        "label": "Only a thin crescent moon"
+       }
+      },
+      {
+       "en": "The meteors are debris from 2003 EH1, a rocky object that may be a dead comet.",
+       "say": "The meteors are debris from two thousand three E H one, a rocky object that may be a dead comet.",
+       "ko": "이 유성들은 '죽은 혜성'일지도 모르는 암석 천체 2003 EH1이 남긴 부스러기입니다.",
+       "hl": [
+        "dead comet"
+       ],
+       "visual": {
+        "icons": [
+         "comet",
+         "rock"
+        ],
+        "big": "2003 EH1",
+        "label": "A possible dead comet"
+       }
+      },
+      {
+       "en": "To make the most of it, bundle up, get away from city lights and let your eyes adjust for 30 minutes.",
+       "say": "To make the most of it, bundle up, get away from city lights and let your eyes adjust for thirty minutes.",
+       "ko": "제대로 즐기려면 옷을 단단히 껴입고 도시 불빛에서 벗어난 뒤, 30분쯤 눈이 어둠에 적응할 시간을 주세요.",
+       "hl": [
+        "make the most of",
+        "bundle up"
+       ],
+       "visual": {
+        "icons": [
+         "coat",
+         "cityscape-at-dusk",
+         "eyes"
+        ],
+        "big": "30 min",
+        "label": "Dress warm, go dark, wait"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "put on a show",
+       "meaning": "멋진 볼거리를 선사하다, 장관을 연출하다",
+       "note": "자연현상·공연·경기에 두루 씀. put on a great show(멋진 무대/경기를 펼치다)처럼 형용사를 넣기도 함",
+       "examples": [
+        {
+         "en": "The fireworks put on a great show over the river.",
+         "ko": "불꽃놀이가 강 위에서 멋진 장관을 연출했다.",
+         "hl": [
+          "put on a great show"
+         ]
+        },
+        {
+         "en": "The home team put on a show in the second half.",
+         "ko": "홈팀은 후반전에 화끈한 경기를 펼쳤다."
+        },
+        {
+         "en": "Our kids put on a show for their grandparents every Christmas.",
+         "ko": "우리 아이들은 크리스마스마다 조부모님 앞에서 공연을 해 드린다."
+        }
+       ]
+      },
+      {
+       "phrase": "the catch is",
+       "meaning": "문제는 ~라는 것이다, 함정(단서)은 ~이다",
+       "note": "구어적. 좋은 소식 뒤에 단서를 달 때. What's the catch?(조건이 뭐야?)도 자주 씀",
+       "examples": [
+        {
+         "en": "The hotel is cheap. The catch is that it's an hour from the beach.",
+         "ko": "그 호텔은 싸. 문제는 해변에서 한 시간 거리라는 거야."
+        },
+        {
+         "en": "It's a free trial, but the catch is you have to cancel within a week.",
+         "ko": "무료 체험이긴 한데, 함정은 일주일 안에 해지해야 한다는 거야."
+        },
+        {
+         "en": "Free pizza for everyone? What's the catch?",
+         "ko": "모두에게 공짜 피자라고? 조건이 뭔데?",
+         "hl": [
+          "What's the catch"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "out of luck",
+       "meaning": "운이 없는, (원하는 것을) 얻지 못하는",
+       "note": "be out of luck 형태. 품절·마감·시간 놓침 등 '아쉽지만 안 된다'는 뉘앙스",
+       "examples": [
+        {
+         "en": "If you want tickets for tonight's show, you're out of luck.",
+         "ko": "오늘 밤 공연 표를 찾으신다면, 아쉽게도 남은 게 없어요."
+        },
+        {
+         "en": "We got there at 9, but the bakery was closed, so we were out of luck.",
+         "say": "We got there at nine, but the bakery was closed, so we were out of luck.",
+         "ko": "9시에 도착했는데 빵집이 문을 닫아서 허탕을 쳤다."
+        },
+        {
+         "en": "Late shoppers were out of luck after the popular toy sold out.",
+         "ko": "인기 장난감이 품절되는 바람에 늦게 온 손님들은 빈손으로 돌아갔다."
+        }
+       ]
+      },
+      {
+       "phrase": "worth a look",
+       "meaning": "한번 볼 만한, 살펴볼 가치가 있는",
+       "note": "구어적. worth a try(해 볼 만한), worth a shot도 같은 구조",
+       "examples": [
+        {
+         "en": "The new museum downtown is worth a look.",
+         "ko": "시내에 새로 생긴 박물관은 한번 가 볼 만해."
+        },
+        {
+         "en": "His latest book is definitely worth a look.",
+         "ko": "그의 신작은 꼭 한번 읽어 볼 만하다."
+        },
+        {
+         "en": "If you're buying a used car, this website is worth a look.",
+         "ko": "중고차를 살 거라면 이 웹사이트를 한번 살펴볼 만해."
+        }
+       ]
+      },
+      {
+       "phrase": "wash out",
+       "meaning": "(빛·색을) 흐리게 만들다, 묻어 버리다 / (비로) 취소시키다",
+       "note": "빛·색이 바래 보일 때와 be washed out(비로 경기·행사가 취소되다) 두 뜻 모두 뉴스에 자주 나옴",
+       "examples": [
+        {
+         "en": "The bright sunlight washed out the colors on my phone screen.",
+         "ko": "강한 햇빛 때문에 휴대폰 화면 색이 바래 보였다.",
+         "hl": [
+          "washed out"
+         ]
+        },
+        {
+         "en": "Saturday's game was washed out by heavy rain.",
+         "ko": "토요일 경기는 폭우로 취소됐다.",
+         "hl": [
+          "washed out"
+         ]
+        },
+        {
+         "en": "City lights wash out most of the stars.",
+         "ko": "도시 불빛 때문에 별 대부분이 잘 보이지 않는다."
+        }
+       ]
+      },
+      {
+       "phrase": "bundle up",
+       "meaning": "옷을 단단히 껴입다, (아이 등을) 따뜻하게 감싸다",
+       "note": "구어적. 추운 날 'Bundle up!'(따뜻하게 입어!)처럼 명령형으로 자주 씀",
+       "examples": [
+        {
+         "en": "Bundle up, it's freezing outside.",
+         "ko": "따뜻하게 껴입어, 밖이 꽁꽁 얼었어."
+        },
+        {
+         "en": "We bundled up the kids and went sledding.",
+         "ko": "아이들에게 옷을 든든히 입혀서 썰매를 타러 갔다.",
+         "hl": [
+          "bundled up"
+         ]
+        },
+        {
+         "en": "Fans bundled up in blankets for the night game.",
+         "ko": "팬들은 야간 경기를 보려고 담요로 몸을 꽁꽁 감쌌다.",
+         "hl": [
+          "bundled up"
+         ]
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Viewing the 2027 Quadrantid Meteor Shower (American Meteor Society, Dec. 31, 2026)",
+       "url": "https://www.amsmeteors.org/2026/12/viewing-the-2027-quadrantid-meteor-shower/"
+      },
+      {
+       "title": "Everything you need to know: Quadrantid meteor shower (EarthSky, Dec. 30, 2026)",
+       "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/"
+      },
+      {
+       "title": "2027 Quadrantid Meteor Shower Could Bring Over 100 Shooting Stars an Hour but Many Americans May Miss Its Peak (IBTimes UK, Dec. 29, 2026)",
+       "url": "https://www.ibtimes.co.uk/2027-quadrantid-meteor-shower-us-peak-1841753"
+      }
+     ],
+     "video": "videos/2027-01-03-a.mp4",
+     "video_mb": 6.64,
+     "duration": 612.67,
+     "chapters": [
+      4.0,
+      70.37,
+      412.9,
+      472.43,
+      538.8
+     ],
+     "practice": [
+      72.97,
+      113.9,
+      135.9,
+      175.0,
+      203.2,
+      223.2,
+      246.9,
+      307.4,
+      348.1,
+      372.9
+     ],
+     "exmarks": [
+      96.47,
+      155.6,
+      270.2,
+      290.1,
+      330.6,
+      396.8
+     ],
+     "audio": "videos/2027-01-03-a.m4a",
+     "audio_mb": 2.95
+    },
+    {
+     "id": "b",
+     "topic_ko": "기업·전기차 · 고급",
+     "voice": "bm_george",
+     "speed": 1.15,
+     "headline_en": "Tesla Shakes Off Two-Year Slump With Record Deliveries",
+     "headline_ko": "테슬라, 2026년 184만 대 인도 '사상 최대'…2년 감소 끊었지만 BYD엔 여전히 2위",
+     "sentences": [
+      {
+       "en": "Tesla has put two straight years of shrinking sales in the rearview mirror, delivering a record 1.84 million vehicles in 2026.",
+       "say": "Tesla has put two straight years of shrinking sales in the rearview mirror, delivering a record one point eight four million vehicles in twenty twenty-six.",
+       "ko": "테슬라가 2년 연속 이어진 판매 감소를 뒤로하고, 2026년 사상 최대인 184만 대를 인도했습니다.",
+       "hl": [
+        "in the rearview mirror"
+       ],
+       "visual": {
+        "icons": [
+         "automobile",
+         "trophy"
+        ],
+        "big": "1.84M",
+        "label": "Record deliveries in 2026"
+       }
+      },
+      {
+       "en": "The carmaker handed over 511,037 vehicles in the final quarter, its first three-month period above half a million.",
+       "say": "The carmaker handed over five hundred eleven thousand and thirty-seven vehicles in the final quarter, its first three-month period above half a million.",
+       "ko": "4분기에만 51만 1,037대를 인도해, 분기 기준으로 처음 50만 대를 넘어섰습니다.",
+       "hl": [
+        "handed over"
+       ],
+       "visual": {
+        "icons": [
+         "automobile",
+         "package"
+        ],
+        "big": "511,037",
+        "label": "Q4 deliveries, first over 500K"
+       }
+      },
+      {
+       "en": "That comfortably beat the roughly 480,000 analysts had expected, and marked a 22% jump from a year earlier.",
+       "say": "That comfortably beat the roughly four hundred eighty thousand analysts had expected, and marked a twenty-two percent jump from a year earlier.",
+       "ko": "애널리스트 예상치인 약 48만 대를 여유 있게 웃돈 것으로, 1년 전보다 22% 늘어난 수치입니다.",
+       "hl": [
+        "comfortably beat"
+       ],
+       "visual": {
+        "icons": [
+         "chart-increasing",
+         "bullseye"
+        ],
+        "from": "480K",
+        "to": "511K",
+        "label": "Forecast vs. actual"
+       }
+      },
+      {
+       "en": "Still, the gain is flattered by a dismal end to 2025, after a $7,500 federal tax credit expired and U.S. demand slumped.",
+       "say": "Still, the gain is flattered by a dismal end to twenty twenty-five, after a seven thousand five hundred dollar federal tax credit expired and U.S. demand slumped.",
+       "ko": "다만 이 증가율은 7,500달러 연방 세액공제가 종료되면서 미국 수요가 급감했던 2025년 말의 부진 덕분에 실제보다 좋아 보이는 면이 있습니다.",
+       "hl": [
+        "flattered by"
+       ],
+       "visual": {
+        "icons": [
+         "receipt",
+         "chart-decreasing"
+        ],
+        "big": "$7,500",
+        "label": "EV tax credit ended in 2025"
+       }
+      },
+      {
+       "en": "A rebound in Europe and booming exports from Shanghai took up the slack from weak sales inside China.",
+       "ko": "유럽 판매 반등과 상하이 공장의 수출 호조가 중국 내수 부진을 메웠습니다.",
+       "hl": [
+        "took up the slack"
+       ],
+       "visual": {
+        "icons": [
+         "globe-showing-europe-africa",
+         "ship"
+        ],
+        "label": "Europe, exports fill the gap"
+       }
+      },
+      {
+       "en": "European registrations jumped 53% through November, as higher fuel prices helped win back buyers who had turned away in 2025.",
+       "say": "European registrations jumped fifty-three percent through November, as higher fuel prices helped win back buyers who had turned away in twenty twenty-five.",
+       "ko": "유럽 등록 대수는 11월까지 53% 급증했는데, 기름값 상승이 2025년 등을 돌렸던 소비자들을 다시 불러들인 덕분입니다.",
+       "hl": [
+        "win back",
+        "turned away"
+       ],
+       "visual": {
+        "icons": [
+         "fuel-pump",
+         "automobile"
+        ],
+        "big": "+53%",
+        "label": "Europe registrations to Nov."
+       }
+      },
+      {
+       "en": "The Model 3 and Model Y remain the company's bread and butter, making up roughly 98% of deliveries.",
+       "say": "The Model Three and Model Y remain the company's bread and butter, making up roughly ninety-eight percent of deliveries.",
+       "ko": "모델 3와 모델 Y는 여전히 회사의 '밥줄'로, 전체 인도량의 약 98%를 차지합니다.",
+       "hl": [
+        "bread and butter"
+       ],
+       "visual": {
+        "icons": [
+         "automobile",
+         "bread"
+        ],
+        "big": "98%",
+        "label": "Share from Model 3 and Y"
+       }
+      },
+      {
+       "en": "Even so, Tesla still plays second fiddle to China's BYD, which sold about 2.26 million fully electric cars through November alone.",
+       "say": "Even so, Tesla still plays second fiddle to China's B Y D, which sold about two point two six million fully electric cars through November alone.",
+       "ko": "그럼에도 테슬라는 여전히 중국 BYD에 밀려 2위에 머물러 있습니다. BYD는 11월까지만 순수 전기차를 약 226만 대 팔았습니다.",
+       "hl": [
+        "plays second fiddle to"
+       ],
+       "visual": {
+        "icons": [
+         "2nd-place-medal",
+         "violin"
+        ],
+        "big": "2.26M",
+        "label": "BYD pure EVs through Nov."
+       }
+      },
+      {
+       "en": "The energy division also had a banner quarter, deploying a record 20.7 gigawatt-hours of battery storage.",
+       "say": "The energy division also had a banner quarter, deploying a record twenty point seven gigawatt-hours of battery storage.",
+       "ko": "에너지 사업부도 분기 최대인 20.7기가와트시(GWh) 규모의 배터리 저장장치를 설치하며 최고의 분기를 보냈습니다.",
+       "hl": [
+        "a banner quarter"
+       ],
+       "visual": {
+        "icons": [
+         "battery",
+         "high-voltage"
+        ],
+        "big": "20.7 GWh",
+        "label": "Record energy storage"
+       }
+      },
+      {
+       "en": "Tesla cautioned that deliveries are no reliable guide to profits, so the jury is still out until it reports results on January 21.",
+       "say": "Tesla cautioned that deliveries are no reliable guide to profits, so the jury is still out until it reports results on January twenty-first.",
+       "ko": "테슬라는 인도량이 수익을 가늠하는 믿을 만한 지표가 아니라고 선을 그은 만큼, 1월 21일 실적 발표 전까지는 판단을 미뤄야 합니다.",
+       "hl": [
+        "the jury is still out"
+       ],
+       "visual": {
+        "icons": [
+         "spiral-calendar",
+         "balance-scale"
+        ],
+        "big": "Jan. 21",
+        "label": "Q4 earnings report"
+       }
+      }
+     ],
+     "expressions": [
+      {
+       "phrase": "put something in the rearview mirror",
+       "match": "in the rearview mirror",
+       "meaning": "(힘든 일을) 완전히 지난 일로 만들다, 뒤로하다",
+       "note": "비유적·기사체. 백미러(rearview mirror)로만 보이는 '지나온 길'이라는 데서. 자동차·경기 회복 기사에 잘 어울림",
+       "examples": [
+        {
+         "en": "After a rough start, the team has put its losing streak in the rearview mirror.",
+         "ko": "출발은 험난했지만 팀은 연패를 완전히 뒤로했다.",
+         "hl": [
+          "in the rearview mirror"
+         ]
+        },
+        {
+         "en": "With the recession in the rearview mirror, companies are hiring again.",
+         "ko": "경기 침체가 지나가자 기업들이 다시 채용에 나서고 있다.",
+         "hl": [
+          "in the rearview mirror"
+         ]
+        },
+        {
+         "en": "She's ready to put a difficult year in the rearview mirror.",
+         "ko": "그녀는 힘들었던 한 해를 훌훌 털어 버릴 준비가 됐다.",
+         "hl": [
+          "in the rearview mirror"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "be flattered by",
+       "match": "flattered by",
+       "meaning": "(수치·결과가) ~ 덕분에 실제보다 좋아 보이다",
+       "note": "C1·기사체. flatter = 실제보다 돋보이게 하다. 기저효과(easy comparison)를 지적할 때 단골. flattering figures(부풀려 보이는 수치)",
+       "examples": [
+        {
+         "en": "The company's profit was flattered by a one-time tax benefit.",
+         "ko": "그 회사의 이익은 일회성 세금 혜택 덕에 실제보다 부풀려 보였다.",
+         "hl": [
+          "flattered by"
+         ]
+        },
+        {
+         "en": "This year's growth figures are flattered by a weak 2025.",
+         "say": "This year's growth figures are flattered by a weak twenty twenty-five.",
+         "ko": "올해 성장률은 부진했던 2025년과 비교한 탓에 실제보다 좋아 보인다.",
+         "hl": [
+          "flattered by"
+         ]
+        },
+        {
+         "en": "The final score flattered the visitors, who barely had a chance all game.",
+         "ko": "최종 점수는 원정팀을 실제보다 돋보이게 했다. 그들은 경기 내내 기회가 거의 없었다.",
+         "hl": [
+          "flattered"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "take up the slack",
+       "match": "took up the slack",
+       "meaning": "(다른 쪽의) 부족분을 메우다, 빈자리를 채우다",
+       "note": "비유적. 느슨한 밧줄(slack)을 당겨 팽팽하게 한다는 데서. pick up the slack도 같은 뜻",
+       "examples": [
+        {
+         "en": "When one supplier failed, two others took up the slack.",
+         "ko": "공급업체 한 곳이 무너지자 다른 두 곳이 그 공백을 메웠다.",
+         "hl": [
+          "took up the slack"
+         ]
+        },
+        {
+         "en": "With our manager on leave, the rest of us had to take up the slack.",
+         "ko": "팀장님이 휴가 중이라 나머지 사람들이 그 몫까지 떠맡아야 했다."
+        },
+        {
+         "en": "Online sales took up the slack as store traffic fell.",
+         "ko": "매장 방문객이 줄자 온라인 판매가 그 부족분을 메웠다.",
+         "hl": [
+          "took up the slack"
+         ]
+        }
+       ]
+      },
+      {
+       "phrase": "bread and butter",
+       "meaning": "주 수입원, 핵심 사업, 먹고사는 밑천",
+       "note": "비유적·구어와 기사체 두루. 형용사로 bread-and-butter issues(민생 현안)처럼도 씀",
+       "examples": [
+        {
+         "en": "Weddings are the bread and butter of our photography business.",
+         "ko": "결혼식 촬영이 우리 사진관의 주 수입원이다."
+        },
+        {
+         "en": "Search ads remain Google's bread and butter.",
+         "ko": "검색 광고는 여전히 구글의 핵심 수익원이다."
+        },
+        {
+         "en": "For this small diner, breakfast is its bread and butter.",
+         "ko": "이 작은 식당에게는 아침 메뉴가 먹고사는 밑천이다."
+        }
+       ]
+      },
+      {
+       "phrase": "play second fiddle to",
+       "match": "plays second fiddle to",
+       "meaning": "~에 밀려 2인자(조연)에 머물다",
+       "note": "비유적. 오케스트라의 제2바이올린에서 유래. 기사에서 '2위에 그치다, 들러리 신세다'라는 뉘앙스",
+       "examples": [
+        {
+         "en": "She was tired of playing second fiddle to her older brother.",
+         "ko": "그녀는 늘 오빠에게 밀리는 조연 노릇에 지쳐 있었다.",
+         "hl": [
+          "playing second fiddle to"
+         ]
+        },
+        {
+         "en": "For years, the city played second fiddle to its bigger neighbor.",
+         "ko": "그 도시는 수년간 더 큰 이웃 도시에 밀려 2인자에 머물렀다.",
+         "hl": [
+          "played second fiddle to"
+         ]
+        },
+        {
+         "en": "This new phone won't play second fiddle to anyone.",
+         "ko": "이 새 휴대폰은 누구에게도 밀리지 않을 것이다."
+        }
+       ]
+      },
+      {
+       "phrase": "the jury is still out",
+       "meaning": "아직 결론이 나지 않았다, 판단하기 이르다",
+       "note": "비유적·기사체. 배심원단이 아직 평결 중이라는 데서. the jury is still out on A = A에 대해선 판단 보류",
+       "examples": [
+        {
+         "en": "The jury is still out on whether the new diet really works.",
+         "ko": "새 식단이 정말 효과가 있는지는 아직 결론이 나지 않았다."
+        },
+        {
+         "en": "Critics loved the first episode, but the jury is still out on the series.",
+         "ko": "비평가들은 첫 회를 극찬했지만, 시리즈 전체를 평가하기엔 아직 이르다."
+        },
+        {
+         "en": "The jury is still out on how remote work affects productivity.",
+         "ko": "재택근무가 생산성에 어떤 영향을 주는지는 아직 결론이 나지 않았다."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "title": "Tesla delivers record 511,037 vehicles in Q4, returning to annual growth in 2026 (CnEVPost, Jan. 2, 2027)",
+       "url": "https://cnevpost.com/2027/01/02/tesla-global-deliveries-q4-2026/"
+      },
+      {
+       "title": "Tesla delivered a record 1.84M EVs in 2026, but BYD sold far more (The Next Web, Jan. 2, 2027)",
+       "url": "https://thenextweb.com/news/tesla-deliveries-record-2026-byd-europe"
+      },
+      {
+       "title": "Tesla sets annual delivery record of 1.84M vehicles as Q4 tops estimates (Stock Analysis, Jan. 2, 2027)",
+       "url": "https://stockanalysis.com/news/tesla-record-deliveries-2026"
+      },
+      {
+       "title": "Tesla's Fourth-Quarter Deliveries Easily Beat Wall Street Estimates. Is the Stock a Buy? (The Motley Fool, Jan. 2, 2027)",
+       "url": "https://fool.com/investing/2027/01/02/tesla-s-fourth-quarter-deliveries-easily-beat-wall-street-estimates-is-the-stock-a-buy"
+      },
+      {
+       "title": "Tesla's record 2026 deliveries end two years of declines (Quartz, Jan. 2, 2027)",
+       "url": "https://qz.com/tesla-record-2026-deliveries-two-years-declines-010227"
+      }
+     ],
+     "video": "videos/2027-01-03-b.mp4",
+     "video_mb": 9.26,
+     "duration": 813.7,
+     "chapters": [
+      4.0,
+      97.77,
+      537.3,
+      618.67,
+      712.43
+     ],
+     "practice": [
+      100.37,
+      154.67,
+      188.17,
+      217.97,
+      275.97,
+      321.17,
+      355.17,
+      401.27,
+      455.1,
+      483.2
+     ],
+     "exmarks": [
+      133.27,
+      254.37,
+      301.77,
+      382.47,
+      435.67,
+      515.5
+     ],
+     "audio": "videos/2027-01-03-b.m4a",
+     "audio_mb": 4.18
+    }
+   ]
+  },
+  {
    "date": "2027-01-02",
    "weekday_ko": "토",
    "stories": [
